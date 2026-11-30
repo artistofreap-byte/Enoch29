@@ -1,0 +1,51 @@
+{
+  "phase": 12,
+  "year": 2025,
+  "location": {
+    "latitude": 31.8,
+    "longitude": 35.2,
+    "name": "Jerusalem (approximate)"
+  },
+  "daily_observations": 365,
+  "seasonal_markers": [
+    {
+      "marker": "winter_solstice",
+      "day_of_year": 355,
+      "sunrise_azimuth_deg": 117.3,
+      "sunset_azimuth_deg": 242.7,
+      "daylight_hours": 10.07,
+      "declination_deg": -23.42
+    },
+    {
+      "marker": "spring_equinox",
+      "day_of_year": 80,
+      "sunrise_azimuth_deg": 89.56,
+      "sunset_azimuth_deg": 270.44,
+      "daylight_hours": 12.13,
+      "declination_deg": -0.07
+    },
+    {
+      "marker": "summer_solstice",
+      "day_of_year": 172,
+      "sunrise_azimuth_deg": 61.49,
+      "sunset_azimuth_deg": 298.51,
+      "daylight_hours": 14.23,
+      "declination_deg": 23.45
+    },
+    {
+      "marker": "autumn_equinox",
+      "day_of_year": 266,
+      "sunrise_azimuth_deg": 89.19,
+      "sunset_azimuth_deg": 270.81,
+      "daylight_hours": 12.15,
+      "declination_deg": 0.25
+    }
+  ],
+  "method": "NOAA-style fractional-year solar declination approximation; apparent sunrise/sunset altitude -0.833 degrees",
+  "limitations": [
+    "Seasonal marker days are approximate day-of-year proxies, not exact astronomical instants.",
+    "Azimuths are modern modeled horizon positions, not measured ancient gate boundaries.",
+    "This model does not validate the historical interpretation of 1 Enoch or establish a Cicada 3301 connection."
+  ],
+  "all_checks_passed": true
+}

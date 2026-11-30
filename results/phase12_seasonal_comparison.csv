@@ -1,0 +1,5 @@
+marker,day_of_year,sunrise_azimuth_deg,sunset_azimuth_deg,daylight_hours,declination_deg
+winter_solstice,355,117.3,242.7,10.07,-23.42
+spring_equinox,80,89.56,270.44,12.13,-0.07
+summer_solstice,172,61.49,298.51,14.23,23.45
+autumn_equinox,266,89.19,270.81,12.15,0.25

@@ -1,0 +1,13 @@
+month,eastern_gate,days,direction,start_day,end_day
+1,4,30,northward,1,30
+2,5,30,northward,31,60
+3,6,31,northward,61,91
+4,6,30,southward,92,121
+5,5,30,southward,122,151
+6,4,31,southward,152,182
+7,3,30,southward,183,212
+8,2,30,southward,213,242
+9,1,31,southward,243,273
+10,1,30,northward,274,303
+11,2,30,northward,304,333
+12,3,31,northward,334,364

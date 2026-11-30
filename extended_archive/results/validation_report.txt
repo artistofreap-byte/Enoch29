@@ -1,0 +1,6 @@
+PASS: 12 months sum to 364 days
+PASS: four quarters = [91, 91, 91, 91] days
+PASS: historical gate totals = [61, 60, 61, 61, 60, 61]
+PASS: user-defined blocks = [61, 61, 61, 61, 60, 60]
+PASS: Fibonacci pair period = 14
+PASS: 364 days = 26 periods, remainder 0

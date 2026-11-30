@@ -1,0 +1,10 @@
+{
+  "enoch_calendar_days": 364,
+  "weeks": 52,
+  "modulus": 29,
+  "calendar_offset": 16,
+  "fibonacci_period_reported": 14,
+  "complete_periods": 26,
+  "gregorian_average_days": 365.2425,
+  "julian_average_days": 365.25
+}

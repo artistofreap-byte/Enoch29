@@ -1,0 +1,20 @@
+{
+  "enoch_year_days": 364,
+  "weeks_of_seven": 52,
+  "gregorian_common_year_days": 365,
+  "gregorian_leap_year_days": 366,
+  "julian_common_year_days": 365,
+  "julian_leap_year_days": 366,
+  "modulus": 29,
+  "seed_values": [
+    3,
+    5
+  ],
+  "recurrence_period_for_this_seed_pair": 14,
+  "fibonacci_values_in_first_364_terms": 364,
+  "distinct_residues_in_first_364_terms": 10,
+  "calendar_length_mod_29": 16,
+  "complete_14_step_blocks": 26,
+  "remainder_after_14_step_blocks": 0,
+  "note": "The Gregorian and Julian comparison is a fixed-year-length model; the 364-day year is not automatically seasonally synchronized."
+}

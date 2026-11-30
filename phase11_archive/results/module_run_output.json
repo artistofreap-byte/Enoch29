@@ -1,0 +1,111 @@
+{
+  "checks": {
+    "12_months": true,
+    "364_days": true,
+    "four_91_day_quarters": true,
+    "four_seasonal_extra_days": true,
+    "six_gate_labels": true,
+    "mod29_pair_period_14": true,
+    "364_is_26_periods": true
+  },
+  "all_checks_pass": true,
+  "quarters": [
+    {
+      "quarter": 1,
+      "start_day": 1,
+      "end_day": 91,
+      "days": 91,
+      "gate_route": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "quarter": 2,
+      "start_day": 92,
+      "end_day": 182,
+      "days": 91,
+      "gate_route": [
+        6,
+        5,
+        4
+      ]
+    },
+    {
+      "quarter": 3,
+      "start_day": 183,
+      "end_day": 273,
+      "days": 91,
+      "gate_route": [
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "quarter": 4,
+      "start_day": 274,
+      "end_day": 364,
+      "days": 91,
+      "gate_route": [
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "gate_day_totals": {
+    "1": 61,
+    "2": 60,
+    "3": 61,
+    "4": 61,
+    "5": 60,
+    "6": 61
+  },
+  "mod29": {
+    "seeds": [
+      3,
+      5
+    ],
+    "modulus": 29,
+    "pair_state_period": 14,
+    "first_14_values": [
+      3,
+      5,
+      8,
+      13,
+      21,
+      5,
+      26,
+      2,
+      28,
+      1,
+      0,
+      1,
+      1,
+      2
+    ],
+    "unique_values": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      8,
+      13,
+      21,
+      26,
+      28
+    ],
+    "364_mod_29": 16
+  },
+  "solar_model": {
+    "location": "Jerusalem (approximate)",
+    "latitude_deg": 31.8,
+    "longitude_deg": 35.2,
+    "method": "fractional-year declination; sunrise altitude -0.833 degrees",
+    "limitation": "approximate modern geometry, not a precise ephemeris"
+  },
+  "interpretive_limit": "The textual gate route, computational six-block model, and modulo-29 recurrence are separate. Similarities do not prove ancient intent or a Cicada 3301 connection."
+}
