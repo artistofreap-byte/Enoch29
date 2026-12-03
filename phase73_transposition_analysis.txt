@@ -1,0 +1,143 @@
+================================================================
+ENOCH-29 — PHASE 73 RESULTS
+================================================================
+
+ORIGINAL KNOWN SEQUENCE
+H E O G M IA F S Y NG W J G AE F J OE
+
+ORIGINAL NUMERICAL VALUES
+[8, 18, 3, 6, 19, 27, 0, 15, 26, 21, 7, 11, 6, 25, 0, 11, 23]
+
+TRANSPOSITION CANDIDATES
+
+rail_fence | rails=2 | encrypt
+H O M F Y W G F OE E G IA S NG J AE J
+Round trip valid: True
+
+rail_fence | rails=2 | decrypt
+H NG E W O J G G M AE IA F F J S OE Y
+Round trip valid: True
+
+rail_fence | rails=3 | encrypt
+H M Y G OE E G IA S NG J AE J O F W F
+Round trip valid: True
+
+rail_fence | rails=3 | decrypt
+H IA AE F E S F Y O NG J W G J OE G M
+Round trip valid: True
+
+rail_fence | rails=4 | encrypt
+H F G E IA S J AE O M Y W F OE G NG J
+Round trip valid: True
+
+rail_fence | rails=4 | decrypt
+H G Y F NG M E IA W J J F O S G OE AE
+Round trip valid: True
+
+rail_fence | rails=5 | encrypt
+H Y OE E S NG J O F W F G IA J AE M G
+Round trip valid: True
+
+rail_fence | rails=5 | decrypt
+H G S J J G Y M E IA NG AE OE F W F O
+Round trip valid: True
+
+rail_fence | rails=6 | encrypt
+H W E NG J O Y G G S AE M F F OE IA J
+Round trip valid: True
+
+rail_fence | rails=6 | decrypt
+H O IA Y J J G NG F G E M S W AE OE F
+Round trip valid: True
+
+rail_fence | rails=7 | encrypt
+H G E J AE O W F G NG J M Y OE IA S F
+Round trip valid: True
+
+rail_fence | rails=7 | decrypt
+H O IA Y J F OE J G NG F G E M S W AE
+Round trip valid: True
+
+rail_fence | rails=8 | encrypt
+H F E AE J O G OE G J M W IA NG F Y S
+Round trip valid: True
+
+rail_fence | rails=8 | decrypt
+H O IA Y W G F OE J AE J NG F G E M S
+Round trip valid: True
+
+columnar | width=2 | encrypt
+H O M F Y W G F OE E G IA S NG J AE J
+Round trip valid: True
+
+columnar | width=2 | decrypt
+H NG E W O J G G M AE IA F F J S OE Y
+Round trip valid: True
+
+columnar | width=3 | encrypt
+H G F NG G J E M S W AE OE O IA Y J F
+Round trip valid: True
+
+columnar | width=3 | decrypt
+H F G E S AE O Y F G NG J M W OE IA J
+Round trip valid: True
+
+columnar | width=4 | encrypt
+H M Y G OE E IA NG AE O F W F G S J J
+Round trip valid: True
+
+columnar | width=4 | decrypt
+H IA NG AE E F W F O S J J G Y G OE M
+Round trip valid: True
+
+columnar | width=5 | encrypt
+H IA W J E F J OE O S G G Y AE M NG F
+Round trip valid: True
+
+columnar | width=5 | decrypt
+H M Y J F E IA NG G J O F W AE OE G S
+Round trip valid: True
+
+columnar | width=6 | encrypt
+H F G E S AE O Y F G NG J M W OE IA J
+Round trip valid: True
+
+columnar | width=6 | decrypt
+H G F NG G J E M S W AE OE O IA Y J F
+Round trip valid: True
+
+columnar | width=7 | encrypt
+H S F E Y J O NG OE G W M J IA G F AE
+Round trip valid: True
+
+columnar | width=7 | decrypt
+H G F NG J AE J E M S W G F OE O IA Y
+Round trip valid: True
+
+columnar | width=8 | encrypt
+H Y OE E NG O W G J M G IA AE F F S J
+Round trip valid: True
+
+columnar | width=8 | decrypt
+H G IA S NG J AE J E M F Y W G F OE O
+Round trip valid: True
+
+VALIDATION
+PASS: phase60_master_file_exists
+PASS: red_transcription_has_11_positions
+PASS: black_transcription_has_7_positions
+PASS: unknown_red_symbol_preserved_in_source
+PASS: combined_known_symbols_equal_17
+PASS: all_values_within_modulus
+PASS: rail_fence_tests_completed
+PASS: columnar_tests_completed
+PASS: all_transposition_round_trips_valid
+PASS: source_hash_recorded
+
+TOTAL: 10/10 checks passed
+
+SCIENTIFIC LIMITATIONS
+- A successful round trip validates code, not a historical cipher.
+- Transposition preserves symbol frequencies.
+- No candidate is automatically declared plaintext.
+- Only natural column order was tested for columnar transposition.

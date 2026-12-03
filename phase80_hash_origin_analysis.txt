@@ -1,0 +1,64 @@
+=================================================================
+PHASE 80 — HASH ORIGIN INVESTIGATION
+=================================================================
+
+CANDIDATE OCCURRENCES
+7
+
+UNIQUE CANDIDATE VALUES
+3
+
+MATCHES AGAINST KNOWN REPORTS
+3
+
+UNMATCHED CANDIDATES
+4
+
+DUPLICATE VALUES
+2
+
+CANDIDATE DETAILS
+-----------------------------------------------------------------
+phase34_source_verification.json | Line 14 | SHA256_length_64 | 65014db2e059ad9a16c1896d64446482ee6d9499480c082ba44a895d83ff815c | MATCHES_KNOWN_REPORT
+phase35_rune_image_analysis.json | Line 13 | SHA256_length_64 | 65014db2e059ad9a16c1896d64446482ee6d9499480c082ba44a895d83ff815c | MATCHES_KNOWN_REPORT
+phase35_rune_image_analysis.json | Line 18 | SHA256_length_64 | 6694f021070ce69af31bb20e745f2d4376384fe8cb43e1db4c832e8ce8e869f2 | MATCHES_KNOWN_REPORT
+phase72_transcription_sensitivity.json | Line 6 | SHA256_length_64 | fc83935f9af7c77b0456651d4047f1aff77b61f259271f164a05416223817b4d | UNMATCHED_HEXADECIMAL_CANDIDATE
+phase72_transcription_sensitivity.txt | Line 7 | SHA256_length_64 | fc83935f9af7c77b0456651d4047f1aff77b61f259271f164a05416223817b4d | UNMATCHED_HEXADECIMAL_CANDIDATE
+phase73_transposition_analysis.json | Line 6 | SHA256_length_64 | fc83935f9af7c77b0456651d4047f1aff77b61f259271f164a05416223817b4d | UNMATCHED_HEXADECIMAL_CANDIDATE
+phase74_periodic_block_analysis.json | Line 6 | SHA256_length_64 | fc83935f9af7c77b0456651d4047f1aff77b61f259271f164a05416223817b4d | UNMATCHED_HEXADECIMAL_CANDIDATE
+
+ORIGINAL IMAGE HASHES
+-----------------------------------------------------------------
+liberprimus_0.jpeg
+65014db2e059ad9a16c1896d64446482ee6d9499480c082ba44a895d83ff815c
+
+IMAGE COMPARISONS
+liberprimus_0.jpeg: MATCH
+
+DUPLICATES
+-----------------------------------------------------------------
+65014db2e059ad9a16c1896d64446482ee6d9499480c082ba44a895d83ff815c
+  phase34_source_verification.json line 14
+  phase35_rune_image_analysis.json line 13
+fc83935f9af7c77b0456651d4047f1aff77b61f259271f164a05416223817b4d
+  phase72_transcription_sensitivity.json line 6
+  phase72_transcription_sensitivity.txt line 7
+  phase73_transposition_analysis.json line 6
+  phase74_periodic_block_analysis.json line 6
+
+VALIDATION
+PASS: phase79_report_loaded
+PASS: candidate_records_extracted
+PASS: candidate_values_are_hexadecimal
+PASS: candidate_lengths_valid
+PASS: known_reports_examined
+PASS: duplicate_analysis_completed
+PASS: image_comparison_completed
+
+FILES CREATED
+phase80_hash_origin_analysis.json
+phase80_hash_origin_analysis.txt
+
+=================================================================
+PHASE 80 COMPLETED — ALL VALIDATIONS PASSED.
+=================================================================

@@ -1,0 +1,172 @@
+{
+    "phase": 81,
+    "title": "Hash Fingerprint Verification",
+    "researcher": "Tiffany J. Mathias Bowman",
+    "created_utc": "2026-12-03T03:33:30.705912+00:00",
+    "input_file": "phase80_hash_origin_analysis.json",
+    "summary": {
+        "unique_candidates": 3,
+        "exact_file_sha256_matches": 0,
+        "embedded_values": 3,
+        "unmatched_candidates": 0,
+        "source_files_examined": 5
+    },
+    "candidate_comparisons": [
+        {
+            "candidate": "65014db2e059ad9a16c1896d64446482ee6d9499480c082ba44a895d83ff815c",
+            "source_locations": [
+                {
+                    "file": "phase34_source_verification.json",
+                    "line": 14,
+                    "classification": "MATCHES_KNOWN_REPORT"
+                },
+                {
+                    "file": "phase35_rune_image_analysis.json",
+                    "line": 13,
+                    "classification": "MATCHES_KNOWN_REPORT"
+                }
+            ],
+            "matches_recalculated_file_sha256": false,
+            "matching_files": [],
+            "embedded_occurrences": [
+                {
+                    "filename": "phase34_source_verification.json",
+                    "line": 14,
+                    "value": "65014db2e059ad9a16c1896d64446482ee6d9499480c082ba44a895d83ff815c"
+                },
+                {
+                    "filename": "phase35_rune_image_analysis.json",
+                    "line": 13,
+                    "value": "65014db2e059ad9a16c1896d64446482ee6d9499480c082ba44a895d83ff815c"
+                }
+            ],
+            "result": "EMBEDDED_HEXADECIMAL_VALUE"
+        },
+        {
+            "candidate": "6694f021070ce69af31bb20e745f2d4376384fe8cb43e1db4c832e8ce8e869f2",
+            "source_locations": [
+                {
+                    "file": "phase35_rune_image_analysis.json",
+                    "line": 18,
+                    "classification": "MATCHES_KNOWN_REPORT"
+                }
+            ],
+            "matches_recalculated_file_sha256": false,
+            "matching_files": [],
+            "embedded_occurrences": [
+                {
+                    "filename": "phase35_rune_image_analysis.json",
+                    "line": 18,
+                    "value": "6694f021070ce69af31bb20e745f2d4376384fe8cb43e1db4c832e8ce8e869f2"
+                }
+            ],
+            "result": "EMBEDDED_HEXADECIMAL_VALUE"
+        },
+        {
+            "candidate": "fc83935f9af7c77b0456651d4047f1aff77b61f259271f164a05416223817b4d",
+            "source_locations": [
+                {
+                    "file": "phase72_transcription_sensitivity.json",
+                    "line": 6,
+                    "classification": "UNMATCHED_HEXADECIMAL_CANDIDATE"
+                },
+                {
+                    "file": "phase72_transcription_sensitivity.txt",
+                    "line": 7,
+                    "classification": "UNMATCHED_HEXADECIMAL_CANDIDATE"
+                },
+                {
+                    "file": "phase73_transposition_analysis.json",
+                    "line": 6,
+                    "classification": "UNMATCHED_HEXADECIMAL_CANDIDATE"
+                },
+                {
+                    "file": "phase74_periodic_block_analysis.json",
+                    "line": 6,
+                    "classification": "UNMATCHED_HEXADECIMAL_CANDIDATE"
+                }
+            ],
+            "matches_recalculated_file_sha256": false,
+            "matching_files": [],
+            "embedded_occurrences": [
+                {
+                    "filename": "phase72_transcription_sensitivity.json",
+                    "line": 6,
+                    "value": "fc83935f9af7c77b0456651d4047f1aff77b61f259271f164a05416223817b4d"
+                },
+                {
+                    "filename": "phase73_transposition_analysis.json",
+                    "line": 6,
+                    "value": "fc83935f9af7c77b0456651d4047f1aff77b61f259271f164a05416223817b4d"
+                },
+                {
+                    "filename": "phase74_periodic_block_analysis.json",
+                    "line": 6,
+                    "value": "fc83935f9af7c77b0456651d4047f1aff77b61f259271f164a05416223817b4d"
+                }
+            ],
+            "result": "EMBEDDED_HEXADECIMAL_VALUE"
+        }
+    ],
+    "image_comparisons": [
+        {
+            "candidate": "65014db2e059ad9a16c1896d64446482ee6d9499480c082ba44a895d83ff815c",
+            "matches_image_sha256": true,
+            "matching_images": [
+                "liberprimus_0.jpeg"
+            ]
+        },
+        {
+            "candidate": "6694f021070ce69af31bb20e745f2d4376384fe8cb43e1db4c832e8ce8e869f2",
+            "matches_image_sha256": false,
+            "matching_images": []
+        },
+        {
+            "candidate": "fc83935f9af7c77b0456651d4047f1aff77b61f259271f164a05416223817b4d",
+            "matches_image_sha256": false,
+            "matching_images": []
+        }
+    ],
+    "recalculated_file_fingerprints": [
+        {
+            "filename": "phase34_source_verification.json",
+            "sha256": "d05a776e80777c0c36598af554412129244f80220c7deb6769e6cc4f7ca00e0a",
+            "file_size_bytes": 794
+        },
+        {
+            "filename": "phase35_rune_image_analysis.json",
+            "sha256": "e51f751fb248a87736512635fd88d4443d5f853885fcf597c350101934391923",
+            "file_size_bytes": 882
+        },
+        {
+            "filename": "phase72_transcription_sensitivity.json",
+            "sha256": "a4cf244815b8bdda37b3bdecf84a16e7d7bdc053b406935e9398e6020f5d488e",
+            "file_size_bytes": 26436
+        },
+        {
+            "filename": "phase73_transposition_analysis.json",
+            "sha256": "5b099be636aa68d67c4fab8a83d2f0d5f8304516ffba67108fe4a8f4c437ec9d",
+            "file_size_bytes": 32875
+        },
+        {
+            "filename": "phase74_periodic_block_analysis.json",
+            "sha256": "473c62ed5fd719a53a2487d47444ade50a3def84a33fccd083af1a7e9675b6a3",
+            "file_size_bytes": 30050
+        }
+    ],
+    "validation": {
+        "phase80_report_loaded": true,
+        "unique_candidates_extracted": true,
+        "all_candidates_are_64_character_hex": true,
+        "source_files_examined": true,
+        "all_file_fingerprints_are_sha256": true,
+        "all_candidates_compared": true,
+        "all_image_comparisons_completed": true
+    },
+    "all_validations_passed": true,
+    "interpretation": {
+        "dark_web_association_established": false,
+        "cipher_relationship_established": false,
+        "note": "A matching SHA-256 value confirms that two representations have the same digest. An unmatched hexadecimal string is not automatically a hash."
+    }
+}

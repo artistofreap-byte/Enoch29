@@ -1,0 +1,57 @@
+ENOCH-29 — PHASE 71
+RED LAG-3 INVESTIGATION
+======================================================================
+Red values: [8, 18, 3, 6, 19, 27, 0, 15, 26, 21]
+Lag-3 differences: [27, 1, 24, 23, 25, 28, 21]
+Circular resultant: 0.81807908
+Circular center: 25.412852947277926
+
+LEAVE-ONE-OUT RESULTS
+Removed position 1: resultant=0.79949328, center=25.088202408192164
+Removed position 2: resultant=0.87474128, center=24.672624855016423
+Removed position 3: resultant=0.79709075, center=25.70387233544828
+Removed position 4: resultant=0.81428232, center=25.88534941415121
+Removed position 5: resultant=0.78856580, center=25.5
+Removed position 6: resultant=0.81807650, center=24.911962029289892
+Removed position 7: resultant=0.86903918, center=26.13898219577103
+
+RANDOMIZATION RESULTS
+
+TRIALS
+trials: 10000
+
+RANDOM_SEED
+random_seed: 20261201
+
+LAG3
+observed_resultant: 0.8180790761456934
+randomized_mean: 0.3491430785311494
+randomized_minimum: 0.0010182607478220937
+randomized_maximum: 0.9557977340457063
+upper_tail_count: 64
+plus_one_upper_tail_fraction: 0.0064993500649935
+
+MAXIMUM_ACROSS_ALL_LAGS
+observed_maximum_resultant: 0.8180790761456934
+randomized_mean: 0.8193472351739413
+randomized_minimum: 0.3297530549188129
+randomized_maximum: 1.0
+upper_tail_count: 5560
+plus_one_upper_tail_fraction: 0.5560443955604439
+
+VALIDATION
+PASS: Ten known red symbols
+PASS: Lag 3 contains seven differences
+PASS: Lag 3 matches Phase 70 differences
+PASS: All eight lags analyzed
+PASS: Seven leave-one-out tests completed
+PASS: Circular resultant is between 0 and 1
+PASS: Randomization completed
+PASS: Multiple-lag comparison completed
+PASS: Empirical fractions are valid
+
+INTERPRETATION
+The lag-3 concentration is evaluated both individually
+and against the maximum concentration across all eight lags.
+This is an exploratory frequency-preserving randomization test.
+No plaintext or historical cipher relationship is established.

@@ -1,0 +1,131 @@
+ENOCH-29 — PHASE 67
+TRIGRAM PATTERN ANALYSIS
+======================================================================
+Known red symbols: 10
+Known black symbols: 7
+Combined known symbols: 17
+
+======================================================================
+RED TRIGRAMS
+======================================================================
+Trigram count: 8
+Unique trigrams: 8
+Repeated trigram types: 0
+Duplicate occurrences: 0
+F - S - Y : 1
+O - G - M : 1
+G - M - IA : 1
+H - E - O : 1
+S - Y - NG : 1
+E - O - G : 1
+M - IA - F : 1
+IA - F - S : 1
+
+======================================================================
+BLACK TRIGRAMS
+======================================================================
+Trigram count: 5
+Unique trigrams: 5
+Repeated trigram types: 0
+Duplicate occurrences: 0
+F - J - OE : 1
+G - AE - F : 1
+W - J - G : 1
+J - G - AE : 1
+AE - F - J : 1
+
+======================================================================
+COMBINED TRIGRAMS
+======================================================================
+Trigram count: 15
+Unique trigrams: 15
+Repeated trigram types: 0
+Duplicate occurrences: 0
+F - J - OE : 1
+F - S - Y : 1
+O - G - M : 1
+G - M - IA : 1
+G - AE - F : 1
+W - J - G : 1
+H - E - O : 1
+J - G - AE : 1
+S - Y - NG : 1
+E - O - G : 1
+M - IA - F : 1
+NG - W - J : 1
+AE - F - J : 1
+Y - NG - W : 1
+IA - F - S : 1
+
+RANDOMIZATION TESTS
+
+RED
+trials: 10000
+random_seed: 20261130
+observed_duplicate_occurrences: 0
+mean_shuffled_duplicate_occurrences: 0.0
+minimum_shuffled_duplicate_occurrences: 0
+maximum_shuffled_duplicate_occurrences: 0
+duplicate_matches_or_below: 10000
+duplicate_lower_tail_fraction: 1.0
+duplicate_matches_or_above: 10000
+duplicate_upper_tail_fraction: 1.0
+observed_repeated_trigram_types: 0
+mean_shuffled_repeated_trigram_types: 0.0
+repeated_matches_or_below: 10000
+repeated_lower_tail_fraction: 1.0
+repeated_matches_or_above: 10000
+repeated_upper_tail_fraction: 1.0
+
+BLACK
+trials: 10000
+random_seed: 20261131
+observed_duplicate_occurrences: 0
+mean_shuffled_duplicate_occurrences: 0.0
+minimum_shuffled_duplicate_occurrences: 0
+maximum_shuffled_duplicate_occurrences: 0
+duplicate_matches_or_below: 10000
+duplicate_lower_tail_fraction: 1.0
+duplicate_matches_or_above: 10000
+duplicate_upper_tail_fraction: 1.0
+observed_repeated_trigram_types: 0
+mean_shuffled_repeated_trigram_types: 0.0
+repeated_matches_or_below: 10000
+repeated_lower_tail_fraction: 1.0
+repeated_matches_or_above: 10000
+repeated_upper_tail_fraction: 1.0
+
+COMBINED
+trials: 10000
+random_seed: 20261132
+observed_duplicate_occurrences: 0
+mean_shuffled_duplicate_occurrences: 0.0005
+minimum_shuffled_duplicate_occurrences: 0
+maximum_shuffled_duplicate_occurrences: 1
+duplicate_matches_or_below: 9995
+duplicate_lower_tail_fraction: 0.9995000499950005
+duplicate_matches_or_above: 10000
+duplicate_upper_tail_fraction: 1.0
+observed_repeated_trigram_types: 0
+mean_shuffled_repeated_trigram_types: 0.0005
+repeated_matches_or_below: 9995
+repeated_lower_tail_fraction: 0.9995000499950005
+repeated_matches_or_above: 10000
+repeated_upper_tail_fraction: 1.0
+
+VALIDATION
+PASS: Alphabet contains 29 symbols
+PASS: Ten known red symbols
+PASS: Seven known black symbols
+PASS: Seventeen combined known symbols
+PASS: Unknown symbol excluded
+PASS: Red trigram count equals 8
+PASS: Black trigram count equals 5
+PASS: Combined trigram count equals 15
+PASS: Combined count includes two boundary trigrams
+PASS: All three shuffle tests completed
+PASS: All lower and upper tail fractions are valid
+
+INTERPRETATION
+Exploratory trigram analysis only.
+No plaintext or historical cipher relationship established.

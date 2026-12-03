@@ -1,0 +1,60 @@
+{
+    "phase": 83,
+    "title": "Master Transcription Verification",
+    "timestamp": "2026-12-02T22:37:20.727190",
+    "source_file": "phase60_master_transcription.json",
+    "expected_sha256": "fc83935f9af7c77b0456651d4047f1aff77b61f259271f164a05416223817b4d",
+    "actual_sha256": "fc83935f9af7c77b0456651d4047f1aff77b61f259271f164a05416223817b4d",
+    "hash_match": true,
+    "approved_red_symbols": [
+        "[UNKNOWN]",
+        "H",
+        "E",
+        "O",
+        "G",
+        "M",
+        "IA/IO",
+        "F",
+        "S/Z",
+        "Y",
+        "NG/ING"
+    ],
+    "approved_black_symbols": [
+        "W",
+        "J",
+        "G",
+        "AE",
+        "F",
+        "J",
+        "OE"
+    ],
+    "red_symbol_checks": {
+        "[UNKNOWN]": true,
+        "H": true,
+        "E": true,
+        "O": true,
+        "G": true,
+        "M": true,
+        "IA/IO": true,
+        "F": true,
+        "S/Z": true,
+        "Y": true,
+        "NG/ING": true
+    },
+    "black_symbol_checks": {
+        "W": true,
+        "J": true,
+        "G": true,
+        "AE": true,
+        "F": true,
+        "OE": true
+    },
+    "red_checks_passed": 11,
+    "black_checks_passed": 6,
+    "total_expected_labels": 18,
+    "total_labels_found": 17,
+    "unknown_marker_present": true,
+    "original_file_modified": false,
+    "status": "HASH_MATCH_LABEL_REVIEW",
+    "conclusion": "The file fingerprint matches Phase 82, but not every approved label was found using the current JSON text check."
+}

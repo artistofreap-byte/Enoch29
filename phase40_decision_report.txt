@@ -1,0 +1,194 @@
+=================================================================
+ENOCH-29 — PHASE 40
+MANUAL DECISION REGISTER
+=================================================================
+
+RECORD 001
+-----------------------------------------------------------------
+Comparison: Original Phase 36 vs Phase 37 — RED
+Position: 1
+First observation: I
+Second observation: [UNKNOWN]
+Decision: PROVISIONAL LABEL RECORDED
+Provisional label: [UNKNOWN]
+Notes: User selected [UNKNOWN] as the provisional label. Original observation I is retained as historical evidence and is not deleted.
+
+RECORD 002
+-----------------------------------------------------------------
+Comparison: Original Phase 36 vs Phase 37 — RED
+Position: 2
+First observation: N
+Second observation: H
+Decision: PENDING
+Provisional label: None
+
+RECORD 003
+-----------------------------------------------------------------
+Comparison: Original Phase 36 vs Phase 37 — RED
+Position: 3
+First observation: M
+Second observation: E
+Decision: PENDING
+Provisional label: None
+
+RECORD 004
+-----------------------------------------------------------------
+Comparison: Original Phase 36 vs Phase 37 — RED
+Position: 4
+First observation: F
+Second observation: O
+Decision: PENDING
+Provisional label: None
+
+RECORD 005
+-----------------------------------------------------------------
+Comparison: Original Phase 36 vs Phase 37 — RED
+Position: 5
+First observation: X
+Second observation: G
+Decision: PENDING
+Provisional label: None
+
+RECORD 006
+-----------------------------------------------------------------
+Comparison: Original Phase 36 vs Phase 37 — RED
+Position: 6
+First observation: F
+Second observation: M
+Decision: PENDING
+Provisional label: None
+
+RECORD 007
+-----------------------------------------------------------------
+Comparison: Original Phase 36 vs Phase 37 — RED
+Position: 7
+First observation: Z
+Second observation: IA/IO
+Decision: PENDING
+Provisional label: None
+
+RECORD 008
+-----------------------------------------------------------------
+Comparison: Original Phase 36 vs Phase 37 — RED
+Position: 8
+First observation: N
+Second observation: F
+Decision: PENDING
+Provisional label: None
+
+RECORD 009
+-----------------------------------------------------------------
+Comparison: Original Phase 36 vs Phase 37 — RED
+Position: 9
+First observation: M
+Second observation: S/Z
+Decision: PENDING
+Provisional label: None
+
+RECORD 010
+-----------------------------------------------------------------
+Comparison: Original Phase 36 vs Phase 37 — RED
+Position: 10
+First observation: X
+Second observation: Y
+Decision: PENDING
+Provisional label: None
+
+RECORD 011
+-----------------------------------------------------------------
+Comparison: Original Phase 36 vs Phase 37 — RED
+Position: 11
+First observation: H
+Second observation: NG/ING
+Decision: PENDING
+Provisional label: None
+
+RECORD 012
+-----------------------------------------------------------------
+Comparison: Original Phase 36 vs Phase 37 — BLACK
+Position: 1
+First observation: P
+Second observation: W
+Decision: PENDING
+Provisional label: None
+
+RECORD 013
+-----------------------------------------------------------------
+Comparison: Original Phase 36 vs Phase 37 — BLACK
+Position: 2
+First observation: I
+Second observation: J
+Decision: PENDING
+Provisional label: None
+
+RECORD 014
+-----------------------------------------------------------------
+Comparison: Original Phase 36 vs Phase 37 — BLACK
+Position: 3
+First observation: X
+Second observation: G
+Decision: PENDING
+Provisional label: None
+
+RECORD 015
+-----------------------------------------------------------------
+Comparison: Original Phase 36 vs Phase 37 — BLACK
+Position: 4
+First observation: F
+Second observation: AE
+Decision: PENDING
+Provisional label: None
+
+RECORD 016
+-----------------------------------------------------------------
+Comparison: Original Phase 36 vs Phase 37 — BLACK
+Position: 5
+First observation: E
+Second observation: F
+Decision: PENDING
+Provisional label: None
+
+RECORD 017
+-----------------------------------------------------------------
+Comparison: Original Phase 36 vs Phase 37 — BLACK
+Position: 6
+First observation: I
+Second observation: J
+Decision: PENDING
+Provisional label: None
+
+RECORD 018
+-----------------------------------------------------------------
+Comparison: Original Phase 36 vs Phase 37 — BLACK
+Position: 7
+First observation: R
+Second observation: OE
+Decision: PENDING
+Provisional label: None
+
+RECORD 019
+-----------------------------------------------------------------
+Comparison: Phase 36 Review Pass 1 vs Phase 37 — RED
+Position: 1
+First observation: I
+Second observation: [UNKNOWN]
+Decision: CONSISTENCY CONFIRMED
+Provisional label: [UNKNOWN]
+Notes: This comparison reflects the same Red Symbol 1 decision. The earlier I observation remains preserved separately.
+
+=================================================================
+PHASE 40 SUMMARY
+=================================================================
+Total comparison records: 19
+Decision records updated: 2
+Pending records: 17
+Provisional UNKNOWN labels: 2
+Automatic corrections: 0
+
+Original observations preserved: YES
+Source files modified: NO
+Translation: NOT ATTEMPTED
+Decryption: NOT TESTED
+
+PHASE 40 COMPLETE
+=================================================================

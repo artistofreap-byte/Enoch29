@@ -1,0 +1,1723 @@
+{
+    "phase": 61,
+    "title": "Baseline Cipher Analysis",
+    "researcher": "Tiffany J. Mathias Bowman",
+    "created_utc": "2026-12-01T00:53:28.090109+00:00",
+    "alphabet": [
+        "F",
+        "U",
+        "TH",
+        "O",
+        "R",
+        "C",
+        "G",
+        "W",
+        "H",
+        "N",
+        "I",
+        "J",
+        "EO",
+        "P",
+        "X",
+        "S",
+        "T",
+        "B",
+        "E",
+        "M",
+        "L",
+        "NG",
+        "D",
+        "OE",
+        "A",
+        "AE",
+        "Y",
+        "IA",
+        "EA"
+    ],
+    "modulus": 29,
+    "normalization_choices": {
+        "IA/IO": "IA",
+        "S/Z": "S",
+        "NG/ING": "NG"
+    },
+    "red": {
+        "section": "RED",
+        "original_tokens": [
+            "[UNKNOWN]",
+            "H",
+            "E",
+            "O",
+            "G",
+            "M",
+            "IA/IO",
+            "F",
+            "S/Z",
+            "Y",
+            "NG/ING"
+        ],
+        "normalized_values": [
+            null,
+            8,
+            18,
+            3,
+            6,
+            19,
+            27,
+            0,
+            15,
+            26,
+            21
+        ],
+        "atbash": [
+            "[UNKNOWN]",
+            "L",
+            "I",
+            "AE",
+            "D",
+            "N",
+            "U",
+            "EA",
+            "P",
+            "TH",
+            "W"
+        ],
+        "caesar_candidates": [
+            {
+                "shift": 0,
+                "tokens": [
+                    "[UNKNOWN]",
+                    "H",
+                    "E",
+                    "O",
+                    "G",
+                    "M",
+                    "IA",
+                    "F",
+                    "S",
+                    "Y",
+                    "NG"
+                ]
+            },
+            {
+                "shift": 1,
+                "tokens": [
+                    "[UNKNOWN]",
+                    "W",
+                    "B",
+                    "TH",
+                    "C",
+                    "E",
+                    "Y",
+                    "EA",
+                    "X",
+                    "AE",
+                    "L"
+                ]
+            },
+            {
+                "shift": 2,
+                "tokens": [
+                    "[UNKNOWN]",
+                    "G",
+                    "T",
+                    "U",
+                    "R",
+                    "B",
+                    "AE",
+                    "IA",
+                    "P",
+                    "A",
+                    "M"
+                ]
+            },
+            {
+                "shift": 3,
+                "tokens": [
+                    "[UNKNOWN]",
+                    "C",
+                    "S",
+                    "F",
+                    "O",
+                    "T",
+                    "A",
+                    "Y",
+                    "EO",
+                    "OE",
+                    "E"
+                ]
+            },
+            {
+                "shift": 4,
+                "tokens": [
+                    "[UNKNOWN]",
+                    "R",
+                    "X",
+                    "EA",
+                    "TH",
+                    "S",
+                    "OE",
+                    "AE",
+                    "J",
+                    "D",
+                    "B"
+                ]
+            },
+            {
+                "shift": 5,
+                "tokens": [
+                    "[UNKNOWN]",
+                    "O",
+                    "P",
+                    "IA",
+                    "U",
+                    "X",
+                    "D",
+                    "A",
+                    "I",
+                    "NG",
+                    "T"
+                ]
+            },
+            {
+                "shift": 6,
+                "tokens": [
+                    "[UNKNOWN]",
+                    "TH",
+                    "EO",
+                    "Y",
+                    "F",
+                    "P",
+                    "NG",
+                    "OE",
+                    "N",
+                    "L",
+                    "S"
+                ]
+            },
+            {
+                "shift": 7,
+                "tokens": [
+                    "[UNKNOWN]",
+                    "U",
+                    "J",
+                    "AE",
+                    "EA",
+                    "EO",
+                    "L",
+                    "D",
+                    "H",
+                    "M",
+                    "X"
+                ]
+            },
+            {
+                "shift": 8,
+                "tokens": [
+                    "[UNKNOWN]",
+                    "F",
+                    "I",
+                    "A",
+                    "IA",
+                    "J",
+                    "M",
+                    "NG",
+                    "W",
+                    "E",
+                    "P"
+                ]
+            },
+            {
+                "shift": 9,
+                "tokens": [
+                    "[UNKNOWN]",
+                    "EA",
+                    "N",
+                    "OE",
+                    "Y",
+                    "I",
+                    "E",
+                    "L",
+                    "G",
+                    "B",
+                    "EO"
+                ]
+            },
+            {
+                "shift": 10,
+                "tokens": [
+                    "[UNKNOWN]",
+                    "IA",
+                    "H",
+                    "D",
+                    "AE",
+                    "N",
+                    "B",
+                    "M",
+                    "C",
+                    "T",
+                    "J"
+                ]
+            },
+            {
+                "shift": 11,
+                "tokens": [
+                    "[UNKNOWN]",
+                    "Y",
+                    "W",
+                    "NG",
+                    "A",
+                    "H",
+                    "T",
+                    "E",
+                    "R",
+                    "S",
+                    "I"
+                ]
+            },
+            {
+                "shift": 12,
+                "tokens": [
+                    "[UNKNOWN]",
+                    "AE",
+                    "G",
+                    "L",
+                    "OE",
+                    "W",
+                    "S",
+                    "B",
+                    "O",
+                    "X",
+                    "N"
+                ]
+            },
+            {
+                "shift": 13,
+                "tokens": [
+                    "[UNKNOWN]",
+                    "A",
+                    "C",
+                    "M",
+                    "D",
+                    "G",
+                    "X",
+                    "T",
+                    "TH",
+                    "P",
+                    "H"
+                ]
+            },
+            {
+                "shift": 14,
+                "tokens": [
+                    "[UNKNOWN]",
+                    "OE",
+                    "R",
+                    "E",
+                    "NG",
+                    "C",
+                    "P",
+                    "S",
+                    "U",
+                    "EO",
+                    "W"
+                ]
+            },
+            {
+                "shift": 15,
+                "tokens": [
+                    "[UNKNOWN]",
+                    "D",
+                    "O",
+                    "B",
+                    "L",
+                    "R",
+                    "EO",
+                    "X",
+                    "F",
+                    "J",
+                    "G"
+                ]
+            },
+            {
+                "shift": 16,
+                "tokens": [
+                    "[UNKNOWN]",
+                    "NG",
+                    "TH",
+                    "T",
+                    "M",
+                    "O",
+                    "J",
+                    "P",
+                    "EA",
+                    "I",
+                    "C"
+                ]
+            },
+            {
+                "shift": 17,
+                "tokens": [
+                    "[UNKNOWN]",
+                    "L",
+                    "U",
+                    "S",
+                    "E",
+                    "TH",
+                    "I",
+                    "EO",
+                    "IA",
+                    "N",
+                    "R"
+                ]
+            },
+            {
+                "shift": 18,
+                "tokens": [
+                    "[UNKNOWN]",
+                    "M",
+                    "F",
+                    "X",
+                    "B",
+                    "U",
+                    "N",
+                    "J",
+                    "Y",
+                    "H",
+                    "O"
+                ]
+            },
+            {
+                "shift": 19,
+                "tokens": [
+                    "[UNKNOWN]",
+                    "E",
+                    "EA",
+                    "P",
+                    "T",
+                    "F",
+                    "H",
+                    "I",
+                    "AE",
+                    "W",
+                    "TH"
+                ]
+            },
+            {
+                "shift": 20,
+                "tokens": [
+                    "[UNKNOWN]",
+                    "B",
+                    "IA",
+                    "EO",
+                    "S",
+                    "EA",
+                    "W",
+                    "N",
+                    "A",
+                    "G",
+                    "U"
+                ]
+            },
+            {
+                "shift": 21,
+                "tokens": [
+                    "[UNKNOWN]",
+                    "T",
+                    "Y",
+                    "J",
+                    "X",
+                    "IA",
+                    "G",
+                    "H",
+                    "OE",
+                    "C",
+                    "F"
+                ]
+            },
+            {
+                "shift": 22,
+                "tokens": [
+                    "[UNKNOWN]",
+                    "S",
+                    "AE",
+                    "I",
+                    "P",
+                    "Y",
+                    "C",
+                    "W",
+                    "D",
+                    "R",
+                    "EA"
+                ]
+            },
+            {
+                "shift": 23,
+                "tokens": [
+                    "[UNKNOWN]",
+                    "X",
+                    "A",
+                    "N",
+                    "EO",
+                    "AE",
+                    "R",
+                    "G",
+                    "NG",
+                    "O",
+                    "IA"
+                ]
+            },
+            {
+                "shift": 24,
+                "tokens": [
+                    "[UNKNOWN]",
+                    "P",
+                    "OE",
+                    "H",
+                    "J",
+                    "A",
+                    "O",
+                    "C",
+                    "L",
+                    "TH",
+                    "Y"
+                ]
+            },
+            {
+                "shift": 25,
+                "tokens": [
+                    "[UNKNOWN]",
+                    "EO",
+                    "D",
+                    "W",
+                    "I",
+                    "OE",
+                    "TH",
+                    "R",
+                    "M",
+                    "U",
+                    "AE"
+                ]
+            },
+            {
+                "shift": 26,
+                "tokens": [
+                    "[UNKNOWN]",
+                    "J",
+                    "NG",
+                    "G",
+                    "N",
+                    "D",
+                    "U",
+                    "O",
+                    "E",
+                    "F",
+                    "A"
+                ]
+            },
+            {
+                "shift": 27,
+                "tokens": [
+                    "[UNKNOWN]",
+                    "I",
+                    "L",
+                    "C",
+                    "H",
+                    "NG",
+                    "F",
+                    "TH",
+                    "B",
+                    "EA",
+                    "OE"
+                ]
+            },
+            {
+                "shift": 28,
+                "tokens": [
+                    "[UNKNOWN]",
+                    "N",
+                    "M",
+                    "R",
+                    "W",
+                    "L",
+                    "EA",
+                    "U",
+                    "T",
+                    "IA",
+                    "D"
+                ]
+            }
+        ]
+    },
+    "black": {
+        "section": "BLACK",
+        "original_tokens": [
+            "W",
+            "J",
+            "G",
+            "AE",
+            "F",
+            "J",
+            "OE"
+        ],
+        "normalized_values": [
+            7,
+            11,
+            6,
+            25,
+            0,
+            11,
+            23
+        ],
+        "atbash": [
+            "NG",
+            "B",
+            "D",
+            "O",
+            "EA",
+            "B",
+            "C"
+        ],
+        "caesar_candidates": [
+            {
+                "shift": 0,
+                "tokens": [
+                    "W",
+                    "J",
+                    "G",
+                    "AE",
+                    "F",
+                    "J",
+                    "OE"
+                ]
+            },
+            {
+                "shift": 1,
+                "tokens": [
+                    "G",
+                    "I",
+                    "C",
+                    "A",
+                    "EA",
+                    "I",
+                    "D"
+                ]
+            },
+            {
+                "shift": 2,
+                "tokens": [
+                    "C",
+                    "N",
+                    "R",
+                    "OE",
+                    "IA",
+                    "N",
+                    "NG"
+                ]
+            },
+            {
+                "shift": 3,
+                "tokens": [
+                    "R",
+                    "H",
+                    "O",
+                    "D",
+                    "Y",
+                    "H",
+                    "L"
+                ]
+            },
+            {
+                "shift": 4,
+                "tokens": [
+                    "O",
+                    "W",
+                    "TH",
+                    "NG",
+                    "AE",
+                    "W",
+                    "M"
+                ]
+            },
+            {
+                "shift": 5,
+                "tokens": [
+                    "TH",
+                    "G",
+                    "U",
+                    "L",
+                    "A",
+                    "G",
+                    "E"
+                ]
+            },
+            {
+                "shift": 6,
+                "tokens": [
+                    "U",
+                    "C",
+                    "F",
+                    "M",
+                    "OE",
+                    "C",
+                    "B"
+                ]
+            },
+            {
+                "shift": 7,
+                "tokens": [
+                    "F",
+                    "R",
+                    "EA",
+                    "E",
+                    "D",
+                    "R",
+                    "T"
+                ]
+            },
+            {
+                "shift": 8,
+                "tokens": [
+                    "EA",
+                    "O",
+                    "IA",
+                    "B",
+                    "NG",
+                    "O",
+                    "S"
+                ]
+            },
+            {
+                "shift": 9,
+                "tokens": [
+                    "IA",
+                    "TH",
+                    "Y",
+                    "T",
+                    "L",
+                    "TH",
+                    "X"
+                ]
+            },
+            {
+                "shift": 10,
+                "tokens": [
+                    "Y",
+                    "U",
+                    "AE",
+                    "S",
+                    "M",
+                    "U",
+                    "P"
+                ]
+            },
+            {
+                "shift": 11,
+                "tokens": [
+                    "AE",
+                    "F",
+                    "A",
+                    "X",
+                    "E",
+                    "F",
+                    "EO"
+                ]
+            },
+            {
+                "shift": 12,
+                "tokens": [
+                    "A",
+                    "EA",
+                    "OE",
+                    "P",
+                    "B",
+                    "EA",
+                    "J"
+                ]
+            },
+            {
+                "shift": 13,
+                "tokens": [
+                    "OE",
+                    "IA",
+                    "D",
+                    "EO",
+                    "T",
+                    "IA",
+                    "I"
+                ]
+            },
+            {
+                "shift": 14,
+                "tokens": [
+                    "D",
+                    "Y",
+                    "NG",
+                    "J",
+                    "S",
+                    "Y",
+                    "N"
+                ]
+            },
+            {
+                "shift": 15,
+                "tokens": [
+                    "NG",
+                    "AE",
+                    "L",
+                    "I",
+                    "X",
+                    "AE",
+                    "H"
+                ]
+            },
+            {
+                "shift": 16,
+                "tokens": [
+                    "L",
+                    "A",
+                    "M",
+                    "N",
+                    "P",
+                    "A",
+                    "W"
+                ]
+            },
+            {
+                "shift": 17,
+                "tokens": [
+                    "M",
+                    "OE",
+                    "E",
+                    "H",
+                    "EO",
+                    "OE",
+                    "G"
+                ]
+            },
+            {
+                "shift": 18,
+                "tokens": [
+                    "E",
+                    "D",
+                    "B",
+                    "W",
+                    "J",
+                    "D",
+                    "C"
+                ]
+            },
+            {
+                "shift": 19,
+                "tokens": [
+                    "B",
+                    "NG",
+                    "T",
+                    "G",
+                    "I",
+                    "NG",
+                    "R"
+                ]
+            },
+            {
+                "shift": 20,
+                "tokens": [
+                    "T",
+                    "L",
+                    "S",
+                    "C",
+                    "N",
+                    "L",
+                    "O"
+                ]
+            },
+            {
+                "shift": 21,
+                "tokens": [
+                    "S",
+                    "M",
+                    "X",
+                    "R",
+                    "H",
+                    "M",
+                    "TH"
+                ]
+            },
+            {
+                "shift": 22,
+                "tokens": [
+                    "X",
+                    "E",
+                    "P",
+                    "O",
+                    "W",
+                    "E",
+                    "U"
+                ]
+            },
+            {
+                "shift": 23,
+                "tokens": [
+                    "P",
+                    "B",
+                    "EO",
+                    "TH",
+                    "G",
+                    "B",
+                    "F"
+                ]
+            },
+            {
+                "shift": 24,
+                "tokens": [
+                    "EO",
+                    "T",
+                    "J",
+                    "U",
+                    "C",
+                    "T",
+                    "EA"
+                ]
+            },
+            {
+                "shift": 25,
+                "tokens": [
+                    "J",
+                    "S",
+                    "I",
+                    "F",
+                    "R",
+                    "S",
+                    "IA"
+                ]
+            },
+            {
+                "shift": 26,
+                "tokens": [
+                    "I",
+                    "X",
+                    "N",
+                    "EA",
+                    "O",
+                    "X",
+                    "Y"
+                ]
+            },
+            {
+                "shift": 27,
+                "tokens": [
+                    "N",
+                    "P",
+                    "H",
+                    "IA",
+                    "TH",
+                    "P",
+                    "AE"
+                ]
+            },
+            {
+                "shift": 28,
+                "tokens": [
+                    "H",
+                    "EO",
+                    "W",
+                    "Y",
+                    "U",
+                    "EO",
+                    "A"
+                ]
+            }
+        ]
+    },
+    "combined": {
+        "section": "COMBINED",
+        "original_tokens": [
+            "[UNKNOWN]",
+            "H",
+            "E",
+            "O",
+            "G",
+            "M",
+            "IA/IO",
+            "F",
+            "S/Z",
+            "Y",
+            "NG/ING",
+            "W",
+            "J",
+            "G",
+            "AE",
+            "F",
+            "J",
+            "OE"
+        ],
+        "normalized_values": [
+            null,
+            8,
+            18,
+            3,
+            6,
+            19,
+            27,
+            0,
+            15,
+            26,
+            21,
+            7,
+            11,
+            6,
+            25,
+            0,
+            11,
+            23
+        ],
+        "atbash": [
+            "[UNKNOWN]",
+            "L",
+            "I",
+            "AE",
+            "D",
+            "N",
+            "U",
+            "EA",
+            "P",
+            "TH",
+            "W",
+            "NG",
+            "B",
+            "D",
+            "O",
+            "EA",
+            "B",
+            "C"
+        ],
+        "caesar_candidates": [
+            {
+                "shift": 0,
+                "tokens": [
+                    "[UNKNOWN]",
+                    "H",
+                    "E",
+                    "O",
+                    "G",
+                    "M",
+                    "IA",
+                    "F",
+                    "S",
+                    "Y",
+                    "NG",
+                    "W",
+                    "J",
+                    "G",
+                    "AE",
+                    "F",
+                    "J",
+                    "OE"
+                ]
+            },
+            {
+                "shift": 1,
+                "tokens": [
+                    "[UNKNOWN]",
+                    "W",
+                    "B",
+                    "TH",
+                    "C",
+                    "E",
+                    "Y",
+                    "EA",
+                    "X",
+                    "AE",
+                    "L",
+                    "G",
+                    "I",
+                    "C",
+                    "A",
+                    "EA",
+                    "I",
+                    "D"
+                ]
+            },
+            {
+                "shift": 2,
+                "tokens": [
+                    "[UNKNOWN]",
+                    "G",
+                    "T",
+                    "U",
+                    "R",
+                    "B",
+                    "AE",
+                    "IA",
+                    "P",
+                    "A",
+                    "M",
+                    "C",
+                    "N",
+                    "R",
+                    "OE",
+                    "IA",
+                    "N",
+                    "NG"
+                ]
+            },
+            {
+                "shift": 3,
+                "tokens": [
+                    "[UNKNOWN]",
+                    "C",
+                    "S",
+                    "F",
+                    "O",
+                    "T",
+                    "A",
+                    "Y",
+                    "EO",
+                    "OE",
+                    "E",
+                    "R",
+                    "H",
+                    "O",
+                    "D",
+                    "Y",
+                    "H",
+                    "L"
+                ]
+            },
+            {
+                "shift": 4,
+                "tokens": [
+                    "[UNKNOWN]",
+                    "R",
+                    "X",
+                    "EA",
+                    "TH",
+                    "S",
+                    "OE",
+                    "AE",
+                    "J",
+                    "D",
+                    "B",
+                    "O",
+                    "W",
+                    "TH",
+                    "NG",
+                    "AE",
+                    "W",
+                    "M"
+                ]
+            },
+            {
+                "shift": 5,
+                "tokens": [
+                    "[UNKNOWN]",
+                    "O",
+                    "P",
+                    "IA",
+                    "U",
+                    "X",
+                    "D",
+                    "A",
+                    "I",
+                    "NG",
+                    "T",
+                    "TH",
+                    "G",
+                    "U",
+                    "L",
+                    "A",
+                    "G",
+                    "E"
+                ]
+            },
+            {
+                "shift": 6,
+                "tokens": [
+                    "[UNKNOWN]",
+                    "TH",
+                    "EO",
+                    "Y",
+                    "F",
+                    "P",
+                    "NG",
+                    "OE",
+                    "N",
+                    "L",
+                    "S",
+                    "U",
+                    "C",
+                    "F",
+                    "M",
+                    "OE",
+                    "C",
+                    "B"
+                ]
+            },
+            {
+                "shift": 7,
+                "tokens": [
+                    "[UNKNOWN]",
+                    "U",
+                    "J",
+                    "AE",
+                    "EA",
+                    "EO",
+                    "L",
+                    "D",
+                    "H",
+                    "M",
+                    "X",
+                    "F",
+                    "R",
+                    "EA",
+                    "E",
+                    "D",
+                    "R",
+                    "T"
+                ]
+            },
+            {
+                "shift": 8,
+                "tokens": [
+                    "[UNKNOWN]",
+                    "F",
+                    "I",
+                    "A",
+                    "IA",
+                    "J",
+                    "M",
+                    "NG",
+                    "W",
+                    "E",
+                    "P",
+                    "EA",
+                    "O",
+                    "IA",
+                    "B",
+                    "NG",
+                    "O",
+                    "S"
+                ]
+            },
+            {
+                "shift": 9,
+                "tokens": [
+                    "[UNKNOWN]",
+                    "EA",
+                    "N",
+                    "OE",
+                    "Y",
+                    "I",
+                    "E",
+                    "L",
+                    "G",
+                    "B",
+                    "EO",
+                    "IA",
+                    "TH",
+                    "Y",
+                    "T",
+                    "L",
+                    "TH",
+                    "X"
+                ]
+            },
+            {
+                "shift": 10,
+                "tokens": [
+                    "[UNKNOWN]",
+                    "IA",
+                    "H",
+                    "D",
+                    "AE",
+                    "N",
+                    "B",
+                    "M",
+                    "C",
+                    "T",
+                    "J",
+                    "Y",
+                    "U",
+                    "AE",
+                    "S",
+                    "M",
+                    "U",
+                    "P"
+                ]
+            },
+            {
+                "shift": 11,
+                "tokens": [
+                    "[UNKNOWN]",
+                    "Y",
+                    "W",
+                    "NG",
+                    "A",
+                    "H",
+                    "T",
+                    "E",
+                    "R",
+                    "S",
+                    "I",
+                    "AE",
+                    "F",
+                    "A",
+                    "X",
+                    "E",
+                    "F",
+                    "EO"
+                ]
+            },
+            {
+                "shift": 12,
+                "tokens": [
+                    "[UNKNOWN]",
+                    "AE",
+                    "G",
+                    "L",
+                    "OE",
+                    "W",
+                    "S",
+                    "B",
+                    "O",
+                    "X",
+                    "N",
+                    "A",
+                    "EA",
+                    "OE",
+                    "P",
+                    "B",
+                    "EA",
+                    "J"
+                ]
+            },
+            {
+                "shift": 13,
+                "tokens": [
+                    "[UNKNOWN]",
+                    "A",
+                    "C",
+                    "M",
+                    "D",
+                    "G",
+                    "X",
+                    "T",
+                    "TH",
+                    "P",
+                    "H",
+                    "OE",
+                    "IA",
+                    "D",
+                    "EO",
+                    "T",
+                    "IA",
+                    "I"
+                ]
+            },
+            {
+                "shift": 14,
+                "tokens": [
+                    "[UNKNOWN]",
+                    "OE",
+                    "R",
+                    "E",
+                    "NG",
+                    "C",
+                    "P",
+                    "S",
+                    "U",
+                    "EO",
+                    "W",
+                    "D",
+                    "Y",
+                    "NG",
+                    "J",
+                    "S",
+                    "Y",
+                    "N"
+                ]
+            },
+            {
+                "shift": 15,
+                "tokens": [
+                    "[UNKNOWN]",
+                    "D",
+                    "O",
+                    "B",
+                    "L",
+                    "R",
+                    "EO",
+                    "X",
+                    "F",
+                    "J",
+                    "G",
+                    "NG",
+                    "AE",
+                    "L",
+                    "I",
+                    "X",
+                    "AE",
+                    "H"
+                ]
+            },
+            {
+                "shift": 16,
+                "tokens": [
+                    "[UNKNOWN]",
+                    "NG",
+                    "TH",
+                    "T",
+                    "M",
+                    "O",
+                    "J",
+                    "P",
+                    "EA",
+                    "I",
+                    "C",
+                    "L",
+                    "A",
+                    "M",
+                    "N",
+                    "P",
+                    "A",
+                    "W"
+                ]
+            },
+            {
+                "shift": 17,
+                "tokens": [
+                    "[UNKNOWN]",
+                    "L",
+                    "U",
+                    "S",
+                    "E",
+                    "TH",
+                    "I",
+                    "EO",
+                    "IA",
+                    "N",
+                    "R",
+                    "M",
+                    "OE",
+                    "E",
+                    "H",
+                    "EO",
+                    "OE",
+                    "G"
+                ]
+            },
+            {
+                "shift": 18,
+                "tokens": [
+                    "[UNKNOWN]",
+                    "M",
+                    "F",
+                    "X",
+                    "B",
+                    "U",
+                    "N",
+                    "J",
+                    "Y",
+                    "H",
+                    "O",
+                    "E",
+                    "D",
+                    "B",
+                    "W",
+                    "J",
+                    "D",
+                    "C"
+                ]
+            },
+            {
+                "shift": 19,
+                "tokens": [
+                    "[UNKNOWN]",
+                    "E",
+                    "EA",
+                    "P",
+                    "T",
+                    "F",
+                    "H",
+                    "I",
+                    "AE",
+                    "W",
+                    "TH",
+                    "B",
+                    "NG",
+                    "T",
+                    "G",
+                    "I",
+                    "NG",
+                    "R"
+                ]
+            },
+            {
+                "shift": 20,
+                "tokens": [
+                    "[UNKNOWN]",
+                    "B",
+                    "IA",
+                    "EO",
+                    "S",
+                    "EA",
+                    "W",
+                    "N",
+                    "A",
+                    "G",
+                    "U",
+                    "T",
+                    "L",
+                    "S",
+                    "C",
+                    "N",
+                    "L",
+                    "O"
+                ]
+            },
+            {
+                "shift": 21,
+                "tokens": [
+                    "[UNKNOWN]",
+                    "T",
+                    "Y",
+                    "J",
+                    "X",
+                    "IA",
+                    "G",
+                    "H",
+                    "OE",
+                    "C",
+                    "F",
+                    "S",
+                    "M",
+                    "X",
+                    "R",
+                    "H",
+                    "M",
+                    "TH"
+                ]
+            },
+            {
+                "shift": 22,
+                "tokens": [
+                    "[UNKNOWN]",
+                    "S",
+                    "AE",
+                    "I",
+                    "P",
+                    "Y",
+                    "C",
+                    "W",
+                    "D",
+                    "R",
+                    "EA",
+                    "X",
+                    "E",
+                    "P",
+                    "O",
+                    "W",
+                    "E",
+                    "U"
+                ]
+            },
+            {
+                "shift": 23,
+                "tokens": [
+                    "[UNKNOWN]",
+                    "X",
+                    "A",
+                    "N",
+                    "EO",
+                    "AE",
+                    "R",
+                    "G",
+                    "NG",
+                    "O",
+                    "IA",
+                    "P",
+                    "B",
+                    "EO",
+                    "TH",
+                    "G",
+                    "B",
+                    "F"
+                ]
+            },
+            {
+                "shift": 24,
+                "tokens": [
+                    "[UNKNOWN]",
+                    "P",
+                    "OE",
+                    "H",
+                    "J",
+                    "A",
+                    "O",
+                    "C",
+                    "L",
+                    "TH",
+                    "Y",
+                    "EO",
+                    "T",
+                    "J",
+                    "U",
+                    "C",
+                    "T",
+                    "EA"
+                ]
+            },
+            {
+                "shift": 25,
+                "tokens": [
+                    "[UNKNOWN]",
+                    "EO",
+                    "D",
+                    "W",
+                    "I",
+                    "OE",
+                    "TH",
+                    "R",
+                    "M",
+                    "U",
+                    "AE",
+                    "J",
+                    "S",
+                    "I",
+                    "F",
+                    "R",
+                    "S",
+                    "IA"
+                ]
+            },
+            {
+                "shift": 26,
+                "tokens": [
+                    "[UNKNOWN]",
+                    "J",
+                    "NG",
+                    "G",
+                    "N",
+                    "D",
+                    "U",
+                    "O",
+                    "E",
+                    "F",
+                    "A",
+                    "I",
+                    "X",
+                    "N",
+                    "EA",
+                    "O",
+                    "X",
+                    "Y"
+                ]
+            },
+            {
+                "shift": 27,
+                "tokens": [
+                    "[UNKNOWN]",
+                    "I",
+                    "L",
+                    "C",
+                    "H",
+                    "NG",
+                    "F",
+                    "TH",
+                    "B",
+                    "EA",
+                    "OE",
+                    "N",
+                    "P",
+                    "H",
+                    "IA",
+                    "TH",
+                    "P",
+                    "AE"
+                ]
+            },
+            {
+                "shift": 28,
+                "tokens": [
+                    "[UNKNOWN]",
+                    "N",
+                    "M",
+                    "R",
+                    "W",
+                    "L",
+                    "EA",
+                    "U",
+                    "T",
+                    "IA",
+                    "D",
+                    "H",
+                    "EO",
+                    "W",
+                    "Y",
+                    "U",
+                    "EO",
+                    "A"
+                ]
+            }
+        ]
+    },
+    "atbash": {
+        "red": [
+            "[UNKNOWN]",
+            "L",
+            "I",
+            "AE",
+            "D",
+            "N",
+            "U",
+            "EA",
+            "P",
+            "TH",
+            "W"
+        ],
+        "black": [
+            "NG",
+            "B",
+            "D",
+            "O",
+            "EA",
+            "B",
+            "C"
+        ],
+        "combined": [
+            "[UNKNOWN]",
+            "L",
+            "I",
+            "AE",
+            "D",
+            "N",
+            "U",
+            "EA",
+            "P",
+            "TH",
+            "W",
+            "NG",
+            "B",
+            "D",
+            "O",
+            "EA",
+            "B",
+            "C"
+        ]
+    },
+    "validation": {
+        "29 alphabet tokens": true,
+        "11 red positions": true,
+        "7 black positions": true,
+        "18 combined positions": true,
+        "1 unknown position": true,
+        "29 Caesar shifts tested": true,
+        "Atbash preserves position count": true
+    },
+    "limitations": [
+        "One symbol remains unknown.",
+        "Ambiguous labels use explicitly recorded normalization choices.",
+        "Caesar and Atbash results are exploratory candidates.",
+        "No plaintext has been established.",
+        "No historical cipher method has been established."
+    ]
+}

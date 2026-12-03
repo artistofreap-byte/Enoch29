@@ -1,0 +1,98 @@
+================================================================
+ENOCH-29 — PHASE 72 RESULTS
+================================================================
+
+SOURCE
+File: phase60_master_transcription.json
+SHA256: fc83935f9af7c77b0456651d4047f1aff77b61f259271f164a05416223817b4d
+
+PRIMARY WORKING TRANSCRIPTION
+Red:   [UNKNOWN] H E O G M IA/IO F S/Z Y NG/ING
+Black: W J G AE F J OE
+
+UNRESOLVED POSITIONS
+Red positions: 1, 7, 9, 11
+Black positions: none
+
+SEQUENCE LAG ANALYSIS
+
+RED
+Lag 1: valid_pairs=4, resultant=0.6311751200635072
+Lag 2: valid_pairs=5, resultant=0.3714946874978295
+Lag 3: valid_pairs=3, resultant=0.8161724026852943
+Lag 4: valid_pairs=3, resultant=0.36272464679456423
+Lag 5: valid_pairs=2, resultant=0.5611870653623823
+Lag 6: valid_pairs=2, resultant=0.9766205557100867
+Lag 7: valid_pairs=1, resultant=1.0
+Lag 8: valid_pairs=1, resultant=1.0
+
+BLACK
+Lag 1: valid_pairs=6, resultant=0.18089855354880469
+Lag 2: valid_pairs=5, resultant=0.4388900550240023
+Lag 3: valid_pairs=4, resultant=0.2287346321449771
+Lag 4: valid_pairs=3, resultant=0.508961944248098
+Lag 5: valid_pairs=2, resultant=0.6473862847818277
+Lag 6: valid_pairs=1, resultant=1.0
+Lag 7: valid_pairs=0, resultant=None
+Lag 8: valid_pairs=0, resultant=None
+
+COMBINED
+Lag 1: valid_pairs=10, resultant=0.35544124664141175
+Lag 2: valid_pairs=11, resultant=0.32106045971721536
+Lag 3: valid_pairs=8, resultant=0.28115534686497434
+Lag 4: valid_pairs=8, resultant=0.1868114638261509
+Lag 5: valid_pairs=6, resultant=0.3068916180611914
+Lag 6: valid_pairs=6, resultant=0.22872212003448822
+Lag 7: valid_pairs=5, resultant=0.10707145852576556
+Lag 8: valid_pairs=6, resultant=0.20644869649920772
+
+SENSITIVITY CONDITIONS
+
+primary_all_unresolved_excluded
+Known symbols: 14
+Unresolved positions: [1, 7, 9, 11]
+
+exclude_IA_IO_only
+Known symbols: 14
+Unresolved positions: [1, 7, 9, 11]
+
+exclude_S_Z_only
+Known symbols: 14
+Unresolved positions: [1, 7, 9, 11]
+
+exclude_NG_ING_only
+Known symbols: 14
+Unresolved positions: [1, 7, 9, 11]
+
+RED RANDOMIZATION TEST
+trials: 10000
+random_seed: 20261130
+lag3_observed: 0.8161724026852943
+lag3_random_mean: 0.5400047564039336
+lag3_exceedances: 1832
+lag3_plus_one_fraction: 0.1832816718328167
+maximum_observed: 1.0
+maximum_random_mean: 1.0
+maximum_exceedances: 9275
+maximum_plus_one_fraction: 0.9275072492750724
+
+VALIDATION
+PASS: phase60_master_file_exists
+PASS: red_has_11_positions
+PASS: black_has_7_positions
+PASS: combined_has_18_positions
+PASS: red_unknown_and_ambiguous_positions_preserved
+PASS: black_has_no_unresolved_positions
+PASS: all_values_within_modulus
+PASS: eight_lags_tested
+PASS: four_sensitivity_conditions_created
+PASS: randomization_trials_completed
+PASS: source_file_hash_recorded
+
+TOTAL: 11/11 checks passed
+
+SCIENTIFIC LIMITATIONS
+- Ambiguous readings were excluded, not assigned invented values.
+- Original symbol positions were preserved.
+- Randomization is exploratory and depends on the chosen null model.
+- No plaintext or historical cipher has been established.

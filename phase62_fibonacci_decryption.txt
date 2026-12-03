@@ -1,0 +1,71 @@
+ENOCH-29 — PHASE 62
+FIBONACCI DECRYPTION EXPERIMENT
+======================================================================
+
+Researcher: Tiffany J. Mathias Bowman
+
+FORMULA:
+P[i] = (C[i] - K[i] + F[i] - O) mod 29
+
+Key: [3, 5]
+Fibonacci seed: (3, 5)
+Calendar offset: 16
+
+CONTINUOUS — OFFSET 16:
+[UNKNOWN] NG W A H O C I A G TH T D T N P F S
+
+CONTINUOUS — OFFSET 0:
+[UNKNOWN] H OE J A M NG Y J D E O N O AE F T TH
+
+RED RESET — OFFSET 16:
+[UNKNOWN] NG W A H O C I A G TH
+
+BLACK RESET — OFFSET 16:
+L A A B TH A U
+
+UNKNOWN SYMBOL CANDIDATES:
+Value 00: P
+Value 01: X
+Value 02: S
+Value 03: T
+Value 04: B
+Value 05: E
+Value 06: M
+Value 07: L
+Value 08: NG
+Value 09: D
+Value 10: OE
+Value 11: A
+Value 12: AE
+Value 13: Y
+Value 14: IA
+Value 15: EA
+Value 16: F
+Value 17: U
+Value 18: TH
+Value 19: O
+Value 20: R
+Value 21: C
+Value 22: G
+Value 23: W
+Value 24: H
+Value 25: N
+Value 26: I
+Value 27: J
+Value 28: EO
+
+VALIDATION RESULTS:
+PASS: 29-token alphabet
+PASS: 18 combined positions
+PASS: One unknown preserved
+PASS: Calendar offset equals 16
+PASS: Fibonacci stream length is 18
+PASS: 29 unknown candidates tested
+PASS: Continuous output preserves 18 positions
+PASS: Separate red output preserves 11 positions
+PASS: Separate black output preserves 7 positions
+
+Plaintext established: NO
+Historical cipher rule established: NO
+
+PHASE 62 COMPLETED SUCCESSFULLY.

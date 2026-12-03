@@ -1,0 +1,41 @@
+{
+    "phase": 87,
+    "title": "Double SHA-256 and Binary Hash Experiment",
+    "timestamp_utc": "2026-12-03T03:56:48.100991+00:00",
+    "original_fingerprint": "2f9ea0d52814ee9e518860be8aae5ba0330738765156d80fef2973ab461c8fde",
+    "tests": [
+        {
+            "test": 1,
+            "name": "Original hash as UTF-8 text",
+            "input": "2f9ea0d52814ee9e518860be8aae5ba0330738765156d80fef2973ab461c8fde",
+            "input_encoding": "UTF-8",
+            "input_bytes": 64,
+            "sha256": "12b7fe5d3c881a2a1992b2dbe034aeacc379058b15e92385034a4fdd90c996b1"
+        },
+        {
+            "test": 2,
+            "name": "Original hash decoded into raw bytes",
+            "input": "2f9ea0d52814ee9e518860be8aae5ba0330738765156d80fef2973ab461c8fde",
+            "input_encoding": "Hex decoded to bytes",
+            "input_bytes": 32,
+            "sha256": "287a6cb64859f33886cc4b58deb43d75102cb25087cf4f67e35cdb60035e846a"
+        },
+        {
+            "test": 3,
+            "name": "Double hash as UTF-8 text",
+            "input": "12b7fe5d3c881a2a1992b2dbe034aeacc379058b15e92385034a4fdd90c996b1",
+            "input_encoding": "UTF-8",
+            "input_bytes": 64,
+            "sha256": "7a784b21fee9058fb7e81b6cf3a14f7aaea9397d9c132b6981b3b37ba008ba58"
+        }
+    ],
+    "online_calculator_expected": "12b7fe5d3c881a2a1992b2dbe034aeacc379058b15e92385034a4fdd90c996b1",
+    "online_calculator_match": true,
+    "text_and_binary_results_differ": true,
+    "limitations": [
+        "Hashing is not decryption.",
+        "Different input encodings produce different fingerprints.",
+        "These experiments do not establish external provenance.",
+        "No hidden message is inferred from the hash values."
+    ]
+}

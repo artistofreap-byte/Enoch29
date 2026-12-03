@@ -1,0 +1,174 @@
+{
+    "phase": 80,
+    "title": "Hash Origin Investigation",
+    "researcher": "Tiffany J. Mathias Bowman",
+    "created_utc": "2026-12-03T03:31:18.573361+00:00",
+    "input_file": "phase79_hash_discovery.json",
+    "summary": {
+        "candidate_occurrences": 7,
+        "unique_candidate_values": 3,
+        "matches_known_reports": 3,
+        "unmatched_occurrences": 4,
+        "duplicate_values": 2,
+        "image_files_found": 1
+    },
+    "candidate_records": [
+        {
+            "file": "phase34_source_verification.json",
+            "line": 14,
+            "format": "SHA256_length_64",
+            "value": "65014db2e059ad9a16c1896d64446482ee6d9499480c082ba44a895d83ff815c",
+            "matches_known_report": true,
+            "matching_reports": [
+                "phase34_source_verification.json",
+                "phase35_rune_image_analysis.json"
+            ],
+            "classification": "MATCHES_KNOWN_REPORT"
+        },
+        {
+            "file": "phase35_rune_image_analysis.json",
+            "line": 13,
+            "format": "SHA256_length_64",
+            "value": "65014db2e059ad9a16c1896d64446482ee6d9499480c082ba44a895d83ff815c",
+            "matches_known_report": true,
+            "matching_reports": [
+                "phase34_source_verification.json",
+                "phase35_rune_image_analysis.json"
+            ],
+            "classification": "MATCHES_KNOWN_REPORT"
+        },
+        {
+            "file": "phase35_rune_image_analysis.json",
+            "line": 18,
+            "format": "SHA256_length_64",
+            "value": "6694f021070ce69af31bb20e745f2d4376384fe8cb43e1db4c832e8ce8e869f2",
+            "matches_known_report": true,
+            "matching_reports": [
+                "phase35_rune_image_analysis.json"
+            ],
+            "classification": "MATCHES_KNOWN_REPORT"
+        },
+        {
+            "file": "phase72_transcription_sensitivity.json",
+            "line": 6,
+            "format": "SHA256_length_64",
+            "value": "fc83935f9af7c77b0456651d4047f1aff77b61f259271f164a05416223817b4d",
+            "matches_known_report": false,
+            "matching_reports": [],
+            "classification": "UNMATCHED_HEXADECIMAL_CANDIDATE"
+        },
+        {
+            "file": "phase72_transcription_sensitivity.txt",
+            "line": 7,
+            "format": "SHA256_length_64",
+            "value": "fc83935f9af7c77b0456651d4047f1aff77b61f259271f164a05416223817b4d",
+            "matches_known_report": false,
+            "matching_reports": [],
+            "classification": "UNMATCHED_HEXADECIMAL_CANDIDATE"
+        },
+        {
+            "file": "phase73_transposition_analysis.json",
+            "line": 6,
+            "format": "SHA256_length_64",
+            "value": "fc83935f9af7c77b0456651d4047f1aff77b61f259271f164a05416223817b4d",
+            "matches_known_report": false,
+            "matching_reports": [],
+            "classification": "UNMATCHED_HEXADECIMAL_CANDIDATE"
+        },
+        {
+            "file": "phase74_periodic_block_analysis.json",
+            "line": 6,
+            "format": "SHA256_length_64",
+            "value": "fc83935f9af7c77b0456651d4047f1aff77b61f259271f164a05416223817b4d",
+            "matches_known_report": false,
+            "matching_reports": [],
+            "classification": "UNMATCHED_HEXADECIMAL_CANDIDATE"
+        }
+    ],
+    "duplicate_candidates": {
+        "65014db2e059ad9a16c1896d64446482ee6d9499480c082ba44a895d83ff815c": [
+            {
+                "file": "phase34_source_verification.json",
+                "line": 14,
+                "format": "SHA256_length_64"
+            },
+            {
+                "file": "phase35_rune_image_analysis.json",
+                "line": 13,
+                "format": "SHA256_length_64"
+            }
+        ],
+        "fc83935f9af7c77b0456651d4047f1aff77b61f259271f164a05416223817b4d": [
+            {
+                "file": "phase72_transcription_sensitivity.json",
+                "line": 6,
+                "format": "SHA256_length_64"
+            },
+            {
+                "file": "phase72_transcription_sensitivity.txt",
+                "line": 7,
+                "format": "SHA256_length_64"
+            },
+            {
+                "file": "phase73_transposition_analysis.json",
+                "line": 6,
+                "format": "SHA256_length_64"
+            },
+            {
+                "file": "phase74_periodic_block_analysis.json",
+                "line": 6,
+                "format": "SHA256_length_64"
+            }
+        ]
+    },
+    "known_report_hashes": [
+        {
+            "source_report": "phase34_source_verification.json",
+            "location": "root.source_verification.sha256",
+            "value": "65014db2e059ad9a16c1896d64446482ee6d9499480c082ba44a895d83ff815c",
+            "length": 64
+        },
+        {
+            "source_report": "phase35_rune_image_analysis.json",
+            "location": "root.original_image.sha256",
+            "value": "65014db2e059ad9a16c1896d64446482ee6d9499480c082ba44a895d83ff815c",
+            "length": 64
+        },
+        {
+            "source_report": "phase35_rune_image_analysis.json",
+            "location": "root.grayscale_copy.sha256",
+            "value": "6694f021070ce69af31bb20e745f2d4376384fe8cb43e1db4c832e8ce8e869f2",
+            "length": 64
+        }
+    ],
+    "image_file_hashes": [
+        {
+            "filename": "liberprimus_0.jpeg",
+            "path": "C:\\Users\\Owner\\PycharmProjects\\PythonProject4\\research_sources\\liberprimus_0.jpeg",
+            "sha256": "65014db2e059ad9a16c1896d64446482ee6d9499480c082ba44a895d83ff815c",
+            "exists": true
+        }
+    ],
+    "image_comparisons": [
+        {
+            "filename": "liberprimus_0.jpeg",
+            "sha256": "65014db2e059ad9a16c1896d64446482ee6d9499480c082ba44a895d83ff815c",
+            "matches_candidate": true
+        }
+    ],
+    "validation": {
+        "phase79_report_loaded": true,
+        "candidate_records_extracted": true,
+        "candidate_values_are_hexadecimal": true,
+        "candidate_lengths_valid": true,
+        "known_reports_examined": true,
+        "duplicate_analysis_completed": true,
+        "image_comparison_completed": true
+    },
+    "all_validations_passed": true,
+    "interpretation": {
+        "dark_web_origin_established": false,
+        "cryptographic_purpose_established": false,
+        "note": "A hexadecimal candidate is not automatically a cryptographic hash. Matching a known report establishes a local record match, not a dark-web association."
+    }
+}

@@ -1,0 +1,92 @@
+ENOCH-29 — PHASE 63
+FIBONACCI PHASE-ALIGNMENT ANALYSIS
+=====================================================================
+Alphabet modulus: 29
+Calendar offset: 16
+Fibonacci seed: (3, 5)
+Fibonacci period: 14
+Fibonacci cycle: [3, 5, 8, 13, 21, 5, 26, 2, 28, 1, 0, 1, 1, 2]
+Repeating key: [3, 5]
+
+PHASE 00 (start value 3):
+Combined: [UNKNOWN] NG W A H O C I A G TH T D T N P F S
+Red: [UNKNOWN] NG W A H O C I A G TH
+Black: T D T N P F S
+
+PHASE 01 (start value 5):
+Combined: [UNKNOWN] A EO O NG A I W Y C O T OE B J T C OE
+Red: [UNKNOWN] A EO O NG A I W Y C O
+Black: T OE B J T C OE
+
+PHASE 02 (start value 8):
+Combined: [UNKNOWN] F L T P F W N AE G O B A M X NG P W
+Red: [UNKNOWN] F L T P F W N AE G O
+Black: B A M X NG P W
+
+PHASE 03 (start value 13):
+Combined: [UNKNOWN] H R H E Y N H Y G R E Y D M F Y EA
+Red: [UNKNOWN] H R H E Y N H Y G R
+Black: E Y D M F Y EA
+
+PHASE 04 (start value 21):
+Combined: [UNKNOWN] NG AE P S EA H N Y W C L F IA IA P E R
+Red: [UNKNOWN] NG AE P S EA H N Y W C
+Black: L F IA IA P E R
+
+PHASE 05 (start value 5):
+Combined: [UNKNOWN] P U I B IA N N IA H W OE C G J C OE U
+Red: [UNKNOWN] P U I B IA N N IA H W
+Black: OE C G J C OE U
+
+PHASE 06 (start value 26):
+Combined: [UNKNOWN] E IA EO T EA N I EA I I EA P M O I L O
+Red: [UNKNOWN] E IA EO T EA N I EA I I
+Black: EA P M O I L O
+
+PHASE 07 (start value 2):
+Combined: [UNKNOWN] S F J B EA I J U P S W Y J H W D TH
+Red: [UNKNOWN] S F J B EA I J U P S
+Black: W Y J H W D TH
+
+PHASE 08 (start value 28):
+Combined: [UNKNOWN] B EA EO B F J P R E OE L E T C N NG O
+Red: [UNKNOWN] B EA EO B F J P R E OE
+Black: L E T C N NG O
+
+PHASE 09 (start value 1):
+Combined: [UNKNOWN] T F EO E U P T N Y W EO OE P W H D O
+Red: [UNKNOWN] T F EO E U P T N Y W
+Black: EO OE P W H D O
+
+PHASE 10 (start value 0):
+Combined: [UNKNOWN] B F P M O T NG B I EA B L S G N D R
+Red: [UNKNOWN] B F P M O T NG B I EA
+Black: B L S G N D R
+
+PHASE 11 (start value 1):
+Combined: [UNKNOWN] B U X NG G NG F U TH R X D X W N OE C
+Red: [UNKNOWN] B U X NG G NG F U TH R
+Black: X D X W N OE C
+
+PHASE 12 (start value 1):
+Combined: [UNKNOWN] E TH T A J F P D W U T NG S W I A W
+Red: [UNKNOWN] E TH T A J F P D W U
+Black: T NG S W I A W
+
+PHASE 13 (start value 2):
+Combined: [UNKNOWN] M R M F M P C IA R O S D S H J Y I
+Red: [UNKNOWN] M R M F M P C IA R O
+Black: S D S H J Y I
+
+[VALIDATION]
+PASS: Alphabet contains 29 tokens
+PASS: Fibonacci cycle has 14 phases
+PASS: Fibonacci cycle matches expected sequence
+PASS: Ciphertext contains 18 positions
+PASS: One unknown position preserved
+PASS: Calendar offset equals 16
+PASS: All 14 phases tested
+PASS: Every result preserves 18 positions
+PASS: Every result preserves red and black lengths
+
+Interpretation: exploratory results only.

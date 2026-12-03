@@ -1,0 +1,196 @@
+{
+    "project": "ENOCH-29",
+    "phase": 37,
+    "report_title": "Liber Primus Visual Review",
+    "researcher": "Tiffany J. Mathias Bowman",
+    "created_utc": "2026-12-01T00:02:45.620901+00:00",
+    "source_image": "https://i.imgur.com/m4ZdcTq.jpeg",
+    "source_line": 1,
+    "reference_system": "Gematria Primus",
+    "alphabet_modulus": 29,
+    "red_section": {
+        "symbol_count": 11,
+        "symbols": [
+            {
+                "position": 1,
+                "color": "RED",
+                "proposed_label": "[UNKNOWN]",
+                "gematria_prime_value": null,
+                "identification_status": "UNIDENTIFIED",
+                "symbol_type": "DECORATIVE OR UNKNOWN MARK",
+                "independent_verification": false
+            },
+            {
+                "position": 2,
+                "color": "RED",
+                "proposed_label": "H",
+                "gematria_prime_value": 23,
+                "identification_status": "PROVISIONAL",
+                "symbol_type": "PROPOSED GEMATRIA LABEL",
+                "independent_verification": false
+            },
+            {
+                "position": 3,
+                "color": "RED",
+                "proposed_label": "E",
+                "gematria_prime_value": 67,
+                "identification_status": "PROVISIONAL",
+                "symbol_type": "PROPOSED GEMATRIA LABEL",
+                "independent_verification": false
+            },
+            {
+                "position": 4,
+                "color": "RED",
+                "proposed_label": "O",
+                "gematria_prime_value": 7,
+                "identification_status": "PROVISIONAL",
+                "symbol_type": "PROPOSED GEMATRIA LABEL",
+                "independent_verification": false
+            },
+            {
+                "position": 5,
+                "color": "RED",
+                "proposed_label": "G",
+                "gematria_prime_value": 17,
+                "identification_status": "PROVISIONAL",
+                "symbol_type": "PROPOSED GEMATRIA LABEL",
+                "independent_verification": false
+            },
+            {
+                "position": 6,
+                "color": "RED",
+                "proposed_label": "M",
+                "gematria_prime_value": 71,
+                "identification_status": "PROVISIONAL",
+                "symbol_type": "PROPOSED GEMATRIA LABEL",
+                "independent_verification": false
+            },
+            {
+                "position": 7,
+                "color": "RED",
+                "proposed_label": "IA/IO",
+                "gematria_prime_value": 107,
+                "identification_status": "PROVISIONAL",
+                "symbol_type": "PROPOSED GEMATRIA LABEL",
+                "independent_verification": false
+            },
+            {
+                "position": 8,
+                "color": "RED",
+                "proposed_label": "F",
+                "gematria_prime_value": 2,
+                "identification_status": "PROVISIONAL",
+                "symbol_type": "PROPOSED GEMATRIA LABEL",
+                "independent_verification": false
+            },
+            {
+                "position": 9,
+                "color": "RED",
+                "proposed_label": "S/Z",
+                "gematria_prime_value": 53,
+                "identification_status": "PROVISIONAL",
+                "symbol_type": "PROPOSED GEMATRIA LABEL",
+                "independent_verification": false
+            },
+            {
+                "position": 10,
+                "color": "RED",
+                "proposed_label": "Y",
+                "gematria_prime_value": 103,
+                "identification_status": "PROVISIONAL",
+                "symbol_type": "PROPOSED GEMATRIA LABEL",
+                "independent_verification": false
+            },
+            {
+                "position": 11,
+                "color": "RED",
+                "proposed_label": "NG/ING",
+                "gematria_prime_value": 79,
+                "identification_status": "PROVISIONAL",
+                "symbol_type": "PROPOSED GEMATRIA LABEL",
+                "independent_verification": false
+            }
+        ]
+    },
+    "black_section": {
+        "symbol_count": 7,
+        "symbols": [
+            {
+                "position": 1,
+                "color": "BLACK",
+                "proposed_label": "W",
+                "gematria_prime_value": 19,
+                "identification_status": "PROVISIONAL",
+                "symbol_type": "PROPOSED GEMATRIA LABEL",
+                "independent_verification": false
+            },
+            {
+                "position": 2,
+                "color": "BLACK",
+                "proposed_label": "J",
+                "gematria_prime_value": 37,
+                "identification_status": "PROVISIONAL",
+                "symbol_type": "PROPOSED GEMATRIA LABEL",
+                "independent_verification": false
+            },
+            {
+                "position": 3,
+                "color": "BLACK",
+                "proposed_label": "G",
+                "gematria_prime_value": 17,
+                "identification_status": "PROVISIONAL",
+                "symbol_type": "PROPOSED GEMATRIA LABEL",
+                "independent_verification": false
+            },
+            {
+                "position": 4,
+                "color": "BLACK",
+                "proposed_label": "AE",
+                "gematria_prime_value": 101,
+                "identification_status": "PROVISIONAL",
+                "symbol_type": "PROPOSED GEMATRIA LABEL",
+                "independent_verification": false
+            },
+            {
+                "position": 5,
+                "color": "BLACK",
+                "proposed_label": "F",
+                "gematria_prime_value": 2,
+                "identification_status": "PROVISIONAL",
+                "symbol_type": "PROPOSED GEMATRIA LABEL",
+                "independent_verification": false
+            },
+            {
+                "position": 6,
+                "color": "BLACK",
+                "proposed_label": "J",
+                "gematria_prime_value": 37,
+                "identification_status": "PROVISIONAL",
+                "symbol_type": "PROPOSED GEMATRIA LABEL",
+                "independent_verification": false
+            },
+            {
+                "position": 7,
+                "color": "BLACK",
+                "proposed_label": "OE",
+                "gematria_prime_value": 83,
+                "identification_status": "PROVISIONAL",
+                "symbol_type": "PROPOSED GEMATRIA LABEL",
+                "independent_verification": false
+            }
+        ]
+    },
+    "total_positions": 18,
+    "verification_status": "USER VISUAL REVIEW COMPLETE - INDEPENDENT VERIFICATION PENDING",
+    "translation_status": "NOT ATTEMPTED",
+    "decryption_status": "NOT TESTED",
+    "research_notes": [
+        "The large far-left red mark is recorded as UNKNOWN.",
+        "The remaining red labels are user-supplied.",
+        "All black labels are user-supplied.",
+        "Alphabet identifications remain provisional.",
+        "Gematria values are reference mappings only.",
+        "No plaintext interpretation has been attempted.",
+        "No historical authenticity claim is made."
+    ]
+}

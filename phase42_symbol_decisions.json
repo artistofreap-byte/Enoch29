@@ -1,0 +1,29 @@
+{
+    "project": "ENOCH-29",
+    "phase": 42,
+    "researcher": "Tiffany J. Mathias Bowman",
+    "created_utc": "2026-12-01T00:15:16.418391+00:00",
+    "source_file": "phase41_review_data.json",
+    "decisions": [
+        {
+            "symbol_id": "RED_SYMBOL_02",
+            "section": "RED",
+            "position": 2,
+            "original_observation": "N",
+            "second_visual_review": "H",
+            "provisional_label": "H",
+            "decision": "USER APPROVED",
+            "verification_status": "NOT INDEPENDENTLY VERIFIED",
+            "original_observations_preserved": true,
+            "notes": "User selected H as the provisional label. Both earlier observations are retained."
+        }
+    ],
+    "summary": {
+        "decisions_recorded": 1,
+        "provisional_label": "H",
+        "remaining_phase41_records": 16,
+        "automatic_corrections": 0
+    },
+    "translation_status": "NOT ATTEMPTED",
+    "decryption_status": "NOT TESTED"
+}

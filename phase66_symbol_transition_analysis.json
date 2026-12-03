@@ -1,0 +1,180 @@
+{
+    "phase": 66,
+    "title": "Symbol Transition and Sequence Structure Analysis",
+    "alphabet_modulus": 29,
+    "random_seed": 20261130,
+    "shuffle_trials_per_sequence": 10000,
+    "known_red": [
+        8,
+        18,
+        3,
+        6,
+        19,
+        27,
+        0,
+        15,
+        26,
+        21
+    ],
+    "known_black": [
+        7,
+        11,
+        6,
+        25,
+        0,
+        11,
+        23
+    ],
+    "combined": [
+        8,
+        18,
+        3,
+        6,
+        19,
+        27,
+        0,
+        15,
+        26,
+        21,
+        7,
+        11,
+        6,
+        25,
+        0,
+        11,
+        23
+    ],
+    "unknown_symbols_excluded": 1,
+    "observed_analysis": {
+        "red": {
+            "sequence_length": 10,
+            "transition_count": 9,
+            "unique_transition_count": 9,
+            "repeated_pair_count": 0,
+            "duplicate_transition_occurrences": 0,
+            "maximum_pair_frequency": 1,
+            "transition_counts": {
+                "H -> E": 1,
+                "E -> O": 1,
+                "O -> G": 1,
+                "G -> M": 1,
+                "M -> IA": 1,
+                "IA -> F": 1,
+                "F -> S": 1,
+                "S -> Y": 1,
+                "Y -> NG": 1
+            },
+            "repeated_pairs": {}
+        },
+        "black": {
+            "sequence_length": 7,
+            "transition_count": 6,
+            "unique_transition_count": 6,
+            "repeated_pair_count": 0,
+            "duplicate_transition_occurrences": 0,
+            "maximum_pair_frequency": 1,
+            "transition_counts": {
+                "W -> J": 1,
+                "J -> G": 1,
+                "G -> AE": 1,
+                "AE -> F": 1,
+                "F -> J": 1,
+                "J -> OE": 1
+            },
+            "repeated_pairs": {}
+        },
+        "combined": {
+            "sequence_length": 17,
+            "transition_count": 16,
+            "unique_transition_count": 16,
+            "repeated_pair_count": 0,
+            "duplicate_transition_occurrences": 0,
+            "maximum_pair_frequency": 1,
+            "transition_counts": {
+                "H -> E": 1,
+                "E -> O": 1,
+                "O -> G": 1,
+                "G -> M": 1,
+                "M -> IA": 1,
+                "IA -> F": 1,
+                "F -> S": 1,
+                "S -> Y": 1,
+                "Y -> NG": 1,
+                "NG -> W": 1,
+                "W -> J": 1,
+                "J -> G": 1,
+                "G -> AE": 1,
+                "AE -> F": 1,
+                "F -> J": 1,
+                "J -> OE": 1
+            },
+            "repeated_pairs": {}
+        }
+    },
+    "randomization_tests": {
+        "red": {
+            "trials": 10000,
+            "random_seed": 20261130,
+            "observed_duplicate_occurrences": 0,
+            "mean_shuffled_duplicate_occurrences": 0.0,
+            "minimum_shuffled_duplicate_occurrences": 0,
+            "maximum_shuffled_duplicate_occurrences": 0,
+            "duplicate_matches_or_exceeds": 10000,
+            "duplicate_plus_one_tail_fraction": 1.0,
+            "observed_repeated_pair_count": 0,
+            "mean_shuffled_repeated_pair_count": 0.0,
+            "repeated_pair_matches_or_exceeds": 10000,
+            "repeated_pair_plus_one_tail_fraction": 1.0
+        },
+        "black": {
+            "trials": 10000,
+            "random_seed": 20261131,
+            "observed_duplicate_occurrences": 0,
+            "mean_shuffled_duplicate_occurrences": 0.0,
+            "minimum_shuffled_duplicate_occurrences": 0,
+            "maximum_shuffled_duplicate_occurrences": 0,
+            "duplicate_matches_or_exceeds": 10000,
+            "duplicate_plus_one_tail_fraction": 1.0,
+            "observed_repeated_pair_count": 0,
+            "mean_shuffled_repeated_pair_count": 0.0,
+            "repeated_pair_matches_or_exceeds": 10000,
+            "repeated_pair_plus_one_tail_fraction": 1.0
+        },
+        "combined": {
+            "trials": 10000,
+            "random_seed": 20261132,
+            "observed_duplicate_occurrences": 0,
+            "mean_shuffled_duplicate_occurrences": 0.0459,
+            "minimum_shuffled_duplicate_occurrences": 0,
+            "maximum_shuffled_duplicate_occurrences": 2,
+            "duplicate_matches_or_exceeds": 10000,
+            "duplicate_plus_one_tail_fraction": 1.0,
+            "observed_repeated_pair_count": 0,
+            "mean_shuffled_repeated_pair_count": 0.0459,
+            "repeated_pair_matches_or_exceeds": 10000,
+            "repeated_pair_plus_one_tail_fraction": 1.0
+        }
+    },
+    "validation": {
+        "Alphabet contains 29 symbols": true,
+        "Ten known red symbols": true,
+        "Seven known black symbols": true,
+        "Seventeen combined known symbols": true,
+        "Unknown symbol excluded": true,
+        "Red transition count equals 9": true,
+        "Black transition count equals 6": true,
+        "Combined transition count equals 16": true,
+        "Combined transitions include the red-black boundary": true,
+        "All three shuffle tests completed": true,
+        "Randomization results contain valid tail fractions": true
+    },
+    "limitations": [
+        "Only 17 known symbols are available.",
+        "The transcription remains provisional.",
+        "The first red symbol is excluded.",
+        "Red and black sections are short.",
+        "The combined sequence includes one red-to-black boundary.",
+        "Shuffle comparisons preserve symbol frequencies but randomize order.",
+        "The tests are exploratory and do not establish plaintext or historical authenticity."
+    ]
+}

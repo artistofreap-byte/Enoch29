@@ -1,0 +1,29 @@
+ENOCH-29 — PHASE 57
+BLACK SYMBOL 5 DECISION RECORD
+========================================
+
+Researcher: Tiffany J. Mathias Bowman
+
+POSITION: Black Symbol 5
+
+Original observation: E
+Second visual review: F
+Provisional label: F
+
+Decision status: USER APPROVED
+Independent verification: NOT COMPLETED
+
+Original observations preserved: YES
+Automatic corrections: NONE
+
+BLACK SYMBOLS DECIDED: 5 of 7
+BLACK SYMBOLS REMAINING: 2
+
+Translation: NOT ATTEMPTED
+Decryption: NOT TESTED
+Historical authenticity: NOT ESTABLISHED
+
+This record documents the researcher's selected
+provisional reading. It does not establish that
+the symbol has been independently verified.
+========================================

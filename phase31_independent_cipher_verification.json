@@ -1,0 +1,35 @@
+{
+    "project": "ENOCH-29",
+    "phase": 31,
+    "researcher": "Tiffany J. Mathias Bowman",
+    "alphabet_modulus": 29,
+    "test_data": "Artificial test values; not authentic Liber Primus text",
+    "plaintext": [
+        19,
+        7,
+        4,
+        0,
+        13,
+        18,
+        22,
+        4,
+        17
+    ],
+    "test_key": [
+        3,
+        5,
+        8
+    ],
+    "checks": {
+        "atbash_round_trip": true,
+        "caesar_round_trip": true,
+        "affine_round_trip": true,
+        "vigenere_round_trip": true,
+        "invalid_affine_key_rejected": true,
+        "empty_vigenere_key_rejected": true
+    },
+    "passed": 6,
+    "total": 6,
+    "all_checks_passed": true,
+    "historical_cipher_verified": false
+}

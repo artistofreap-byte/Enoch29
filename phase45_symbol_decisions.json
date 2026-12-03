@@ -1,0 +1,73 @@
+{
+    "project": "ENOCH-29",
+    "phase": 45,
+    "researcher": "Tiffany J. Mathias Bowman",
+    "created_utc": "2026-12-01T00:19:54.748460+00:00",
+    "source_files": [
+        "phase41_review_data.json",
+        "phase44_symbol_decisions.json"
+    ],
+    "decisions": [
+        {
+            "symbol_id": "RED_SYMBOL_02",
+            "section": "RED",
+            "position": 2,
+            "original_observation": "N",
+            "second_visual_review": "H",
+            "provisional_label": "H",
+            "decision": "USER APPROVED",
+            "verification_status": "NOT INDEPENDENTLY VERIFIED",
+            "original_observations_preserved": true,
+            "notes": "User selected H as the provisional label. Both earlier observations are retained."
+        },
+        {
+            "symbol_id": "RED_SYMBOL_03",
+            "section": "RED",
+            "position": 3,
+            "original_observation": "M",
+            "second_visual_review": "E",
+            "provisional_label": "E",
+            "decision": "USER APPROVED",
+            "verification_status": "NOT INDEPENDENTLY VERIFIED",
+            "original_observations_preserved": true,
+            "notes": "User selected E as the provisional label. Both earlier observations are retained."
+        },
+        {
+            "symbol_id": "RED_SYMBOL_04",
+            "section": "RED",
+            "position": 4,
+            "original_observation": "F",
+            "second_visual_review": "O",
+            "provisional_label": "O",
+            "decision": "USER APPROVED",
+            "verification_status": "NOT INDEPENDENTLY VERIFIED",
+            "original_observations_preserved": true,
+            "notes": "User selected O as the provisional label. Both earlier observations are retained."
+        },
+        {
+            "symbol_id": "RED_SYMBOL_05",
+            "section": "RED",
+            "position": 5,
+            "original_observation": "X",
+            "second_visual_review": "G",
+            "provisional_label": "G",
+            "decision": "USER APPROVED",
+            "verification_status": "NOT INDEPENDENTLY VERIFIED",
+            "original_observations_preserved": true,
+            "notes": "User selected G as the provisional label. Both earlier observations are retained."
+        }
+    ],
+    "summary": {
+        "cumulative_decisions": 4,
+        "new_decisions_this_phase": 1,
+        "red_symbol_2": "H",
+        "red_symbol_3": "E",
+        "red_symbol_4": "O",
+        "red_symbol_5": "G",
+        "remaining_phase41_records": 13,
+        "automatic_corrections": 0
+    },
+    "original_observations_preserved": true,
+    "translation_status": "NOT ATTEMPTED",
+    "decryption_status": "NOT TESTED"
+}

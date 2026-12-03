@@ -1,0 +1,2280 @@
+{
+    "phase": 79,
+    "title": "Hash Discovery and Code Fingerprinting",
+    "researcher": "Tiffany J. Mathias Bowman",
+    "created_utc": "2026-12-03T03:28:35.904225+00:00",
+    "project_directory": "C:\\Users\\Owner\\PycharmProjects\\PythonProject4",
+    "source_file_count": 163,
+    "hash_related_term_count": 107,
+    "hexadecimal_candidate_count": 7,
+    "project_sha256_fingerprint": "86a34cf8ed88063309e4e921c41a5d6871f243433eba9e45c48e193d81839043",
+    "individual_file_hashes": [
+        {
+            "file": "cipher_engine.py",
+            "sha256": "2eff3cb177bb73607a560334305b34675c59249430dd55db8b61a06ea86479f7"
+        },
+        {
+            "file": "ENOCH29_MATHEMATICAL_RESULTS.json",
+            "sha256": "8db94583c3f70309e2dca767e687484990290fdb16ce58c80fc4a6eb94846ac0"
+        },
+        {
+            "file": "ENOCH29_PHASE_INDEX.md",
+            "sha256": "ef42679eea67ae071ce2a0351aead1effc9fe19d821b64c9df42c198bf777b2a"
+        },
+        {
+            "file": "ENOCH29_RESEARCH_REPORT.md",
+            "sha256": "f55115255a5949e91b82135ed07f3fdce17388038aefaaff66c9d3b58b9d8488"
+        },
+        {
+            "file": "enoch_alphabet.py",
+            "sha256": "578d05def9fc77070d23ab89bc2781400c4c2cbb77efd4b624249f005365756d"
+        },
+        {
+            "file": "language_scoring.py",
+            "sha256": "d70496bbc19a4a3916ae0101052d783e9dda44a12a5db9f501755b5dddccea5a"
+        },
+        {
+            "file": "mystery_text_lab.py",
+            "sha256": "e815f368ac6d4bf365fa673e3a249e0e114b8428e2b67fd9237dfcf2b404af13"
+        },
+        {
+            "file": "phase16_integrated_decoder.py",
+            "sha256": "429b5f25cbebc6dbf02518175a3400e2e5eed3b842cd4b522caff41432af538d"
+        },
+        {
+            "file": "phase18_validation.py",
+            "sha256": "39ca8ac15ca86ea6a957b99fc6d28f99325875d7bf9919eefd951a06825fa555"
+        },
+        {
+            "file": "phase19_vigenere_validation.py",
+            "sha256": "36b7831b3598bbc3f05227a2d5b031473a6f05735d1e09bf914579b1e8465883"
+        },
+        {
+            "file": "phase20_fibonacci_calendar_analysis.py",
+            "sha256": "dde46ae4b5c31d3128a3b3ee295c20d6c49ec7b43cc30c850293f7531fa55b8b"
+        },
+        {
+            "file": "phase20_fibonacci_summary.json",
+            "sha256": "588e08b134d8221c2cd0c31f093a8a7a701c9edff5c14e2bf91200c8fbda6252"
+        },
+        {
+            "file": "phase21_statistical_analysis.py",
+            "sha256": "528f2c3ff28aeb05e77e8c872c68f0a2ea3e6b5acf21b87f5220281093d2c63a"
+        },
+        {
+            "file": "phase21_statistical_summary.json",
+            "sha256": "3b61025c9e7a27ee638885ace7945a4b51af0c7a284c9643f26fd3548505c503"
+        },
+        {
+            "file": "phase22_controlled_comparison.py",
+            "sha256": "06435aaed22fceb0c78acf00c60bb36f80ff679baf1673da5b64fbdea883d15e"
+        },
+        {
+            "file": "phase22_controlled_summary.json",
+            "sha256": "018e535ff4ea358a75d8c97791933b7a629fd743f2489ebeec7c8e016aadbc14"
+        },
+        {
+            "file": "phase23_independent_summary.json",
+            "sha256": "9c0cf2d850726b984887fd5ddb052f88012c39a7a20415b52b67054c1340fe16"
+        },
+        {
+            "file": "phase23_independent_validation.py",
+            "sha256": "b184cac575566fef01be4cd49d4e18d4f19685e58d4e94528b03249d9033f23c"
+        },
+        {
+            "file": "phase24_mathematical_proof.json",
+            "sha256": "f40f9a9746093a6622b70b7c0075b46ffc8037308502859eb8064bea747205b5"
+        },
+        {
+            "file": "phase24_mathematical_proof.py",
+            "sha256": "e724fce57df581f2a4ccac50f21786e9b8f0c99dde21ea556ce60612453e5af8"
+        },
+        {
+            "file": "phase24_mathematical_proof.txt",
+            "sha256": "3a9665d96d13da0403b21672eb98affacb6373452435f1c1ee4b84ab22517509"
+        },
+        {
+            "file": "phase25_master_analysis.json",
+            "sha256": "0568f51b5361ce158cf32ff77f89808ed3a6ac70868c6baa85e1886c0acd0e54"
+        },
+        {
+            "file": "phase25_master_analysis.py",
+            "sha256": "6158c6c98ed32d588791c67e4d2bcb4fa8e079de5733c641f1d63afcbfbb88f0"
+        },
+        {
+            "file": "phase25_master_analysis.txt",
+            "sha256": "58605e0577d6453668a169cd6fa389a9d01377cb2728d87baa4704e00226297a"
+        },
+        {
+            "file": "phase29_consistency_check.py",
+            "sha256": "91765abd9c7cce5f48ee1230c50ec92ce161996d5fd9288f93d22250dcaebce5"
+        },
+        {
+            "file": "phase30_independent_verification.json",
+            "sha256": "5165c00518c8605cf66cf49bf38d90ac5e5fc02edfbe3b4da39c167421b35511"
+        },
+        {
+            "file": "phase30_independent_verification.py",
+            "sha256": "8e846781bb482dbbef7cca1a3e6958e9d5350a77b4db613d2dca4029767561b3"
+        },
+        {
+            "file": "phase31_independent_cipher_verification.json",
+            "sha256": "0305498ddabf6169b43f84c80823b1786c8cda63cf7e963eda7278c68c75e252"
+        },
+        {
+            "file": "phase31_independent_cipher_verification.py",
+            "sha256": "ec53f091f67e95aff0d1f644281d212563fc9dee978ae9e8cbda03ace00facb8"
+        },
+        {
+            "file": "phase32_gematria_reference.json",
+            "sha256": "ef609986a786f163953b78047d67495740d1784b95d739282a8e593ec261a8dd"
+        },
+        {
+            "file": "phase32_gematria_reference.py",
+            "sha256": "e92074d150f26f210fa2d0dfccd75f0c133c6c23af7c175f09b3b42416856828"
+        },
+        {
+            "file": "phase33_liber_primus_transcription.json",
+            "sha256": "de332ae5b864e86665b14e2e3d81900b59a2e6abc71cbe3447e37aac6b05196e"
+        },
+        {
+            "file": "phase33_liber_primus_transcription.py",
+            "sha256": "e00aff57bf29b8d808e68bf40c5bab72c4e939a29d7341ead49b84fbefb4b22a"
+        },
+        {
+            "file": "phase34_source_image_verification.py",
+            "sha256": "5a07237d2ee0c63b5e152837e33d2b10eb9530070d36000d4150445f6bdb6879"
+        },
+        {
+            "file": "phase34_source_verification.json",
+            "sha256": "d05a776e80777c0c36598af554412129244f80220c7deb6769e6cc4f7ca00e0a"
+        },
+        {
+            "file": "phase35_rune_image_analysis.json",
+            "sha256": "e51f751fb248a87736512635fd88d4443d5f853885fcf597c350101934391923"
+        },
+        {
+            "file": "phase35_rune_image_analysis.py",
+            "sha256": "7ce0b13b082c05aa651eee7114c622dd9f99c9a3afc56334178cff6b14b4a4e6"
+        },
+        {
+            "file": "phase36_transcription_ledger.json",
+            "sha256": "ba428feb06fe2e02b8838be5efc0bdac3558c14cf995a49220abb33e4a3c9ad9"
+        },
+        {
+            "file": "phase36_transcription_ledger.py",
+            "sha256": "a71ea0b635b8778e5c42244a331816cacdbcf45732dd48df01e9bc330065af83"
+        },
+        {
+            "file": "phase37_visual_review.json",
+            "sha256": "ae4f6b9967652035380e796dc760a6d5df6de352868527487e188018a1448d6b"
+        },
+        {
+            "file": "phase37_visual_review.txt",
+            "sha256": "df78629289fbc0bd8ae4da83fd30df03cf347045bc73e39a7da2309020ccec12"
+        },
+        {
+            "file": "phase37_visual_verification_report.py",
+            "sha256": "9028354367c2063cd8b891b681ad70ee1a1f7c3b9e5a192bbd72fb621b65f53b"
+        },
+        {
+            "file": "phase38_comparison_report.json",
+            "sha256": "6d603bb566550c9d2de1d230b098c8112b0a9696d721af3845cdcc63b1be3634"
+        },
+        {
+            "file": "phase38_comparison_report.txt",
+            "sha256": "6856a7f3a4092c297d6e172145e06b5964a098d0e70c83b3b9c3885c62abaaf0"
+        },
+        {
+            "file": "phase38_transcription_comparison.py",
+            "sha256": "918207b54ced6ea18ed00962741c82ec5f4840c7b46949b52ea943df8e69c08f"
+        },
+        {
+            "file": "phase39_discrepancy_investigation.py",
+            "sha256": "8dc4fbdaa21c3ead95e5249a174bed4f36f26e6e0d4f5b0d3513ca02d32476f2"
+        },
+        {
+            "file": "phase39_discrepancy_report.json",
+            "sha256": "8900b08c3f6e08009088666df472e28cc3a0755a11659070111cd80ca2f4ffd2"
+        },
+        {
+            "file": "phase39_review_queue.txt",
+            "sha256": "afcbdeb2643b7c66b8c74e1a08df1c85a57eca820e36c480e308185dd55c2ba9"
+        },
+        {
+            "file": "phase40_decision_register.json",
+            "sha256": "b3e67098024fabd1b748cd6aec99560a69713a44a2d92419ddb1efd4ca96b6d0"
+        },
+        {
+            "file": "phase40_decision_register.py",
+            "sha256": "b8b37bd94c405823ed7dadf3c17c10bc96d069362ce099fff0eef9d4d9256338"
+        },
+        {
+            "file": "phase40_decision_report.txt",
+            "sha256": "693c9b5e1b9faae8cdb1369699490a70339baee0c63b734049559fc8f8c85af3"
+        },
+        {
+            "file": "phase41_manual_review_queue.txt",
+            "sha256": "9ffccaa9f85ec0a5a33acc8abc6e03fc3578db07f4b273bfbb41133b5cef707f"
+        },
+        {
+            "file": "phase41_remaining_discrepancy_review.py",
+            "sha256": "7f65adac013a2a6b040b0bd107d0b842221fe813f87bb510384b3c66d51d6a1b"
+        },
+        {
+            "file": "phase41_review_data.json",
+            "sha256": "5dfe9677691b22d99a2d6fc890096c12812761d254cbeb1ca769d4cf7bc2c031"
+        },
+        {
+            "file": "phase42_symbol_decision.py",
+            "sha256": "e0192c925262270e32d0a0c77dafd8837abfd193cf0a6970bc866b2c5c63157a"
+        },
+        {
+            "file": "phase42_symbol_decisions.json",
+            "sha256": "f45a315de844a02b33306a76381fdf887c0d8d891d24e4dc3cc87d6eef9b87ed"
+        },
+        {
+            "file": "phase42_symbol_decisions.txt",
+            "sha256": "71322b1a260042926c99b8567ff82a1e53c8552c4d9cf978087c7c4ffc1550a2"
+        },
+        {
+            "file": "phase43_symbol_decision.py",
+            "sha256": "8fda669e0bab2b595a016352d46b1da9531c096dbe3b3f155a4daaf2ae81cca5"
+        },
+        {
+            "file": "phase43_symbol_decisions.json",
+            "sha256": "45e557dabdc64383efcef0ba6c109d0633ee36292bc60c52583c0cc2da7df963"
+        },
+        {
+            "file": "phase43_symbol_decisions.txt",
+            "sha256": "4be2ee052800f7b4b989b2493ea66ef07f8b04e4b7d4a127743efa13d2136e40"
+        },
+        {
+            "file": "phase44_symbol_decision.py",
+            "sha256": "bfb73b04ae1766967aaf78bcc47fd7516b966c69b1d8f3ba0782a3a68dbe09fe"
+        },
+        {
+            "file": "phase44_symbol_decisions.json",
+            "sha256": "1c38855e148369d968303b03c47745b8c5ec7dcf69630d399dd6f1a7ee12f94d"
+        },
+        {
+            "file": "phase44_symbol_decisions.txt",
+            "sha256": "d36ffb4e6496ac8f7985b426978e0a21355ecd81d2bc844a07912d847794f2d8"
+        },
+        {
+            "file": "phase45_symbol_decision.py",
+            "sha256": "b82af37abeb6f5997241ffc16888a8459df441672ac850e227a14854692c55fb"
+        },
+        {
+            "file": "phase45_symbol_decisions.json",
+            "sha256": "9dc906cdfdcf714d2b198d1bc06c3e49df73cae680712a9fa253284e08116066"
+        },
+        {
+            "file": "phase45_symbol_decisions.txt",
+            "sha256": "79bb0b28c6754691c0e7d1af2e9f7a2decae288d4104f8cdc9ee6527d2c161bc"
+        },
+        {
+            "file": "phase46_symbol_decision.py",
+            "sha256": "459136fcf74308976e6372a88e62426869cca50ef7f1d0105df01e5e883f6605"
+        },
+        {
+            "file": "phase46_symbol_decisions.json",
+            "sha256": "a6754548e76ab74e541206103c36280bb4085011203c4d64a71c6fd50e42ec3a"
+        },
+        {
+            "file": "phase46_symbol_decisions.txt",
+            "sha256": "9e33d237e3f806c80adc03d06d263a42fd1f2d3116166eaa69107579f27b4a6e"
+        },
+        {
+            "file": "phase47_symbol_decision.py",
+            "sha256": "5167bd37641ee7ba770c13f6c78d9afb1da2a6d17f719cd827e99a820d25a32d"
+        },
+        {
+            "file": "phase47_symbol_decisions.json",
+            "sha256": "1a7ef6936b6a4059476cc3e30f57c9f4930720c9237342eae21ce4f757524259"
+        },
+        {
+            "file": "phase47_symbol_decisions.txt",
+            "sha256": "72321ec81c8fc33b6f89f04e40925b26b55239d1a2a31f6e91718c3252681ab3"
+        },
+        {
+            "file": "phase48_symbol_decision.py",
+            "sha256": "3f7a89c451258a9b74e1567296e5879b1bed5cb2fcfac1e3d7adf13f5a8b1cb2"
+        },
+        {
+            "file": "phase48_symbol_decisions.json",
+            "sha256": "be33df2a5ec2292f816dda5865fbb3cea7ee82aca0fef4f81064cce5b6da057b"
+        },
+        {
+            "file": "phase48_symbol_decisions.txt",
+            "sha256": "eab4c66496c3469e5032520d1e0d64d704ce154873f1af5d56403303aac5e83c"
+        },
+        {
+            "file": "phase49_symbol_decision.py",
+            "sha256": "f391a77ef5a7903d2d676d54423942bf8ca061637ea31c0b9304d03ef77a8c9a"
+        },
+        {
+            "file": "phase49_symbol_decisions.json",
+            "sha256": "9c584dd8d24d3171759ce2366b3391fbb2be97160d2a14389846a7d7e9cf44ac"
+        },
+        {
+            "file": "phase49_symbol_decisions.txt",
+            "sha256": "aa61eef1483cdb27903fa41e6cac267d1ec29f7f766b6f32f2a619698a17926b"
+        },
+        {
+            "file": "phase50_symbol_decision.py",
+            "sha256": "c45b6dc27b141a1b9c8f6a77c81768256e313fa01153377abc95357e180b5868"
+        },
+        {
+            "file": "phase50_symbol_decisions.json",
+            "sha256": "8a1f10f515269dabbd6bdf060a5b3b4af02cf5472c0e0bf55065cbb381b1b1d7"
+        },
+        {
+            "file": "phase50_symbol_decisions.txt",
+            "sha256": "d49909f8fdd5d4ec836696e808c40ee0d7300f30e1c5aaf02742149f31f0c47a"
+        },
+        {
+            "file": "phase51_symbol_decision.py",
+            "sha256": "c29ff8349f8042f7dbc18517a999a60a70f335f4730d5f355d72178b96abe5e4"
+        },
+        {
+            "file": "phase51_symbol_decisions.json",
+            "sha256": "755bcdbb3e972fef929e11d974229f7faae50d265b51e38f7fa74ce18407474e"
+        },
+        {
+            "file": "phase51_symbol_decisions.txt",
+            "sha256": "ae6e61472cee16c68baf6e5883faa5ac0a8d1cb49524b238f7a73e8c18997baf"
+        },
+        {
+            "file": "phase52_red_transcription.json",
+            "sha256": "b1ee5f00baada313fbd99e87c6ee097a9f5df9457cb29a741c8ba218f4b286a4"
+        },
+        {
+            "file": "phase52_red_transcription.txt",
+            "sha256": "04a7a22e5f83e90bc86a6e381b903835e56d029161800fb62a188f7df463ad97"
+        },
+        {
+            "file": "phase52_red_transcription_report.py",
+            "sha256": "11249ba1ffce40e9ff9d2c0c651224246689ecc7ab39b178e65057dd9754b8eb"
+        },
+        {
+            "file": "phase53_black_symbol_decisions.json",
+            "sha256": "08cf011a0579a13d8f23563bbaf4a1ffa7466a680e365dd7c2d88939e029f36c"
+        },
+        {
+            "file": "phase53_black_symbol_decisions.txt",
+            "sha256": "ef5bf4cf958e0f7b767b088115e98bfbc1a60af53d30287afb9a487b09b157c6"
+        },
+        {
+            "file": "phase53_symbol_decision.py",
+            "sha256": "e54da052e9f4344a96053c958781d61840b707db31e3d2b247a2cb24c514c5cd"
+        },
+        {
+            "file": "phase54_black_symbol_decisions.json",
+            "sha256": "41c1c589c3a8b1e1b2cf26f89c5da28e6d8520fbe4e6f0cd9e440554cb857eb5"
+        },
+        {
+            "file": "phase54_black_symbol_decisions.txt",
+            "sha256": "98846b17efb2e07991747ade648ea5219776c1885ab336e2ee0da05ff08743f0"
+        },
+        {
+            "file": "phase54_symbol_decision.py",
+            "sha256": "4c937a7f85a9c9b9fdbc8cbfe2a9cd53ef45d20696f9156c5451f69d547bc450"
+        },
+        {
+            "file": "phase55_black_symbol_decisions.json",
+            "sha256": "d717fa2e0cbb68003afbddea89aa724e93387465243509d388e94098bc7f229c"
+        },
+        {
+            "file": "phase55_black_symbol_decisions.txt",
+            "sha256": "1522e3a6ea55e185519db7fe180464a7b3d6630ec1789c8d446f45b4fafe05e6"
+        },
+        {
+            "file": "phase55_symbol_decision.py",
+            "sha256": "57b9584523c0d371b0428536fac9654afb71f3bc305fbdae26cf9e3e5ae2c4b6"
+        },
+        {
+            "file": "phase56_black_symbol_decisions.json",
+            "sha256": "8a77b323c16af2f68165f1c22ce106cea71750bff7a4553d7b0e2ad1477a0818"
+        },
+        {
+            "file": "phase56_black_symbol_decisions.txt",
+            "sha256": "f3f7ea68f1129b0023655c0d2119c6dd034225855a79c5e8dedbfec754df4166"
+        },
+        {
+            "file": "phase56_symbol_decision.py",
+            "sha256": "28449d0197ce4f437aaacb27ea800648617e0a4bc23a325525ee5b25ddab74e9"
+        },
+        {
+            "file": "phase57_black_symbol_decisions.json",
+            "sha256": "2610810f6516ef223a9dc1e4141d00ce6870a17e2e34892861f4e1648a378634"
+        },
+        {
+            "file": "phase57_black_symbol_decisions.txt",
+            "sha256": "dd9bfba8cf40eef94bc4e8d244fa8da205384a244f4437cf27021550ae87da16"
+        },
+        {
+            "file": "phase57_symbol_decision.py",
+            "sha256": "cb90f4566214f527dcc2400bcf121d4e111f76394c2400230e414dc49799092c"
+        },
+        {
+            "file": "phase58_black_symbol_decisions.json",
+            "sha256": "97604899b59289c2fa45e87a6042957a2c87f77e52eb3026ef50ca9c30117eea"
+        },
+        {
+            "file": "phase58_black_symbol_decisions.txt",
+            "sha256": "8615a55550f6342b22d00ee25afdc1716d4e2ef1167bf1c983f0a3f00db88f5f"
+        },
+        {
+            "file": "phase58_symbol_decision.py",
+            "sha256": "08093239fe75f306b87bad5a58935919be8193f4b2d4f7e2229d801b62b4961c"
+        },
+        {
+            "file": "phase59_black_symbol_decisions.json",
+            "sha256": "b5b5383396ed726d45c6b9beb076699fcbe57d0d8fb711f5d2ac98baf3b5ce73"
+        },
+        {
+            "file": "phase59_black_symbol_decisions.txt",
+            "sha256": "0b92f768de5e5ffaa0f12ae7786031b9c5503024f030de70c5abd6b5a0c04b0e"
+        },
+        {
+            "file": "phase59_symbol_decision.py",
+            "sha256": "1f064bb30c1b97aa6226396fd21545c9d148fd9409c9bd9690d001801f64f742"
+        },
+        {
+            "file": "phase60_master_transcription.json",
+            "sha256": "fc83935f9af7c77b0456651d4047f1aff77b61f259271f164a05416223817b4d"
+        },
+        {
+            "file": "phase60_master_transcription.py",
+            "sha256": "c3091297066c5cd8ce76ca3f13d0a24906a926339073f9c92c80b0ea6bc95f64"
+        },
+        {
+            "file": "phase60_master_transcription.txt",
+            "sha256": "171c6445a0deb5468fa96ec79d3642de006c91c78ce17140c99f7be4e2410695"
+        },
+        {
+            "file": "phase61_baseline_cipher_analysis.json",
+            "sha256": "0ac73b3501287d6febfdd57e0adcc34c2d57d80c69ec8da5da9a5b78d6bf9cf4"
+        },
+        {
+            "file": "phase61_baseline_cipher_analysis.py",
+            "sha256": "e9c92395658898345994bb41ee1cf37db18d9d14fb8a465cfbf61810100a7a93"
+        },
+        {
+            "file": "phase61_baseline_cipher_analysis.txt",
+            "sha256": "afac21165a38c97f095744de51bf6909b26d4c86e12d58896c87b4ddb4021e6d"
+        },
+        {
+            "file": "phase62_fibonacci_decryption.json",
+            "sha256": "d2f63654b698930c36da9531cfbc29d2d03e18c168e286af2a880b9e75ed7296"
+        },
+        {
+            "file": "phase62_fibonacci_decryption.py",
+            "sha256": "b1c2f1452540a614fb3eeaae135e0d5e52c1e1f1b807931b3d49c7a21308da1d"
+        },
+        {
+            "file": "phase62_fibonacci_decryption.txt",
+            "sha256": "0ed75bc781664fbbc6e5b37eda847e66ff713f678f7e165a752735e04618aadd"
+        },
+        {
+            "file": "phase63_fibonacci_phase_alignment.json",
+            "sha256": "7ba872b6055b035e061fbc058df3f4eef07cc68338a6ed1cbb4bbeedd0159a1c"
+        },
+        {
+            "file": "phase63_fibonacci_phase_alignment.py",
+            "sha256": "af5a1a9dc76fc94a215db3522ce15fdc6c1e863eaccc0ca80699b10bbda3d3ae"
+        },
+        {
+            "file": "phase63_fibonacci_phase_alignment.txt",
+            "sha256": "3d991e030996d9a58c8441ebfb8b3c4ce28b12963c42ffb55b11a315b819baf3"
+        },
+        {
+            "file": "phase64_controlled_model_comparison.json",
+            "sha256": "d6fa79eb00ddb4a6ccad5feaf94093abeb713b6b40fa942c9a5b4876c9d86394"
+        },
+        {
+            "file": "phase64_controlled_model_comparison.py",
+            "sha256": "250da83b358a59ed01fdb4f5f7fddaa1abe509049e20079ff46ea420b9a4f141"
+        },
+        {
+            "file": "phase64_controlled_model_comparison.txt",
+            "sha256": "a2d641ccf9a959a6c2a7cf1e08e187c0f5533c6f39002e9614526c5134c1928d"
+        },
+        {
+            "file": "phase65_symbol_frequency_analysis.json",
+            "sha256": "dc528bbe0afa86b1c89c62b37150d86a850a7a94f65e6a1c57a030984278929b"
+        },
+        {
+            "file": "phase65_symbol_frequency_analysis.py",
+            "sha256": "74c4ae16e947f4e0d5ede9bc18c5b0d936c8b62b0199a79721c1d9af78005f00"
+        },
+        {
+            "file": "phase65_symbol_frequency_analysis.txt",
+            "sha256": "ad80684c1b87b22c3d39235aef42ce547399fc96736418ff29b03c5ed9899f1d"
+        },
+        {
+            "file": "phase66_symbol_transition_analysis.json",
+            "sha256": "f13953a190f9dd6c0e09ba7fa621ad77fdf0ab5abe723997591fd42797666226"
+        },
+        {
+            "file": "phase66_symbol_transition_analysis.py",
+            "sha256": "174a2cf123a13abe7652a0bd8cccb62e7615edffc3d01771c96dd495d0d95a78"
+        },
+        {
+            "file": "phase66_symbol_transition_analysis.txt",
+            "sha256": "5010efe6b3f6bcecdf3d9603733dc2671e889f0f9000cb95592918521059b23f"
+        },
+        {
+            "file": "phase67_trigram_analysis.json",
+            "sha256": "6535dcffbb0774efd5ece61b8d0e5210dc583532d399b206311cfca5ab0c5449"
+        },
+        {
+            "file": "phase67_trigram_analysis.py",
+            "sha256": "9428ac8637921fbf51e956b9c990e2328d062b4e3aa0e4af9df1803e5ac58b84"
+        },
+        {
+            "file": "phase67_trigram_analysis.txt",
+            "sha256": "43f3e923335c330ad35419800d1e8f55a776ea1eefe7f635506ad963cbbe6ed2"
+        },
+        {
+            "file": "phase68_modular_position_analysis.json",
+            "sha256": "609e2f5f6e971cda454ae9126ed107b1f96935c0261192a9fd3dcc018598c16b"
+        },
+        {
+            "file": "phase68_modular_position_analysis.py",
+            "sha256": "65e68043d14f94ffb5daf0cca4f56da7158f3bf3f941cac2fc35da495e60986a"
+        },
+        {
+            "file": "phase68_modular_position_analysis.txt",
+            "sha256": "a79967f44712ec1a209d4b1ac70863037d8dfce5ea01073e6c02563faff79591"
+        },
+        {
+            "file": "phase69_positional_periodicity.json",
+            "sha256": "9fc329b856b6e8f873350577e4a6f6ff866b5925323ed38877362ab683c17211"
+        },
+        {
+            "file": "phase69_positional_periodicity.py",
+            "sha256": "acbcc3e7114cd0e6f8cb24fbeb407260ab45a797eba7137266eee2bb315ccc97"
+        },
+        {
+            "file": "phase69_positional_periodicity.txt",
+            "sha256": "70e98f6d22441bcc1fb047097ed608cc130d10e740fae4b53e2b6720bd8439da"
+        },
+        {
+            "file": "phase70_modular_autocorrelation.json",
+            "sha256": "e1b3a596f3cad3d382697a7c17ea2c4bbc7104dba6a10145c05f5067f35eff08"
+        },
+        {
+            "file": "phase70_modular_autocorrelation.py",
+            "sha256": "35f298a70978d2143d9ec2c809942eccafbc27cca6874a54ad2fd9bef0b531db"
+        },
+        {
+            "file": "phase70_modular_autocorrelation.txt",
+            "sha256": "69aea86a9173445f791d5d26b3cade7b30868fd442ca75403b0d9af5e974e8f2"
+        },
+        {
+            "file": "phase71_red_lag3_investigation.json",
+            "sha256": "ec8d20cce3a65aed82674985691ec7f368dea9d6a076d05287b1b1ff9a0c784d"
+        },
+        {
+            "file": "phase71_red_lag3_investigation.py",
+            "sha256": "8f47c24e695905d832fd00ab3e9a54bda6526d51670a404c8e341d699e1ce859"
+        },
+        {
+            "file": "phase71_red_lag3_investigation.txt",
+            "sha256": "b75005acea97e95e25b0ad8864f50f2318d12ded96800f6d165948edf4782694"
+        },
+        {
+            "file": "phase72_transcription_sensitivity.json",
+            "sha256": "a4cf244815b8bdda37b3bdecf84a16e7d7bdc053b406935e9398e6020f5d488e"
+        },
+        {
+            "file": "phase72_transcription_sensitivity.txt",
+            "sha256": "77be3d09bb9303555669a2113df0a27c460bf7982aa7be756a6a7d52aef10f97"
+        },
+        {
+            "file": "phase72_transcription_sensitivity_analysis.py",
+            "sha256": "e1b18822930893f2e3bbd6abf969e96353dc6184b945e3e125e5853206a0a7cf"
+        },
+        {
+            "file": "phase73_transposition_analysis.json",
+            "sha256": "5b099be636aa68d67c4fab8a83d2f0d5f8304516ffba67108fe4a8f4c437ec9d"
+        },
+        {
+            "file": "phase73_transposition_analysis.txt",
+            "sha256": "839794ccab6ad23ad08b884ddf2c1b93e3a0f22d21079ef9d7537a02d1c95c18"
+        },
+        {
+            "file": "phase73_transposition_cipher_analysis.py",
+            "sha256": "e50916c7c91447cf3ddfc2cd15114d1f126bd88dd7f04da060535cb0dbb581f5"
+        },
+        {
+            "file": "phase74_periodic_block_analysis.json",
+            "sha256": "473c62ed5fd719a53a2487d47444ade50a3def84a33fccd083af1a7e9675b6a3"
+        },
+        {
+            "file": "phase74_periodic_block_analysis.py",
+            "sha256": "c4069bc178eaf691bdbe5e90cb6cdeafa66d8ee62cc2e81390f396e99c773457"
+        },
+        {
+            "file": "phase74_periodic_block_analysis.txt",
+            "sha256": "bc09a2cbb6f6bb84aece16994fa2c9dfbb8cec4f0226371b0b546a1c4fc50c75"
+        },
+        {
+            "file": "phase75_dual_system_decoding.json",
+            "sha256": "c804b5349a5e220cc24a6e6fb672cbdc24c533775fc752ebccf8a970250f3d89"
+        },
+        {
+            "file": "phase75_dual_system_decoding.py",
+            "sha256": "05491a4a98a87a15ecf2ff9ea6358d14c62ddb0e720ff18e4ee145d874a76348"
+        },
+        {
+            "file": "phase75_dual_system_decoding.txt",
+            "sha256": "47b743cbd809d16d5d7f0b8b133581508e8e0516caa133b931d2cf958ac9b679"
+        },
+        {
+            "file": "phase76_cross_system_pattern_analysis.json",
+            "sha256": "712341ace85b5611cbdef896a2a59099b79eddde4c1d444e14ea3671154a3e40"
+        },
+        {
+            "file": "phase76_cross_system_pattern_analysis.py",
+            "sha256": "11cf4d25ac186edf6ea0acf564fa164e8d9889c5cfb43010df986d73563f2ebf"
+        },
+        {
+            "file": "phase76_cross_system_pattern_analysis.txt",
+            "sha256": "d5b20e8cf83b9f5bbe0c8bdc549588e05f8d723baacd86f73ca8fe7dbf4eb51e"
+        },
+        {
+            "file": "phase78_hill_matrix_decryption.json",
+            "sha256": "9e558226a1f25e0dc2c712fd4bbd5fcb69e31ac9abefb5478200a7c800a43b70"
+        },
+        {
+            "file": "phase78_hill_matrix_decryption.py",
+            "sha256": "99bd418100c76b7038feee489bbea11aa22ba03111894f0d0f6f77c20b701d8a"
+        },
+        {
+            "file": "phase78_hill_matrix_decryption.txt",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+            "file": "phase79_hash_discovery.py",
+            "sha256": "4c1f59e25a689b1c8538def43f2fa8c1e633ac3056a6911cc5cce99dd6190880"
+        }
+    ],
+    "source_inspection": [
+        {
+            "file": "cipher_engine.py",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "ENOCH29_MATHEMATICAL_RESULTS.json",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "ENOCH29_PHASE_INDEX.md",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "ENOCH29_RESEARCH_REPORT.md",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "enoch_alphabet.py",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "language_scoring.py",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "mystery_text_lab.py",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase16_integrated_decoder.py",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase18_validation.py",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase19_vigenere_validation.py",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase20_fibonacci_calendar_analysis.py",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase20_fibonacci_summary.json",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase21_statistical_analysis.py",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase21_statistical_summary.json",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase22_controlled_comparison.py",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase22_controlled_summary.json",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase23_independent_summary.json",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase23_independent_validation.py",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase24_mathematical_proof.json",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase24_mathematical_proof.py",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase24_mathematical_proof.txt",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase25_master_analysis.json",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase25_master_analysis.py",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase25_master_analysis.txt",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase29_consistency_check.py",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase30_independent_verification.json",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase30_independent_verification.py",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase31_independent_cipher_verification.json",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase31_independent_cipher_verification.py",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase32_gematria_reference.json",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase32_gematria_reference.py",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase33_liber_primus_transcription.json",
+            "hash_related_terms": [
+                {
+                    "line": 10,
+                    "term": "sha256",
+                    "text": "\"sha256\": null,"
+                }
+            ],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase33_liber_primus_transcription.py",
+            "hash_related_terms": [
+                {
+                    "line": 40,
+                    "term": "sha256",
+                    "text": "\"sha256\": None,"
+                }
+            ],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase34_source_image_verification.py",
+            "hash_related_terms": [
+                {
+                    "line": 12,
+                    "term": "hashlib",
+                    "text": "import hashlib"
+                },
+                {
+                    "line": 29,
+                    "term": "sha256",
+                    "text": "def calculate_sha256(data):"
+                },
+                {
+                    "line": 30,
+                    "term": "hashlib",
+                    "text": "return hashlib.sha256(data).hexdigest()"
+                },
+                {
+                    "line": 30,
+                    "term": "sha256",
+                    "text": "return hashlib.sha256(data).hexdigest()"
+                },
+                {
+                    "line": 30,
+                    "term": "hexdigest",
+                    "text": "return hashlib.sha256(data).hexdigest()"
+                },
+                {
+                    "line": 30,
+                    "term": "digest",
+                    "text": "return hashlib.sha256(data).hexdigest()"
+                },
+                {
+                    "line": 116,
+                    "term": "sha256",
+                    "text": "\"sha256\": calculate_sha256(data),"
+                }
+            ],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase34_source_verification.json",
+            "hash_related_terms": [
+                {
+                    "line": 14,
+                    "term": "sha256",
+                    "text": "\"sha256\": \"65014db2e059ad9a16c1896d64446482ee6d9499480c082ba44a895d83ff815c\","
+                }
+            ],
+            "hexadecimal_candidates": [
+                {
+                    "line": 14,
+                    "possible_format": "SHA256_length_64",
+                    "value": "65014db2e059ad9a16c1896d64446482ee6d9499480c082ba44a895d83ff815c"
+                }
+            ],
+            "read_error": null
+        },
+        {
+            "file": "phase35_rune_image_analysis.json",
+            "hash_related_terms": [
+                {
+                    "line": 13,
+                    "term": "sha256",
+                    "text": "\"sha256\": \"65014db2e059ad9a16c1896d64446482ee6d9499480c082ba44a895d83ff815c\""
+                },
+                {
+                    "line": 18,
+                    "term": "sha256",
+                    "text": "\"sha256\": \"6694f021070ce69af31bb20e745f2d4376384fe8cb43e1db4c832e8ce8e869f2\","
+                }
+            ],
+            "hexadecimal_candidates": [
+                {
+                    "line": 13,
+                    "possible_format": "SHA256_length_64",
+                    "value": "65014db2e059ad9a16c1896d64446482ee6d9499480c082ba44a895d83ff815c"
+                },
+                {
+                    "line": 18,
+                    "possible_format": "SHA256_length_64",
+                    "value": "6694f021070ce69af31bb20e745f2d4376384fe8cb43e1db4c832e8ce8e869f2"
+                }
+            ],
+            "read_error": null
+        },
+        {
+            "file": "phase35_rune_image_analysis.py",
+            "hash_related_terms": [
+                {
+                    "line": 13,
+                    "term": "hashlib",
+                    "text": "import hashlib"
+                },
+                {
+                    "line": 33,
+                    "term": "sha256",
+                    "text": "def calculate_sha256(path):"
+                },
+                {
+                    "line": 34,
+                    "term": "hashlib",
+                    "text": "digest = hashlib.sha256()"
+                },
+                {
+                    "line": 34,
+                    "term": "sha256",
+                    "text": "digest = hashlib.sha256()"
+                },
+                {
+                    "line": 34,
+                    "term": "digest",
+                    "text": "digest = hashlib.sha256()"
+                },
+                {
+                    "line": 38,
+                    "term": "digest",
+                    "text": "digest.update(chunk)"
+                },
+                {
+                    "line": 40,
+                    "term": "hexdigest",
+                    "text": "return digest.hexdigest()"
+                },
+                {
+                    "line": 40,
+                    "term": "digest",
+                    "text": "return digest.hexdigest()"
+                },
+                {
+                    "line": 68,
+                    "term": "sha256",
+                    "text": "original_hash = calculate_sha256(SOURCE_IMAGE)"
+                },
+                {
+                    "line": 69,
+                    "term": "sha256",
+                    "text": "grayscale_hash = calculate_sha256(GRAYSCALE_IMAGE)"
+                },
+                {
+                    "line": 85,
+                    "term": "sha256",
+                    "text": "\"sha256\": original_hash"
+                },
+                {
+                    "line": 90,
+                    "term": "sha256",
+                    "text": "\"sha256\": grayscale_hash,"
+                }
+            ],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase36_transcription_ledger.json",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase36_transcription_ledger.py",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase37_visual_review.json",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase37_visual_review.txt",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase37_visual_verification_report.py",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase38_comparison_report.json",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase38_comparison_report.txt",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase38_transcription_comparison.py",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase39_discrepancy_investigation.py",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase39_discrepancy_report.json",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase39_review_queue.txt",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase40_decision_register.json",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase40_decision_register.py",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase40_decision_report.txt",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase41_manual_review_queue.txt",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase41_remaining_discrepancy_review.py",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase41_review_data.json",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase42_symbol_decision.py",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase42_symbol_decisions.json",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase42_symbol_decisions.txt",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase43_symbol_decision.py",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase43_symbol_decisions.json",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase43_symbol_decisions.txt",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase44_symbol_decision.py",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase44_symbol_decisions.json",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase44_symbol_decisions.txt",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase45_symbol_decision.py",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase45_symbol_decisions.json",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase45_symbol_decisions.txt",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase46_symbol_decision.py",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase46_symbol_decisions.json",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase46_symbol_decisions.txt",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase47_symbol_decision.py",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase47_symbol_decisions.json",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase47_symbol_decisions.txt",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase48_symbol_decision.py",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase48_symbol_decisions.json",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase48_symbol_decisions.txt",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase49_symbol_decision.py",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase49_symbol_decisions.json",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase49_symbol_decisions.txt",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase50_symbol_decision.py",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase50_symbol_decisions.json",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase50_symbol_decisions.txt",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase51_symbol_decision.py",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase51_symbol_decisions.json",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase51_symbol_decisions.txt",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase52_red_transcription.json",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase52_red_transcription.txt",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase52_red_transcription_report.py",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase53_black_symbol_decisions.json",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase53_black_symbol_decisions.txt",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase53_symbol_decision.py",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase54_black_symbol_decisions.json",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase54_black_symbol_decisions.txt",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase54_symbol_decision.py",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase55_black_symbol_decisions.json",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase55_black_symbol_decisions.txt",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase55_symbol_decision.py",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase56_black_symbol_decisions.json",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase56_black_symbol_decisions.txt",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase56_symbol_decision.py",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase57_black_symbol_decisions.json",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase57_black_symbol_decisions.txt",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase57_symbol_decision.py",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase58_black_symbol_decisions.json",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase58_black_symbol_decisions.txt",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase58_symbol_decision.py",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase59_black_symbol_decisions.json",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase59_black_symbol_decisions.txt",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase59_symbol_decision.py",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase60_master_transcription.json",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase60_master_transcription.py",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase60_master_transcription.txt",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase61_baseline_cipher_analysis.json",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase61_baseline_cipher_analysis.py",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase61_baseline_cipher_analysis.txt",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase62_fibonacci_decryption.json",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase62_fibonacci_decryption.py",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase62_fibonacci_decryption.txt",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase63_fibonacci_phase_alignment.json",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase63_fibonacci_phase_alignment.py",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase63_fibonacci_phase_alignment.txt",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase64_controlled_model_comparison.json",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase64_controlled_model_comparison.py",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase64_controlled_model_comparison.txt",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase65_symbol_frequency_analysis.json",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase65_symbol_frequency_analysis.py",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase65_symbol_frequency_analysis.txt",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase66_symbol_transition_analysis.json",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase66_symbol_transition_analysis.py",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase66_symbol_transition_analysis.txt",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase67_trigram_analysis.json",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase67_trigram_analysis.py",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase67_trigram_analysis.txt",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase68_modular_position_analysis.json",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase68_modular_position_analysis.py",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase68_modular_position_analysis.txt",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase69_positional_periodicity.json",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase69_positional_periodicity.py",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase69_positional_periodicity.txt",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase70_modular_autocorrelation.json",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase70_modular_autocorrelation.py",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase70_modular_autocorrelation.txt",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase71_red_lag3_investigation.json",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase71_red_lag3_investigation.py",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase71_red_lag3_investigation.txt",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase72_transcription_sensitivity.json",
+            "hash_related_terms": [
+                {
+                    "line": 6,
+                    "term": "sha256",
+                    "text": "\"source_file_sha256\": \"fc83935f9af7c77b0456651d4047f1aff77b61f259271f164a05416223817b4d\","
+                },
+                {
+                    "line": 868,
+                    "term": "file_hash",
+                    "text": "\"source_file_hash_recorded\": true"
+                }
+            ],
+            "hexadecimal_candidates": [
+                {
+                    "line": 6,
+                    "possible_format": "SHA256_length_64",
+                    "value": "fc83935f9af7c77b0456651d4047f1aff77b61f259271f164a05416223817b4d"
+                }
+            ],
+            "read_error": null
+        },
+        {
+            "file": "phase72_transcription_sensitivity.txt",
+            "hash_related_terms": [
+                {
+                    "line": 7,
+                    "term": "sha256",
+                    "text": "SHA256: fc83935f9af7c77b0456651d4047f1aff77b61f259271f164a05416223817b4d"
+                },
+                {
+                    "line": 90,
+                    "term": "file_hash",
+                    "text": "PASS: source_file_hash_recorded"
+                }
+            ],
+            "hexadecimal_candidates": [
+                {
+                    "line": 7,
+                    "possible_format": "SHA256_length_64",
+                    "value": "fc83935f9af7c77b0456651d4047f1aff77b61f259271f164a05416223817b4d"
+                }
+            ],
+            "read_error": null
+        },
+        {
+            "file": "phase72_transcription_sensitivity_analysis.py",
+            "hash_related_terms": [
+                {
+                    "line": 4,
+                    "term": "hashlib",
+                    "text": "import hashlib"
+                },
+                {
+                    "line": 236,
+                    "term": "sha256",
+                    "text": "def sha256_file(path):"
+                },
+                {
+                    "line": 237,
+                    "term": "hashlib",
+                    "text": "digest = hashlib.sha256()"
+                },
+                {
+                    "line": 237,
+                    "term": "sha256",
+                    "text": "digest = hashlib.sha256()"
+                },
+                {
+                    "line": 237,
+                    "term": "digest",
+                    "text": "digest = hashlib.sha256()"
+                },
+                {
+                    "line": 241,
+                    "term": "digest",
+                    "text": "digest.update(chunk)"
+                },
+                {
+                    "line": 243,
+                    "term": "hexdigest",
+                    "text": "return digest.hexdigest()"
+                },
+                {
+                    "line": 243,
+                    "term": "digest",
+                    "text": "return digest.hexdigest()"
+                },
+                {
+                    "line": 258,
+                    "term": "sha256",
+                    "text": "master_hash = sha256_file(MASTER_FILE)"
+                },
+                {
+                    "line": 354,
+                    "term": "file_hash",
+                    "text": "\"source_file_hash_recorded\": len(master_hash) == 64,"
+                },
+                {
+                    "line": 362,
+                    "term": "sha256",
+                    "text": "\"source_file_sha256\": master_hash,"
+                },
+                {
+                    "line": 403,
+                    "term": "sha256",
+                    "text": "report.append(f\"SHA256: {master_hash}\")"
+                }
+            ],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase73_transposition_analysis.json",
+            "hash_related_terms": [
+                {
+                    "line": 6,
+                    "term": "sha256",
+                    "text": "\"source_sha256\": \"fc83935f9af7c77b0456651d4047f1aff77b61f259271f164a05416223817b4d\","
+                }
+            ],
+            "hexadecimal_candidates": [
+                {
+                    "line": 6,
+                    "possible_format": "SHA256_length_64",
+                    "value": "fc83935f9af7c77b0456651d4047f1aff77b61f259271f164a05416223817b4d"
+                }
+            ],
+            "read_error": null
+        },
+        {
+            "file": "phase73_transposition_analysis.txt",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase73_transposition_cipher_analysis.py",
+            "hash_related_terms": [
+                {
+                    "line": 3,
+                    "term": "hashlib",
+                    "text": "import hashlib"
+                },
+                {
+                    "line": 54,
+                    "term": "sha256",
+                    "text": "def sha256_file(path):"
+                },
+                {
+                    "line": 55,
+                    "term": "hashlib",
+                    "text": "digest = hashlib.sha256()"
+                },
+                {
+                    "line": 55,
+                    "term": "sha256",
+                    "text": "digest = hashlib.sha256()"
+                },
+                {
+                    "line": 55,
+                    "term": "digest",
+                    "text": "digest = hashlib.sha256()"
+                },
+                {
+                    "line": 59,
+                    "term": "digest",
+                    "text": "digest.update(chunk)"
+                },
+                {
+                    "line": 61,
+                    "term": "hexdigest",
+                    "text": "return digest.hexdigest()"
+                },
+                {
+                    "line": 61,
+                    "term": "digest",
+                    "text": "return digest.hexdigest()"
+                },
+                {
+                    "line": 200,
+                    "term": "sha256",
+                    "text": "source_hash = sha256_file(MASTER_FILE)"
+                },
+                {
+                    "line": 315,
+                    "term": "sha256",
+                    "text": "\"source_sha256\": source_hash,"
+                }
+            ],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase74_periodic_block_analysis.json",
+            "hash_related_terms": [
+                {
+                    "line": 6,
+                    "term": "sha256",
+                    "text": "\"source_sha256\": \"fc83935f9af7c77b0456651d4047f1aff77b61f259271f164a05416223817b4d\","
+                }
+            ],
+            "hexadecimal_candidates": [
+                {
+                    "line": 6,
+                    "possible_format": "SHA256_length_64",
+                    "value": "fc83935f9af7c77b0456651d4047f1aff77b61f259271f164a05416223817b4d"
+                }
+            ],
+            "read_error": null
+        },
+        {
+            "file": "phase74_periodic_block_analysis.py",
+            "hash_related_terms": [
+                {
+                    "line": 4,
+                    "term": "hashlib",
+                    "text": "import hashlib"
+                },
+                {
+                    "line": 69,
+                    "term": "sha256",
+                    "text": "def sha256_file(path):"
+                },
+                {
+                    "line": 70,
+                    "term": "hashlib",
+                    "text": "digest = hashlib.sha256()"
+                },
+                {
+                    "line": 70,
+                    "term": "sha256",
+                    "text": "digest = hashlib.sha256()"
+                },
+                {
+                    "line": 70,
+                    "term": "digest",
+                    "text": "digest = hashlib.sha256()"
+                },
+                {
+                    "line": 74,
+                    "term": "digest",
+                    "text": "digest.update(chunk)"
+                },
+                {
+                    "line": 76,
+                    "term": "hexdigest",
+                    "text": "return digest.hexdigest()"
+                },
+                {
+                    "line": 76,
+                    "term": "digest",
+                    "text": "return digest.hexdigest()"
+                },
+                {
+                    "line": 308,
+                    "term": "sha256",
+                    "text": "source_hash = sha256_file(MASTER_FILE)"
+                },
+                {
+                    "line": 429,
+                    "term": "sha256",
+                    "text": "\"source_sha256\": source_hash,"
+                }
+            ],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase74_periodic_block_analysis.txt",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase75_dual_system_decoding.json",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase75_dual_system_decoding.py",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase75_dual_system_decoding.txt",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase76_cross_system_pattern_analysis.json",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase76_cross_system_pattern_analysis.py",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase76_cross_system_pattern_analysis.txt",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase78_hill_matrix_decryption.json",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase78_hill_matrix_decryption.py",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase78_hill_matrix_decryption.txt",
+            "hash_related_terms": [],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        },
+        {
+            "file": "phase79_hash_discovery.py",
+            "hash_related_terms": [
+                {
+                    "line": 17,
+                    "term": "hashlib",
+                    "text": "import hashlib"
+                },
+                {
+                    "line": 54,
+                    "term": "hashlib",
+                    "text": "\"hashlib\","
+                },
+                {
+                    "line": 55,
+                    "term": "sha256",
+                    "text": "\"sha256\","
+                },
+                {
+                    "line": 56,
+                    "term": "sha512",
+                    "text": "\"sha512\","
+                },
+                {
+                    "line": 57,
+                    "term": "sha1",
+                    "text": "\"sha1\","
+                },
+                {
+                    "line": 58,
+                    "term": "md5",
+                    "text": "\"md5\","
+                },
+                {
+                    "line": 59,
+                    "term": "hexdigest",
+                    "text": "\"hexdigest\","
+                },
+                {
+                    "line": 59,
+                    "term": "digest",
+                    "text": "\"hexdigest\","
+                },
+                {
+                    "line": 60,
+                    "term": "digest",
+                    "text": "\"digest\","
+                },
+                {
+                    "line": 61,
+                    "term": "checksum",
+                    "text": "\"checksum\","
+                },
+                {
+                    "line": 62,
+                    "term": "hash_value",
+                    "text": "\"hash_value\","
+                },
+                {
+                    "line": 63,
+                    "term": "file_hash",
+                    "text": "\"file_hash\","
+                },
+                {
+                    "line": 67,
+                    "term": "md5",
+                    "text": "\"MD5_length_32\": re.compile(r\"(?<![0-9a-fA-F])[0-9a-fA-F]{32}(?![0-9a-fA-F])\"),"
+                },
+                {
+                    "line": 68,
+                    "term": "sha1",
+                    "text": "\"SHA1_length_40\": re.compile(r\"(?<![0-9a-fA-F])[0-9a-fA-F]{40}(?![0-9a-fA-F])\"),"
+                },
+                {
+                    "line": 69,
+                    "term": "sha256",
+                    "text": "\"SHA256_length_64\": re.compile(r\"(?<![0-9a-fA-F])[0-9a-fA-F]{64}(?![0-9a-fA-F])\"),"
+                },
+                {
+                    "line": 71,
+                    "term": "sha512",
+                    "text": "\"SHA512_length_128\": re.compile(r\"(?<![0-9a-fA-F])[0-9a-fA-F]{128}(?![0-9a-fA-F])\"),"
+                },
+                {
+                    "line": 108,
+                    "term": "sha256",
+                    "text": "def calculate_sha256(path):"
+                },
+                {
+                    "line": 110,
+                    "term": "hashlib",
+                    "text": "digest = hashlib.sha256()"
+                },
+                {
+                    "line": 110,
+                    "term": "sha256",
+                    "text": "digest = hashlib.sha256()"
+                },
+                {
+                    "line": 110,
+                    "term": "digest",
+                    "text": "digest = hashlib.sha256()"
+                },
+                {
+                    "line": 115,
+                    "term": "digest",
+                    "text": "digest.update(chunk)"
+                },
+                {
+                    "line": 117,
+                    "term": "hexdigest",
+                    "text": "return digest.hexdigest()"
+                },
+                {
+                    "line": 117,
+                    "term": "digest",
+                    "text": "return digest.hexdigest()"
+                },
+                {
+                    "line": 177,
+                    "term": "hashlib",
+                    "text": "digest = hashlib.sha256()"
+                },
+                {
+                    "line": 177,
+                    "term": "sha256",
+                    "text": "digest = hashlib.sha256()"
+                },
+                {
+                    "line": 177,
+                    "term": "digest",
+                    "text": "digest = hashlib.sha256()"
+                },
+                {
+                    "line": 183,
+                    "term": "sha256",
+                    "text": "file_digest = calculate_sha256(path)"
+                },
+                {
+                    "line": 183,
+                    "term": "digest",
+                    "text": "file_digest = calculate_sha256(path)"
+                },
+                {
+                    "line": 185,
+                    "term": "digest",
+                    "text": "digest.update(relative_path.encode(\"utf-8\"))"
+                },
+                {
+                    "line": 186,
+                    "term": "digest",
+                    "text": "digest.update(b\"\\0\")"
+                },
+                {
+                    "line": 187,
+                    "term": "digest",
+                    "text": "digest.update(file_digest.encode(\"ascii\"))"
+                },
+                {
+                    "line": 188,
+                    "term": "digest",
+                    "text": "digest.update(b\"\\n\")"
+                },
+                {
+                    "line": 190,
+                    "term": "hexdigest",
+                    "text": "return digest.hexdigest()"
+                },
+                {
+                    "line": 190,
+                    "term": "digest",
+                    "text": "return digest.hexdigest()"
+                },
+                {
+                    "line": 205,
+                    "term": "file_hash",
+                    "text": "file_hashes = []"
+                },
+                {
+                    "line": 210,
+                    "term": "file_hash",
+                    "text": "file_hashes.append({"
+                },
+                {
+                    "line": 212,
+                    "term": "sha256",
+                    "text": "\"sha256\": calculate_sha256(path),"
+                },
+                {
+                    "line": 256,
+                    "term": "sha256",
+                    "text": "item[\"sha256\"] and len(item[\"sha256\"]) == 64"
+                },
+                {
+                    "line": 257,
+                    "term": "file_hash",
+                    "text": "for item in file_hashes"
+                },
+                {
+                    "line": 263,
+                    "term": "file_hash",
+                    "text": "for item in file_hashes"
+                },
+                {
+                    "line": 288,
+                    "term": "sha256",
+                    "text": "\"project_sha256_fingerprint\": project_fingerprint,"
+                },
+                {
+                    "line": 290,
+                    "term": "file_hash",
+                    "text": "\"individual_file_hashes\": file_hashes,"
+                },
+                {
+                    "line": 311,
+                    "term": "digest",
+                    "text": "\"individual file SHA-256 digests.\""
+                },
+                {
+                    "line": 373,
+                    "term": "file_hash",
+                    "text": "for item in file_hashes:"
+                },
+                {
+                    "line": 376,
+                    "term": "sha256",
+                    "text": "report.append(item[\"sha256\"])"
+                }
+            ],
+            "hexadecimal_candidates": [],
+            "read_error": null
+        }
+    ],
+    "files_with_hash_terms": [
+        "phase33_liber_primus_transcription.json",
+        "phase33_liber_primus_transcription.py",
+        "phase34_source_image_verification.py",
+        "phase34_source_verification.json",
+        "phase35_rune_image_analysis.json",
+        "phase35_rune_image_analysis.py",
+        "phase72_transcription_sensitivity.json",
+        "phase72_transcription_sensitivity.txt",
+        "phase72_transcription_sensitivity_analysis.py",
+        "phase73_transposition_analysis.json",
+        "phase73_transposition_cipher_analysis.py",
+        "phase74_periodic_block_analysis.json",
+        "phase74_periodic_block_analysis.py",
+        "phase79_hash_discovery.py"
+    ],
+    "files_with_hex_candidates": [
+        "phase34_source_verification.json",
+        "phase35_rune_image_analysis.json",
+        "phase72_transcription_sensitivity.json",
+        "phase72_transcription_sensitivity.txt",
+        "phase73_transposition_analysis.json",
+        "phase74_periodic_block_analysis.json"
+    ],
+    "validation": {
+        "project_directory_exists": true,
+        "source_files_discovered": true,
+        "all_python_files_hashed": true,
+        "project_fingerprint_created": true,
+        "excluded_virtual_environment": true
+    },
+    "all_validations_passed": true,
+    "interpretation": {
+        "hexadecimal_candidates_are_confirmed_hashes": false,
+        "note": "A hexadecimal string of a familiar hash length is only a candidate. Its origin and algorithm must be established separately.",
+        "project_fingerprint_method": "SHA-256 over sorted relative file paths and individual file SHA-256 digests.",
+        "excluded_directories": [
+            ".git",
+            ".idea",
+            ".venv",
+            "__pycache__",
+            "node_modules",
+            "venv"
+        ]
+    }
+}

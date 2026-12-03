@@ -1,0 +1,211 @@
+{
+    "project": "ENOCH-29",
+    "phase": 39,
+    "researcher": "Tiffany J. Mathias Bowman",
+    "created_utc": "2026-12-01T00:06:26.472136+00:00",
+    "source_file": "phase38_comparison_report.json",
+    "investigation_method": "Positional disagreement extraction",
+    "discrepancies": [
+        {
+            "comparison_name": "Original Phase 36 vs Phase 37 — RED",
+            "position": 1,
+            "first_value": "I",
+            "second_value": "[UNKNOWN]",
+            "status": "REQUIRES INVESTIGATION",
+            "decision": null,
+            "verified_label": null,
+            "review_notes": null
+        },
+        {
+            "comparison_name": "Original Phase 36 vs Phase 37 — RED",
+            "position": 2,
+            "first_value": "N",
+            "second_value": "H",
+            "status": "REQUIRES INVESTIGATION",
+            "decision": null,
+            "verified_label": null,
+            "review_notes": null
+        },
+        {
+            "comparison_name": "Original Phase 36 vs Phase 37 — RED",
+            "position": 3,
+            "first_value": "M",
+            "second_value": "E",
+            "status": "REQUIRES INVESTIGATION",
+            "decision": null,
+            "verified_label": null,
+            "review_notes": null
+        },
+        {
+            "comparison_name": "Original Phase 36 vs Phase 37 — RED",
+            "position": 4,
+            "first_value": "F",
+            "second_value": "O",
+            "status": "REQUIRES INVESTIGATION",
+            "decision": null,
+            "verified_label": null,
+            "review_notes": null
+        },
+        {
+            "comparison_name": "Original Phase 36 vs Phase 37 — RED",
+            "position": 5,
+            "first_value": "X",
+            "second_value": "G",
+            "status": "REQUIRES INVESTIGATION",
+            "decision": null,
+            "verified_label": null,
+            "review_notes": null
+        },
+        {
+            "comparison_name": "Original Phase 36 vs Phase 37 — RED",
+            "position": 6,
+            "first_value": "F",
+            "second_value": "M",
+            "status": "REQUIRES INVESTIGATION",
+            "decision": null,
+            "verified_label": null,
+            "review_notes": null
+        },
+        {
+            "comparison_name": "Original Phase 36 vs Phase 37 — RED",
+            "position": 7,
+            "first_value": "Z",
+            "second_value": "IA/IO",
+            "status": "REQUIRES INVESTIGATION",
+            "decision": null,
+            "verified_label": null,
+            "review_notes": null
+        },
+        {
+            "comparison_name": "Original Phase 36 vs Phase 37 — RED",
+            "position": 8,
+            "first_value": "N",
+            "second_value": "F",
+            "status": "REQUIRES INVESTIGATION",
+            "decision": null,
+            "verified_label": null,
+            "review_notes": null
+        },
+        {
+            "comparison_name": "Original Phase 36 vs Phase 37 — RED",
+            "position": 9,
+            "first_value": "M",
+            "second_value": "S/Z",
+            "status": "REQUIRES INVESTIGATION",
+            "decision": null,
+            "verified_label": null,
+            "review_notes": null
+        },
+        {
+            "comparison_name": "Original Phase 36 vs Phase 37 — RED",
+            "position": 10,
+            "first_value": "X",
+            "second_value": "Y",
+            "status": "REQUIRES INVESTIGATION",
+            "decision": null,
+            "verified_label": null,
+            "review_notes": null
+        },
+        {
+            "comparison_name": "Original Phase 36 vs Phase 37 — RED",
+            "position": 11,
+            "first_value": "H",
+            "second_value": "NG/ING",
+            "status": "REQUIRES INVESTIGATION",
+            "decision": null,
+            "verified_label": null,
+            "review_notes": null
+        },
+        {
+            "comparison_name": "Original Phase 36 vs Phase 37 — BLACK",
+            "position": 1,
+            "first_value": "P",
+            "second_value": "W",
+            "status": "REQUIRES INVESTIGATION",
+            "decision": null,
+            "verified_label": null,
+            "review_notes": null
+        },
+        {
+            "comparison_name": "Original Phase 36 vs Phase 37 — BLACK",
+            "position": 2,
+            "first_value": "I",
+            "second_value": "J",
+            "status": "REQUIRES INVESTIGATION",
+            "decision": null,
+            "verified_label": null,
+            "review_notes": null
+        },
+        {
+            "comparison_name": "Original Phase 36 vs Phase 37 — BLACK",
+            "position": 3,
+            "first_value": "X",
+            "second_value": "G",
+            "status": "REQUIRES INVESTIGATION",
+            "decision": null,
+            "verified_label": null,
+            "review_notes": null
+        },
+        {
+            "comparison_name": "Original Phase 36 vs Phase 37 — BLACK",
+            "position": 4,
+            "first_value": "F",
+            "second_value": "AE",
+            "status": "REQUIRES INVESTIGATION",
+            "decision": null,
+            "verified_label": null,
+            "review_notes": null
+        },
+        {
+            "comparison_name": "Original Phase 36 vs Phase 37 — BLACK",
+            "position": 5,
+            "first_value": "E",
+            "second_value": "F",
+            "status": "REQUIRES INVESTIGATION",
+            "decision": null,
+            "verified_label": null,
+            "review_notes": null
+        },
+        {
+            "comparison_name": "Original Phase 36 vs Phase 37 — BLACK",
+            "position": 6,
+            "first_value": "I",
+            "second_value": "J",
+            "status": "REQUIRES INVESTIGATION",
+            "decision": null,
+            "verified_label": null,
+            "review_notes": null
+        },
+        {
+            "comparison_name": "Original Phase 36 vs Phase 37 — BLACK",
+            "position": 7,
+            "first_value": "R",
+            "second_value": "OE",
+            "status": "REQUIRES INVESTIGATION",
+            "decision": null,
+            "verified_label": null,
+            "review_notes": null
+        },
+        {
+            "comparison_name": "Phase 36 Review Pass 1 vs Phase 37 — RED",
+            "position": 1,
+            "first_value": "I",
+            "second_value": "[UNKNOWN]",
+            "status": "REQUIRES INVESTIGATION",
+            "decision": null,
+            "verified_label": null,
+            "review_notes": null
+        }
+    ],
+    "summary": {
+        "total_discrepancies": 19,
+        "red_comparison_discrepancies": 12,
+        "black_comparison_discrepancies": 7,
+        "resolved": 0,
+        "unresolved": 19
+    },
+    "automatic_corrections": false,
+    "verification_status": "ALL DISCREPANCIES REQUIRE MANUAL REVIEW",
+    "translation_status": "NOT ATTEMPTED",
+    "decryption_status": "NOT TESTED"
+}

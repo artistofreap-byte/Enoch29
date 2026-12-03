@@ -1,0 +1,55 @@
+{
+    "phase": 55,
+    "title": "Black Symbol 3 Decision Record",
+    "researcher": "Tiffany J. Mathias Bowman",
+    "created_utc": "2026-12-01T00:37:47.747649+00:00",
+    "source_file": "phase41_review_data.json",
+    "previous_phase_file": "phase54_black_symbol_decisions.json",
+    "decisions": [
+        {
+            "symbol_id": "BLACK_SYMBOL_02",
+            "section": "BLACK",
+            "position": 2,
+            "original_observation": "I",
+            "second_visual_review": "J",
+            "provisional_label": "J",
+            "decision_status": "USER APPROVED",
+            "verification_status": "NOT INDEPENDENTLY VERIFIED",
+            "original_observations_preserved": true,
+            "translation_attempted": false,
+            "decryption_tested": false
+        },
+        {
+            "symbol_id": "BLACK_SYMBOL_03",
+            "section": "BLACK",
+            "position": 3,
+            "original_observation": "X",
+            "second_visual_review": "G",
+            "provisional_label": "G",
+            "decision_status": "USER APPROVED",
+            "verification_status": "NOT INDEPENDENTLY VERIFIED",
+            "original_observations_preserved": true,
+            "translation_attempted": false,
+            "decryption_tested": false
+        }
+    ],
+    "source_observations": {
+        "comparison_name": "Original Phase 36 vs Phase 37 — BLACK",
+        "position": 3,
+        "first_observation": "X",
+        "second_observation": "G",
+        "review_status": "NOT REVIEWED",
+        "researcher_decision": null,
+        "provisional_label": null,
+        "notes": null
+    },
+    "summary": {
+        "new_decisions_recorded": 1,
+        "black_symbols_decided": 3,
+        "black_symbols_remaining": 4,
+        "automatic_corrections": 0,
+        "translation_attempted": false,
+        "decryption_tested": false,
+        "historical_authenticity_established": false
+    }
+}

@@ -1,0 +1,117 @@
+================================================================
+ENOCH-29 — PHASE 74 RESULTS
+================================================================
+
+KNOWN SYMBOL SEQUENCE
+H E O G M IA F S Y NG W J G AE F J OE
+
+NUMERICAL SEQUENCE
+[8, 18, 3, 6, 19, 27, 0, 15, 26, 21, 7, 11, 6, 25, 0, 11, 23]
+
+BLOCK-SIZE ANALYSIS
+
+BLOCK SIZE: 2
+Rows: 9
+Column IC mean: 0.031746031746031744
+Column 1: H O M F Y W G F OE | length=9 | unique=8 | IC=0.027777777777777776
+Column 2: E G IA S NG J AE J | length=8 | unique=7 | IC=0.03571428571428571
+
+BLOCK SIZE: 3
+Rows: 6
+Column IC mean: 0.022222222222222223
+Column 1: H G F NG G J | length=6 | unique=5 | IC=0.06666666666666667
+Column 2: E M S W AE OE | length=6 | unique=6 | IC=0.0
+Column 3: O IA Y J F | length=5 | unique=5 | IC=0.0
+
+BLOCK SIZE: 4
+Rows: 5
+Column IC mean: 0.08333333333333333
+Column 1: H M Y G OE | length=5 | unique=5 | IC=0.0
+Column 2: E IA NG AE | length=4 | unique=4 | IC=0.0
+Column 3: O F W F | length=4 | unique=3 | IC=0.16666666666666666
+Column 4: G S J J | length=4 | unique=3 | IC=0.16666666666666666
+
+BLOCK SIZE: 5
+Rows: 4
+Column IC mean: 0.0
+Column 1: H IA W J | length=4 | unique=4 | IC=0.0
+Column 2: E F J OE | length=4 | unique=4 | IC=0.0
+Column 3: O S G | length=3 | unique=3 | IC=0.0
+Column 4: G Y AE | length=3 | unique=3 | IC=0.0
+Column 5: M NG F | length=3 | unique=3 | IC=0.0
+
+BLOCK SIZE: 6
+Rows: 3
+Column IC mean: 0.0
+Column 1: H F G | length=3 | unique=3 | IC=0.0
+Column 2: E S AE | length=3 | unique=3 | IC=0.0
+Column 3: O Y F | length=3 | unique=3 | IC=0.0
+Column 4: G NG J | length=3 | unique=3 | IC=0.0
+Column 5: M W OE | length=3 | unique=3 | IC=0.0
+Column 6: IA J | length=2 | unique=2 | IC=0.0
+
+BLOCK SIZE: 7
+Rows: 3
+Column IC mean: 0.0
+Column 1: H S F | length=3 | unique=3 | IC=0.0
+Column 2: E Y J | length=3 | unique=3 | IC=0.0
+Column 3: O NG OE | length=3 | unique=3 | IC=0.0
+Column 4: G W | length=2 | unique=2 | IC=0.0
+Column 5: M J | length=2 | unique=2 | IC=0.0
+Column 6: IA G | length=2 | unique=2 | IC=0.0
+Column 7: F AE | length=2 | unique=2 | IC=0.0
+
+BLOCK SIZE: 8
+Rows: 3
+Column IC mean: 0.125
+Column 1: H Y OE | length=3 | unique=3 | IC=0.0
+Column 2: E NG | length=2 | unique=2 | IC=0.0
+Column 3: O W | length=2 | unique=2 | IC=0.0
+Column 4: G J | length=2 | unique=2 | IC=0.0
+Column 5: M G | length=2 | unique=2 | IC=0.0
+Column 6: IA AE | length=2 | unique=2 | IC=0.0
+Column 7: F F | length=2 | unique=1 | IC=1.0
+Column 8: S J | length=2 | unique=2 | IC=0.0
+
+PERIODIC MATCH ANALYSIS
+Lag 2: 0 matches / 15 comparisons | fraction=0.0
+Lag 3: 0 matches / 14 comparisons | fraction=0.0
+Lag 4: 1 matches / 13 comparisons | fraction=0.07692307692307693
+Lag 5: 0 matches / 12 comparisons | fraction=0.0
+Lag 6: 0 matches / 11 comparisons | fraction=0.0
+Lag 7: 0 matches / 10 comparisons | fraction=0.0
+Lag 8: 1 matches / 9 comparisons | fraction=0.1111111111111111
+
+RANDOMIZATION RESULTS
+Individual lag exceedances: {2: 10000, 3: 10000, 4: 2631, 5: 10000, 6: 10000, 7: 10000, 8: 1815}
+maximum_statistic.observed: 1
+maximum_statistic.random_mean: 1.1219
+maximum_statistic.random_minimum: 0
+maximum_statistic.random_maximum: 3
+maximum_statistic.exceedances: 9515
+maximum_statistic.plus_one_fraction: 0.9515048495150485
+
+VALIDATION
+PASS: phase60_source_exists
+PASS: red_has_11_recorded_positions
+PASS: black_has_7_recorded_positions
+PASS: unknown_symbol_preserved_in_source
+PASS: combined_known_symbols_equal_17
+PASS: numerical_values_within_modulus
+PASS: seven_block_sizes_analyzed
+PASS: seven_periodic_lags_analyzed
+PASS: randomization_completed
+PASS: all_block_layouts_preserve_symbol_count
+PASS: source_hash_recorded
+PASS: randomization_trial_count_correct
+PASS: observed_lag_keys_are_integers
+PASS: randomized_comparisons_completed
+
+TOTAL: 14/14 checks passed
+
+SCIENTIFIC LIMITATIONS
+- Only block sizes 2 through 8 were examined.
+- Only exact symbol matches were used for periodicity.
+- Short sequences limit statistical conclusions.
+- Randomization results depend on the selected null model.
+- No historical cipher or plaintext is established.

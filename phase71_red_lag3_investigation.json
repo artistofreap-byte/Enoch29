@@ -1,0 +1,270 @@
+{
+    "phase": 71,
+    "title": "Red Lag-3 Investigation",
+    "modulus": 29,
+    "red_values": [
+        8,
+        18,
+        3,
+        6,
+        19,
+        27,
+        0,
+        15,
+        26,
+        21
+    ],
+    "maximum_lag": 8,
+    "randomization_trials": 10000,
+    "random_seed": 20261201,
+    "observed_lag_results": {
+        "1": {
+            "lag": 1,
+            "differences": [
+                10,
+                14,
+                3,
+                13,
+                8,
+                2,
+                15,
+                11,
+                24
+            ],
+            "comparison_count": 9,
+            "circular_resultant": 0.4109057818646732,
+            "circular_center": 10.210605723323546
+        },
+        "2": {
+            "lag": 2,
+            "differences": [
+                24,
+                17,
+                16,
+                21,
+                10,
+                17,
+                26,
+                6
+            ],
+            "comparison_count": 8,
+            "circular_resultant": 0.3439425669230352,
+            "circular_center": 18.34139874178583
+        },
+        "3": {
+            "lag": 3,
+            "differences": [
+                27,
+                1,
+                24,
+                23,
+                25,
+                28,
+                21
+            ],
+            "comparison_count": 7,
+            "circular_resultant": 0.8180790761456934,
+            "circular_center": 25.412852947277926
+        },
+        "4": {
+            "lag": 4,
+            "differences": [
+                11,
+                9,
+                26,
+                9,
+                7,
+                23
+            ],
+            "comparison_count": 6,
+            "circular_resultant": 0.334328131619577,
+            "circular_center": 8.055972987254496
+        },
+        "5": {
+            "lag": 5,
+            "differences": [
+                19,
+                11,
+                12,
+                20,
+                2
+            ],
+            "comparison_count": 5,
+            "circular_resultant": 0.32242828446240634,
+            "circular_center": 14.882710017046378
+        },
+        "6": {
+            "lag": 6,
+            "differences": [
+                21,
+                26,
+                23,
+                15
+            ],
+            "comparison_count": 4,
+            "circular_resultant": 0.6663170956955962,
+            "circular_center": 21.590132972326565
+        },
+        "7": {
+            "lag": 7,
+            "differences": [
+                7,
+                8,
+                18
+            ],
+            "comparison_count": 3,
+            "circular_resultant": 0.5141201758397164,
+            "circular_center": 9.88556517830977
+        },
+        "8": {
+            "lag": 8,
+            "differences": [
+                18,
+                3
+            ],
+            "comparison_count": 2,
+            "circular_resultant": 0.0541389085854174,
+            "circular_center": 24.999999999999996
+        }
+    },
+    "lag3_leave_one_out": [
+        {
+            "removed_position": 1,
+            "removed_value": 27,
+            "remaining_values": [
+                1,
+                24,
+                23,
+                25,
+                28,
+                21
+            ],
+            "remaining_resultant": 0.7994932753927365,
+            "remaining_center": 25.088202408192164
+        },
+        {
+            "removed_position": 2,
+            "removed_value": 1,
+            "remaining_values": [
+                27,
+                24,
+                23,
+                25,
+                28,
+                21
+            ],
+            "remaining_resultant": 0.8747412844639003,
+            "remaining_center": 24.672624855016423
+        },
+        {
+            "removed_position": 3,
+            "removed_value": 24,
+            "remaining_values": [
+                27,
+                1,
+                23,
+                25,
+                28,
+                21
+            ],
+            "remaining_resultant": 0.7970907454657489,
+            "remaining_center": 25.70387233544828
+        },
+        {
+            "removed_position": 4,
+            "removed_value": 23,
+            "remaining_values": [
+                27,
+                1,
+                24,
+                25,
+                28,
+                21
+            ],
+            "remaining_resultant": 0.8142823238953719,
+            "remaining_center": 25.88534941415121
+        },
+        {
+            "removed_position": 5,
+            "removed_value": 25,
+            "remaining_values": [
+                27,
+                1,
+                24,
+                23,
+                28,
+                21
+            ],
+            "remaining_resultant": 0.7885658042375913,
+            "remaining_center": 25.5
+        },
+        {
+            "removed_position": 6,
+            "removed_value": 28,
+            "remaining_values": [
+                27,
+                1,
+                24,
+                23,
+                25,
+                21
+            ],
+            "remaining_resultant": 0.8180765044405268,
+            "remaining_center": 24.911962029289892
+        },
+        {
+            "removed_position": 7,
+            "removed_value": 21,
+            "remaining_values": [
+                27,
+                1,
+                24,
+                23,
+                25,
+                28
+            ],
+            "remaining_resultant": 0.869039182767636,
+            "remaining_center": 26.13898219577103
+        }
+    ],
+    "randomization": {
+        "trials": 10000,
+        "random_seed": 20261201,
+        "lag3": {
+            "observed_resultant": 0.8180790761456934,
+            "randomized_mean": 0.3491430785311494,
+            "randomized_minimum": 0.0010182607478220937,
+            "randomized_maximum": 0.9557977340457063,
+            "upper_tail_count": 64,
+            "plus_one_upper_tail_fraction": 0.0064993500649935
+        },
+        "maximum_across_all_lags": {
+            "observed_maximum_resultant": 0.8180790761456934,
+            "randomized_mean": 0.8193472351739413,
+            "randomized_minimum": 0.3297530549188129,
+            "randomized_maximum": 1.0,
+            "upper_tail_count": 5560,
+            "plus_one_upper_tail_fraction": 0.5560443955604439
+        }
+    },
+    "validation": {
+        "Ten known red symbols": true,
+        "Lag 3 contains seven differences": true,
+        "Lag 3 matches Phase 70 differences": true,
+        "All eight lags analyzed": true,
+        "Seven leave-one-out tests completed": true,
+        "Circular resultant is between 0 and 1": true,
+        "Randomization completed": true,
+        "Multiple-lag comparison completed": true,
+        "Empirical fractions are valid": true
+    },
+    "limitations": [
+        "The transcription remains provisional.",
+        "Only ten known red symbols are analyzed.",
+        "The lag-3 result was selected after examining eight lags.",
+        "The maximum-across-lags comparison addresses this selection.",
+        "The randomization preserves symbol frequencies but changes positions.",
+        "The test does not establish a cipher or plaintext.",
+        "The result requires independent confirmation."
+    ]
+}

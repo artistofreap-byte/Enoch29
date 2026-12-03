@@ -1,0 +1,294 @@
+{
+    "project": "ENOCH-29",
+    "phase": 36,
+    "researcher": "Tiffany J. Mathias Bowman",
+    "updated_utc": "2026-11-30T23:48:15.317059+00:00",
+    "source_image": "https://i.imgur.com/m4ZdcTq.jpeg",
+    "alphabet_modulus": 29,
+    "numerical_systems": {
+        "indices": "Zero-based positions 0-28",
+        "prime_values": "Gematria reference values"
+    },
+    "line_count": 11,
+    "transcription_method": "Manual visual observation",
+    "verification_policy": "All user-supplied labels remain unverified until independently compared against the source image and reference chart.",
+    "lines": [
+        {
+            "line": 1,
+            "original_transcription": {
+                "red": {
+                    "transcription": [
+                        "I",
+                        "N",
+                        "M",
+                        "F",
+                        "X",
+                        "F",
+                        "Z",
+                        "N",
+                        "M",
+                        "X",
+                        "H"
+                    ],
+                    "indices": [
+                        10,
+                        9,
+                        19,
+                        0,
+                        14,
+                        0,
+                        null,
+                        9,
+                        19,
+                        14,
+                        8
+                    ],
+                    "prime_values": [
+                        31,
+                        29,
+                        71,
+                        2,
+                        47,
+                        2,
+                        null,
+                        29,
+                        71,
+                        47,
+                        23
+                    ],
+                    "unknown_positions": [
+                        7
+                    ],
+                    "unrecognized_labels": [
+                        "Z"
+                    ],
+                    "symbol_count": 11,
+                    "status": "UNVERIFIED - USER-SUPPLIED LABELS",
+                    "visual_verification": false
+                },
+                "black": {
+                    "transcription": [
+                        "P",
+                        "I",
+                        "X",
+                        "F",
+                        "E",
+                        "I",
+                        "R"
+                    ],
+                    "indices": [
+                        13,
+                        10,
+                        14,
+                        0,
+                        18,
+                        10,
+                        4
+                    ],
+                    "prime_values": [
+                        43,
+                        31,
+                        47,
+                        2,
+                        67,
+                        31,
+                        11
+                    ],
+                    "unknown_positions": [],
+                    "unrecognized_labels": [],
+                    "symbol_count": 7,
+                    "status": "UNVERIFIED - USER-SUPPLIED LABELS",
+                    "visual_verification": false
+                },
+                "total_symbols": 18,
+                "status": "UNVERIFIED - ORIGINAL OBSERVATION"
+            },
+            "visual_review_pass_1": {
+                "red": {
+                    "transcription": [
+                        "I",
+                        "H",
+                        "E",
+                        "O",
+                        "G",
+                        "M",
+                        "IA/IO",
+                        "F",
+                        "S/Z",
+                        "Y",
+                        "NG/ING"
+                    ],
+                    "indices": [
+                        10,
+                        8,
+                        18,
+                        3,
+                        6,
+                        19,
+                        27,
+                        0,
+                        15,
+                        26,
+                        21
+                    ],
+                    "prime_values": [
+                        31,
+                        23,
+                        67,
+                        7,
+                        17,
+                        71,
+                        107,
+                        2,
+                        53,
+                        103,
+                        79
+                    ],
+                    "unknown_positions": [],
+                    "unrecognized_labels": [],
+                    "symbol_count": 11,
+                    "status": "UNVERIFIED - USER-SUPPLIED LABELS",
+                    "visual_verification": false
+                },
+                "black": {
+                    "transcription": [
+                        "W",
+                        "J",
+                        "G",
+                        "AE",
+                        "F",
+                        "J",
+                        "OE"
+                    ],
+                    "indices": [
+                        7,
+                        11,
+                        6,
+                        25,
+                        0,
+                        11,
+                        22
+                    ],
+                    "prime_values": [
+                        19,
+                        37,
+                        17,
+                        101,
+                        2,
+                        37,
+                        83
+                    ],
+                    "unknown_positions": [],
+                    "unrecognized_labels": [],
+                    "symbol_count": 7,
+                    "status": "UNVERIFIED - USER-SUPPLIED LABELS",
+                    "visual_verification": false
+                },
+                "total_symbols": 18,
+                "status": "UNVERIFIED - SECOND OBSERVATION"
+            },
+            "visual_verification": false,
+            "translation_status": "NOT ATTEMPTED",
+            "decryption_status": "NOT TESTED",
+            "research_notes": [
+                "Two separate user-supplied transcription passes exist.",
+                "Neither pass has been independently verified.",
+                "The original transcription has been preserved.",
+                "No translation or decryption has been performed."
+            ]
+        },
+        {
+            "line": 2,
+            "transcription": null,
+            "indices": null,
+            "prime_values": null,
+            "unknown_positions": [],
+            "status": "NOT TRANSCRIBED",
+            "visual_verification": false
+        },
+        {
+            "line": 3,
+            "transcription": null,
+            "indices": null,
+            "prime_values": null,
+            "unknown_positions": [],
+            "status": "NOT TRANSCRIBED",
+            "visual_verification": false
+        },
+        {
+            "line": 4,
+            "transcription": null,
+            "indices": null,
+            "prime_values": null,
+            "unknown_positions": [],
+            "status": "NOT TRANSCRIBED",
+            "visual_verification": false
+        },
+        {
+            "line": 5,
+            "transcription": null,
+            "indices": null,
+            "prime_values": null,
+            "unknown_positions": [],
+            "status": "NOT TRANSCRIBED",
+            "visual_verification": false
+        },
+        {
+            "line": 6,
+            "transcription": null,
+            "indices": null,
+            "prime_values": null,
+            "unknown_positions": [],
+            "status": "NOT TRANSCRIBED",
+            "visual_verification": false
+        },
+        {
+            "line": 7,
+            "transcription": null,
+            "indices": null,
+            "prime_values": null,
+            "unknown_positions": [],
+            "status": "NOT TRANSCRIBED",
+            "visual_verification": false
+        },
+        {
+            "line": 8,
+            "transcription": null,
+            "indices": null,
+            "prime_values": null,
+            "unknown_positions": [],
+            "status": "NOT TRANSCRIBED",
+            "visual_verification": false
+        },
+        {
+            "line": 9,
+            "transcription": null,
+            "indices": null,
+            "prime_values": null,
+            "unknown_positions": [],
+            "status": "NOT TRANSCRIBED",
+            "visual_verification": false
+        },
+        {
+            "line": 10,
+            "transcription": null,
+            "indices": null,
+            "prime_values": null,
+            "unknown_positions": [],
+            "status": "NOT TRANSCRIBED",
+            "visual_verification": false
+        },
+        {
+            "line": 11,
+            "transcription": null,
+            "indices": null,
+            "prime_values": null,
+            "unknown_positions": [],
+            "status": "NOT TRANSCRIBED",
+            "visual_verification": false
+        }
+    ],
+    "translation_status": "NOT ATTEMPTED",
+    "decryption_status": "NOT TESTED",
+    "historical_authenticity": "Requires independent source verification"
+}

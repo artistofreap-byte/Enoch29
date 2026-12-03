@@ -1,0 +1,1560 @@
+{
+    "phase": 84,
+    "title": "ENOCH-29 Research Fingerprint Registry",
+    "created_utc": "2026-12-03T03:41:28.490542+00:00",
+    "project_directory": "PythonProject4",
+    "hash_algorithm": "SHA-256",
+    "previous_master_hash": "fc83935f9af7c77b0456651d4047f1aff77b61f259271f164a05416223817b4d",
+    "master_fingerprint_match": true,
+    "files_recorded": 257,
+    "files": [
+        {
+            "file": ".idea/.gitignore",
+            "size_bytes": 103,
+            "modified_utc": "2026-11-30T15:54:57.617954+00:00",
+            "sha256": "4cb643e4d25b781f1a0daf170b75f9a3b60c31c2d6fdc57b83174ce678293826"
+        },
+        {
+            "file": ".idea/inspectionProfiles/profiles_settings.xml",
+            "size_bytes": 174,
+            "modified_utc": "2026-11-30T15:54:57.388035+00:00",
+            "sha256": "6172c5997eeb3cd19c9ca2b5b97d6e2983cdd1fa60b2460d7bbb74055edcaa46"
+        },
+        {
+            "file": ".idea/misc.xml",
+            "size_bytes": 318,
+            "modified_utc": "2026-11-30T16:04:10.483148+00:00",
+            "sha256": "c7fc3ca7804190d78584ec70adf6f809d2762c1fe02d72c5f24ef158f2b504bb"
+        },
+        {
+            "file": ".idea/modules.xml",
+            "size_bytes": 287,
+            "modified_utc": "2026-11-30T15:54:57.251928+00:00",
+            "sha256": "e4bead0c6487bd1a5fc1ab8ba6a3ae690a28312edde8163813fd42e62627588a"
+        },
+        {
+            "file": ".idea/PythonProject4.iml",
+            "size_bytes": 413,
+            "modified_utc": "2026-11-30T15:54:57.101123+00:00",
+            "sha256": "f054e1fae922c8da1ef40252217dc1f1fd8ffcfe20d11fa5588ce119d149c5ce"
+        },
+        {
+            "file": ".idea/workspace.xml",
+            "size_bytes": 12695,
+            "modified_utc": "2026-12-03T03:39:10.739676+00:00",
+            "sha256": "73c06f0cf99d09bbdfa19c2fc61cdc569895fd0fec655274ff33200c8b8388e7"
+        },
+        {
+            "file": "cipher_engine.py",
+            "size_bytes": 9966,
+            "modified_utc": "2026-11-30T16:31:33.199445+00:00",
+            "sha256": "2eff3cb177bb73607a560334305b34675c59249430dd55db8b61a06ea86479f7"
+        },
+        {
+            "file": "ENOCH29_MATHEMATICAL_RESULTS.json",
+            "size_bytes": 2180,
+            "modified_utc": "2026-11-30T16:54:38.804797+00:00",
+            "sha256": "8db94583c3f70309e2dca767e687484990290fdb16ce58c80fc4a6eb94846ac0"
+        },
+        {
+            "file": "ENOCH29_PHASE_INDEX.md",
+            "size_bytes": 3612,
+            "modified_utc": "2026-11-30T16:56:03.560998+00:00",
+            "sha256": "ef42679eea67ae071ce2a0351aead1effc9fe19d821b64c9df42c198bf777b2a"
+        },
+        {
+            "file": "ENOCH29_RESEARCH_REPORT.md",
+            "size_bytes": 10333,
+            "modified_utc": "2026-11-30T16:53:33.658885+00:00",
+            "sha256": "f55115255a5949e91b82135ed07f3fdce17388038aefaaff66c9d3b58b9d8488"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/Cicada 3301 - The Instar Emergence.mp3",
+            "size_bytes": 3896758,
+            "modified_utc": "2026-11-30T22:30:17.210610+00:00",
+            "sha256": "5a7025ef5a137ce7186a03a992b106b4d1e45618faa09041147609d005a673b9"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_0.jpg",
+            "size_bytes": 695525,
+            "modified_utc": "2026-11-30T22:33:23.334316+00:00",
+            "sha256": "197e1e153958b9a2736b09c10eea7d8bb00e0632fd22a8d9606840becc79942e"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_1.jpg",
+            "size_bytes": 96389,
+            "modified_utc": "2026-11-30T22:30:17.258438+00:00",
+            "sha256": "2c0893ae342541f58ff267b36ab7bfd107120c7ea065f13d96b74149da5355b1"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_10.jpg",
+            "size_bytes": 89367,
+            "modified_utc": "2026-11-30T22:30:17.274112+00:00",
+            "sha256": "1b28d52645cb635c02869796f05d6194bd33cbd59171c82465d07a44ae373938"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_11.jpg",
+            "size_bytes": 89061,
+            "modified_utc": "2026-11-30T22:30:17.289911+00:00",
+            "sha256": "caeda58621621ccc56862a44d20719709800eb0f07f42de035bc288da188fda8"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_12.jpg",
+            "size_bytes": 88086,
+            "modified_utc": "2026-11-30T22:30:17.305821+00:00",
+            "sha256": "729bb5105c53c922f57ad05bcf6aa9f24c04090ae20c8c5d2375361cda8fd6c6"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_13.jpg",
+            "size_bytes": 90012,
+            "modified_utc": "2026-11-30T22:30:17.321661+00:00",
+            "sha256": "05b792f4c9df93b2f8f5b4c8fd159f42023da0f847026e3cd7c3893622afebc9"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_14.jpg",
+            "size_bytes": 62577,
+            "modified_utc": "2026-11-30T22:30:17.338333+00:00",
+            "sha256": "55cb6647adef2ed7b1b17d18837b663ce558a31b22e599bf84f62838a729a900"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_15.jpg",
+            "size_bytes": 73405,
+            "modified_utc": "2026-11-30T22:30:17.353294+00:00",
+            "sha256": "adbac601c23be4a6ab173fb873bb973d3ef7d8b33cb27ce33941014e49e7036e"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_16.jpg",
+            "size_bytes": 82456,
+            "modified_utc": "2026-11-30T22:30:17.370401+00:00",
+            "sha256": "ab411c3a87a1b9b908181119aab04b232b124a6a364b645302524a0a5ee626ec"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_17.jpg",
+            "size_bytes": 82201,
+            "modified_utc": "2026-11-30T22:30:17.385069+00:00",
+            "sha256": "624922f6b6c4c1ba3fda647559ceee0f4063d523e88fe208dfb5ac7bb2cbdda1"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_18.jpg",
+            "size_bytes": 82124,
+            "modified_utc": "2026-11-30T22:30:17.403832+00:00",
+            "sha256": "37bf129334e7889faa7baccd12fa5d2e3fa1d8288c564407557eb953d045de1a"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_19.jpg",
+            "size_bytes": 82419,
+            "modified_utc": "2026-11-30T22:30:17.416590+00:00",
+            "sha256": "400ef50706d60224b3c8919256225ea0f5a06b8c0f755cc1d3cfdfb9e42f013d"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_2.jpg",
+            "size_bytes": 83568,
+            "modified_utc": "2026-11-30T22:30:17.433585+00:00",
+            "sha256": "28adac6a6c7f68d9c0ea4a5a37ab39066e5d1547814d5bceba1b996358eef921"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_20.jpg",
+            "size_bytes": 82212,
+            "modified_utc": "2026-11-30T22:30:17.448364+00:00",
+            "sha256": "73c4c1af7216ae0fa3b57b68836cbf094a50044b2f4712ff48ff71c6081e6162"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_21.jpg",
+            "size_bytes": 82390,
+            "modified_utc": "2026-11-30T22:30:17.470399+00:00",
+            "sha256": "4b3aafe0d9c81404a4eb817b4bbb7fe03ce00a0863c0b3c3a81ddee8e0bef508"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_22.jpg",
+            "size_bytes": 68885,
+            "modified_utc": "2026-11-30T22:30:17.480981+00:00",
+            "sha256": "82477fa9286bfe0a352f55b8eebf4b380378fc3b34fffd4c5a1ee698a5389f3e"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_23.jpg",
+            "size_bytes": 71764,
+            "modified_utc": "2026-11-30T22:30:17.496176+00:00",
+            "sha256": "42c208129c390be6cd8b887219ed14cf42cb44d7f8d6f7ab07927569add228a8"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_24.jpg",
+            "size_bytes": 91150,
+            "modified_utc": "2026-11-30T22:30:17.517766+00:00",
+            "sha256": "7e98cda68aca918da60ca70d1b17480401099677697d9dbaed1fb12043efeeb1"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_25.jpg",
+            "size_bytes": 89453,
+            "modified_utc": "2026-11-30T22:30:17.531428+00:00",
+            "sha256": "4c520a823495c868ba6c5f60f4bccc48714bd4125622258563c709402e022f02"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_26.jpg",
+            "size_bytes": 91112,
+            "modified_utc": "2026-11-30T22:30:17.543063+00:00",
+            "sha256": "5909d9cc81dd51155b7d7139f5c632573052237f7404a34041dfe8f2ea018183"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_27.jpg",
+            "size_bytes": 85155,
+            "modified_utc": "2026-11-30T22:30:17.559933+00:00",
+            "sha256": "9f04e751835719932b1320ace7ac7f45aab94ef0b822a50b68fa4f7bdcdde112"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_28.jpg",
+            "size_bytes": 81836,
+            "modified_utc": "2026-11-30T22:30:17.574914+00:00",
+            "sha256": "98c5c05a059b4df2d334cf228aeb58ca2fe1386c2115ced146c13bcede856bb4"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_29.jpg",
+            "size_bytes": 83774,
+            "modified_utc": "2026-11-30T22:30:17.592181+00:00",
+            "sha256": "33196194a0ea65ae5cb235a2e8e3a7dfcae69c5b93c1c4726ce4197bb1cc2b49"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_3.jpg",
+            "size_bytes": 87295,
+            "modified_utc": "2026-11-30T22:30:17.606575+00:00",
+            "sha256": "0d58ed36ed4fd9b83a791937f50eef4b184bf76068d3338a6239db086d9ad903"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_30.jpg",
+            "size_bytes": 81600,
+            "modified_utc": "2026-11-30T22:30:17.622465+00:00",
+            "sha256": "3e5a317d6485f0438a7c83c20bf5b917cad5884d353d732cc6f82f75f57b9ef8"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_31.jpg",
+            "size_bytes": 82971,
+            "modified_utc": "2026-11-30T22:30:17.638131+00:00",
+            "sha256": "5afc549b24570800c2cc580f83ea2e0df0953b44075610ae565f7b501f13c0cf"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_32.jpg",
+            "size_bytes": 46983,
+            "modified_utc": "2026-11-30T22:30:17.638131+00:00",
+            "sha256": "e5cbeff599987854313791b2277141e821dbe046dbc85283a599064b328277f4"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_33.jpg",
+            "size_bytes": 78664,
+            "modified_utc": "2026-11-30T22:30:17.654153+00:00",
+            "sha256": "e32e4f616dc84a7cca11a7da68bc34fa4019b083cd10d99b7e03a596ee3824d0"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_34.jpg",
+            "size_bytes": 84817,
+            "modified_utc": "2026-11-30T22:30:17.670163+00:00",
+            "sha256": "44a3231934509e4092adeb2ed4825660fa46ceb09a0f1d18de1cc1adf6c94e78"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_35.jpg",
+            "size_bytes": 84938,
+            "modified_utc": "2026-11-30T22:30:17.688621+00:00",
+            "sha256": "2e6e7421d015ed935cb8cb64a7866ee25f597669fea9197384f02d849fcacb9d"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_36.jpg",
+            "size_bytes": 75846,
+            "modified_utc": "2026-11-30T22:30:17.706231+00:00",
+            "sha256": "977e40d59efed3ece48bd20f981f3f0877c088a3d88259c2e607e87e57352294"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_37.jpg",
+            "size_bytes": 74844,
+            "modified_utc": "2026-11-30T22:30:17.717677+00:00",
+            "sha256": "bf2458fe79768d36a73f6a4c1208bec698c4c8481e0a5fab61bd4f7185ec08f7"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_38.jpg",
+            "size_bytes": 76530,
+            "modified_utc": "2026-11-30T22:30:17.733627+00:00",
+            "sha256": "d0589c16ae1dc7f55228296aede3d10ebe21376767038b501b1488854b68102f"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_39.jpg",
+            "size_bytes": 80806,
+            "modified_utc": "2026-11-30T22:30:17.754918+00:00",
+            "sha256": "a13fdb089bb6de0e516c75e84bd8c961200ec9dfaea82b50752c5efea4e0453c"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_4.jpg",
+            "size_bytes": 95971,
+            "modified_utc": "2026-11-30T22:30:17.781323+00:00",
+            "sha256": "0039cb169c30a17ee95ba0840f581f55c03197c84740d047b954f9e51f538019"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_40.jpg",
+            "size_bytes": 103951,
+            "modified_utc": "2026-11-30T22:30:17.813184+00:00",
+            "sha256": "cd2485f6502c1757df998ee8321ea2f0ca753b2a899c604213516be47c4796cf"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_41.jpg",
+            "size_bytes": 112812,
+            "modified_utc": "2026-11-30T22:30:17.829225+00:00",
+            "sha256": "37803cb2414427b06c4b66a9784943321c15537c9764b617a1e88ede0b87d29e"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_42.jpg",
+            "size_bytes": 113243,
+            "modified_utc": "2026-11-30T22:30:17.845014+00:00",
+            "sha256": "4f3b474ab48530f5329ac905c17dc10b88ee199c6291a6aecf0f824cadaa9863"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_43.jpg",
+            "size_bytes": 112927,
+            "modified_utc": "2026-11-30T22:30:17.860853+00:00",
+            "sha256": "46e075e6403a14b423601aa25144c03cecba6562bd67904ee11a98718eb5d4c9"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_44.jpg",
+            "size_bytes": 113732,
+            "modified_utc": "2026-11-30T22:30:17.878944+00:00",
+            "sha256": "0cf24517fdea6aaf267ac01ec0e880e7f6d71ff264d5adc71ab97f15eee39d39"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_45.jpg",
+            "size_bytes": 111794,
+            "modified_utc": "2026-11-30T22:30:17.893857+00:00",
+            "sha256": "e12b2e78f29c623db083478dfaaa17595afc673376fd27f4c216aa7415fe4906"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_46.jpg",
+            "size_bytes": 112920,
+            "modified_utc": "2026-11-30T22:30:17.908846+00:00",
+            "sha256": "1b049532aa721a064217a95921ef320e66fc90bd3c8a4693179a95c496ce5f32"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_47.jpg",
+            "size_bytes": 113234,
+            "modified_utc": "2026-11-30T22:30:17.926662+00:00",
+            "sha256": "aa294380f5b1a75f26f96997c27d67a610836e5760da1993156c61ea212ed5f3"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_48.jpg",
+            "size_bytes": 114149,
+            "modified_utc": "2026-11-30T22:30:17.942869+00:00",
+            "sha256": "eaaf0a8304696f037f9e0c34ad60a171785a15d371ce24744fdce785c0a10fe2"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_49.jpg",
+            "size_bytes": 92423,
+            "modified_utc": "2026-11-30T22:30:17.958344+00:00",
+            "sha256": "345066a5eb3d6a321003a1da4c2c0c05334fe927e31b10a8662ef6df73905374"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_5.jpg",
+            "size_bytes": 95444,
+            "modified_utc": "2026-11-30T22:30:17.973985+00:00",
+            "sha256": "16a7eadd90a1f17871992a78d3dfb4a3b81dff09e69f225c5c3e0c36d6335290"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_50.jpg",
+            "size_bytes": 86212,
+            "modified_utc": "2026-11-30T22:30:17.987640+00:00",
+            "sha256": "9c4b0b99598323cfc7c749bccc8c73d5f0eb3968a7ff148b862a902cdf9a5ef2"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_51.jpg",
+            "size_bytes": 96020,
+            "modified_utc": "2026-11-30T22:30:18.003373+00:00",
+            "sha256": "11035573a89f4b65d8f1f0e378e40179c231826c291fb2c1212077c13682f928"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_52.jpg",
+            "size_bytes": 112598,
+            "modified_utc": "2026-11-30T22:30:18.019103+00:00",
+            "sha256": "c00b6e702bab7a7baff92ebd3bb881aa37e226e497582664569ed9365130148e"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_53.jpg",
+            "size_bytes": 101038,
+            "modified_utc": "2026-11-30T22:30:18.034796+00:00",
+            "sha256": "04c8b68d56b339dfb7add4b2dbcd73f877a03be3f5672bffbc5096144b37454f"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_54.jpg",
+            "size_bytes": 108192,
+            "modified_utc": "2026-11-30T22:30:18.050872+00:00",
+            "sha256": "957ec475c4cf4d7decfdbb81ff48a341702763bb5c77510a133b45a28a63cb16"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_55.jpg",
+            "size_bytes": 78769,
+            "modified_utc": "2026-11-30T22:30:18.068925+00:00",
+            "sha256": "b56b440f3856ae55d52b1f011fcad66fb416ff9e07d4aa0a674dba07bd91d493"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_56.jpg",
+            "size_bytes": 58093,
+            "modified_utc": "2026-11-30T22:30:18.104027+00:00",
+            "sha256": "b6934bafd1ae9fafc333127c2677e972db182d4a2b1a4cb4bfed0fa7e22cd1bc"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_57.jpg",
+            "size_bytes": 51391,
+            "modified_utc": "2026-11-30T22:30:18.132102+00:00",
+            "sha256": "bb31397475941a59552cb17e89fd0101ff0c2e8c3225ef7060a44f9522aba4b8"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_6.jpg",
+            "size_bytes": 79725,
+            "modified_utc": "2026-11-30T22:30:18.155820+00:00",
+            "sha256": "600b810ee35801ec561b56e0638d97ba9719cd2377740d50bdb40b44c141415f"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_7.jpg",
+            "size_bytes": 83789,
+            "modified_utc": "2026-11-30T22:30:18.177179+00:00",
+            "sha256": "a49f4579740a23448d026338ec0713852e8bb5849d588ba1871c008fab9c6ee2"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_8.jpg",
+            "size_bytes": 87521,
+            "modified_utc": "2026-11-30T22:30:18.196280+00:00",
+            "sha256": "21ecb3f370003b164bced5ead93ee531554eebfd6d5d1343ddca852766b1f626"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_9.jpg",
+            "size_bytes": 91030,
+            "modified_utc": "2026-11-30T22:30:18.211741+00:00",
+            "sha256": "6dc5e748c7eb3de85aaa1efd8f5b4a7d9f7bc4956e95a1d24ba2d499b1d660c7"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_chapter1.webp",
+            "size_bytes": 964,
+            "modified_utc": "2026-11-30T22:30:18.227879+00:00",
+            "sha256": "39f301df527027eeeec528c21aa130d9a47dfc90f8cfbd9837b72eabd48e0c3d"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_cover.webp",
+            "size_bytes": 22892,
+            "modified_utc": "2026-11-30T22:30:18.237493+00:00",
+            "sha256": "428ce7f1091c104627dcb79a9877b1329978e49cc7a48b444189a9e269a65ebe"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_key.jpg",
+            "size_bytes": 53549,
+            "modified_utc": "2026-11-30T22:30:18.258904+00:00",
+            "sha256": "8daa7cd8b8fe3e76c36a269e9b8c65bd1bbc7ea0341ec36c56a2a0730901eb03"
+        },
+        {
+            "file": "ENOCH29_SOURCE/Liber Primus/liberprimus_title.webp",
+            "size_bytes": 834,
+            "modified_utc": "2026-11-30T22:30:18.270444+00:00",
+            "sha256": "d6621c728c7070981d66159228da386be88ea995f7680936ff2b01765a44b899"
+        },
+        {
+            "file": "enoch_alphabet.py",
+            "size_bytes": 537,
+            "modified_utc": "2026-11-30T16:07:06.711721+00:00",
+            "sha256": "578d05def9fc77070d23ab89bc2781400c4c2cbb77efd4b624249f005365756d"
+        },
+        {
+            "file": "language_scoring.py",
+            "size_bytes": 2805,
+            "modified_utc": "2026-11-30T16:19:44.951018+00:00",
+            "sha256": "d70496bbc19a4a3916ae0101052d783e9dda44a12a5db9f501755b5dddccea5a"
+        },
+        {
+            "file": "mystery_text_lab.py",
+            "size_bytes": 3192,
+            "modified_utc": "2026-11-30T16:07:50.009265+00:00",
+            "sha256": "e815f368ac6d4bf365fa673e3a249e0e114b8428e2b67fd9237dfcf2b404af13"
+        },
+        {
+            "file": "phase16_candidates.csv",
+            "size_bytes": 33305,
+            "modified_utc": "2026-11-30T16:18:23.946161+00:00",
+            "sha256": "6c3d31d8a3d4b783ff30769e13a8b96e914a48b887316458d54b3fc3d8d31c3f"
+        },
+        {
+            "file": "phase16_integrated_decoder.py",
+            "size_bytes": 3816,
+            "modified_utc": "2026-11-30T16:15:28.695631+00:00",
+            "sha256": "429b5f25cbebc6dbf02518175a3400e2e5eed3b842cd4b522caff41432af538d"
+        },
+        {
+            "file": "phase18_validation.py",
+            "size_bytes": 1179,
+            "modified_utc": "2026-11-30T16:24:37.035620+00:00",
+            "sha256": "39ca8ac15ca86ea6a957b99fc6d28f99325875d7bf9919eefd951a06825fa555"
+        },
+        {
+            "file": "phase19_vigenere_validation.py",
+            "size_bytes": 1050,
+            "modified_utc": "2026-11-30T16:27:19.290227+00:00",
+            "sha256": "36b7831b3598bbc3f05227a2d5b031473a6f05735d1e09bf914579b1e8465883"
+        },
+        {
+            "file": "phase20_fibonacci_calendar.csv",
+            "size_bytes": 4146,
+            "modified_utc": "2026-11-30T16:34:08.249143+00:00",
+            "sha256": "a0412a45a8d600240b9742c45b922eef205ce0e79a58e3f9d9940ee80b95f45c"
+        },
+        {
+            "file": "phase20_fibonacci_calendar_analysis.py",
+            "size_bytes": 5797,
+            "modified_utc": "2026-11-30T16:33:50.730447+00:00",
+            "sha256": "dde46ae4b5c31d3128a3b3ee295c20d6c49ec7b43cc30c850293f7531fa55b8b"
+        },
+        {
+            "file": "phase20_fibonacci_summary.json",
+            "size_bytes": 9784,
+            "modified_utc": "2026-11-30T16:34:08.252516+00:00",
+            "sha256": "588e08b134d8221c2cd0c31f093a8a7a701c9edff5c14e2bf91200c8fbda6252"
+        },
+        {
+            "file": "phase21_offset_analysis.csv",
+            "size_bytes": 813,
+            "modified_utc": "2026-11-30T16:36:50.678345+00:00",
+            "sha256": "bd4e304f0c3f252405d7fcaf621143ccd0679e908f839f355d50b24ab084b096"
+        },
+        {
+            "file": "phase21_statistical_analysis.py",
+            "size_bytes": 6508,
+            "modified_utc": "2026-11-30T16:36:38.429453+00:00",
+            "sha256": "528f2c3ff28aeb05e77e8c872c68f0a2ea3e6b5acf21b87f5220281093d2c63a"
+        },
+        {
+            "file": "phase21_statistical_summary.json",
+            "size_bytes": 8443,
+            "modified_utc": "2026-11-30T16:36:50.680344+00:00",
+            "sha256": "3b61025c9e7a27ee638885ace7945a4b51af0c7a284c9643f26fd3548505c503"
+        },
+        {
+            "file": "phase22_controlled_comparison.csv",
+            "size_bytes": 31020,
+            "modified_utc": "2026-11-30T16:39:25.144961+00:00",
+            "sha256": "c75e5de0178fcd90379560d55a073051ee03e1670e7d630d4846a615711b921a"
+        },
+        {
+            "file": "phase22_controlled_comparison.py",
+            "size_bytes": 8243,
+            "modified_utc": "2026-11-30T16:39:15.250692+00:00",
+            "sha256": "06435aaed22fceb0c78acf00c60bb36f80ff679baf1673da5b64fbdea883d15e"
+        },
+        {
+            "file": "phase22_controlled_summary.json",
+            "size_bytes": 274709,
+            "modified_utc": "2026-11-30T16:39:25.161970+00:00",
+            "sha256": "018e535ff4ea358a75d8c97791933b7a629fd743f2489ebeec7c8e016aadbc14"
+        },
+        {
+            "file": "phase23_independent_summary.json",
+            "size_bytes": 7484,
+            "modified_utc": "2026-11-30T16:41:35.695934+00:00",
+            "sha256": "9c0cf2d850726b984887fd5ddb052f88012c39a7a20415b52b67054c1340fe16"
+        },
+        {
+            "file": "phase23_independent_validation.csv",
+            "size_bytes": 36873,
+            "modified_utc": "2026-11-30T16:41:35.691345+00:00",
+            "sha256": "019d7efce49f0eaa0e6432b82101106a92d4d71301fc88dbfe8029c2e5041079"
+        },
+        {
+            "file": "phase23_independent_validation.py",
+            "size_bytes": 8987,
+            "modified_utc": "2026-11-30T16:41:25.555540+00:00",
+            "sha256": "b184cac575566fef01be4cd49d4e18d4f19685e58d4e94528b03249d9033f23c"
+        },
+        {
+            "file": "phase24_mathematical_proof.json",
+            "size_bytes": 4333,
+            "modified_utc": "2026-11-30T16:47:05.789151+00:00",
+            "sha256": "f40f9a9746093a6622b70b7c0075b46ffc8037308502859eb8064bea747205b5"
+        },
+        {
+            "file": "phase24_mathematical_proof.py",
+            "size_bytes": 9270,
+            "modified_utc": "2026-11-30T16:46:54.028452+00:00",
+            "sha256": "e724fce57df581f2a4ccac50f21786e9b8f0c99dde21ea556ce60612453e5af8"
+        },
+        {
+            "file": "phase24_mathematical_proof.txt",
+            "size_bytes": 1189,
+            "modified_utc": "2026-11-30T16:47:05.790151+00:00",
+            "sha256": "3a9665d96d13da0403b21672eb98affacb6373452435f1c1ee4b84ab22517509"
+        },
+        {
+            "file": "phase25_master_analysis.json",
+            "size_bytes": 9094,
+            "modified_utc": "2026-11-30T16:49:40.545176+00:00",
+            "sha256": "0568f51b5361ce158cf32ff77f89808ed3a6ac70868c6baa85e1886c0acd0e54"
+        },
+        {
+            "file": "phase25_master_analysis.py",
+            "size_bytes": 5378,
+            "modified_utc": "2026-11-30T16:49:21.971480+00:00",
+            "sha256": "6158c6c98ed32d588791c67e4d2bcb4fa8e079de5733c641f1d63afcbfbb88f0"
+        },
+        {
+            "file": "phase25_master_analysis.txt",
+            "size_bytes": 1364,
+            "modified_utc": "2026-11-30T16:49:40.546171+00:00",
+            "sha256": "58605e0577d6453668a169cd6fa389a9d01377cb2728d87baa4704e00226297a"
+        },
+        {
+            "file": "phase29_consistency_check.py",
+            "size_bytes": 4568,
+            "modified_utc": "2026-11-30T16:57:13.012118+00:00",
+            "sha256": "91765abd9c7cce5f48ee1230c50ec92ce161996d5fd9288f93d22250dcaebce5"
+        },
+        {
+            "file": "phase30_independent_verification.json",
+            "size_bytes": 1065,
+            "modified_utc": "2026-11-30T17:00:43.753222+00:00",
+            "sha256": "5165c00518c8605cf66cf49bf38d90ac5e5fc02edfbe3b4da39c167421b35511"
+        },
+        {
+            "file": "phase30_independent_verification.py",
+            "size_bytes": 4126,
+            "modified_utc": "2026-11-30T17:00:43.389741+00:00",
+            "sha256": "8e846781bb482dbbef7cca1a3e6958e9d5350a77b4db613d2dca4029767561b3"
+        },
+        {
+            "file": "phase31_independent_cipher_verification.json",
+            "size_bytes": 776,
+            "modified_utc": "2026-11-30T22:09:42.042101+00:00",
+            "sha256": "0305498ddabf6169b43f84c80823b1786c8cda63cf7e963eda7278c68c75e252"
+        },
+        {
+            "file": "phase31_independent_cipher_verification.py",
+            "size_bytes": 4887,
+            "modified_utc": "2026-11-30T22:09:26.300998+00:00",
+            "sha256": "ec53f091f67e95aff0d1f644281d212563fc9dee978ae9e8cbda03ace00facb8"
+        },
+        {
+            "file": "phase32_gematria_reference.json",
+            "size_bytes": 3910,
+            "modified_utc": "2026-11-30T22:19:45.282531+00:00",
+            "sha256": "ef609986a786f163953b78047d67495740d1784b95d739282a8e593ec261a8dd"
+        },
+        {
+            "file": "phase32_gematria_reference.py",
+            "size_bytes": 4277,
+            "modified_utc": "2026-11-30T22:19:45.055395+00:00",
+            "sha256": "e92074d150f26f210fa2d0dfccd75f0c133c6c23af7c175f09b3b42416856828"
+        },
+        {
+            "file": "phase33_liber_primus_transcription.json",
+            "size_bytes": 785,
+            "modified_utc": "2026-11-30T22:55:12.004832+00:00",
+            "sha256": "de332ae5b864e86665b14e2e3d81900b59a2e6abc71cbe3447e37aac6b05196e"
+        },
+        {
+            "file": "phase33_liber_primus_transcription.py",
+            "size_bytes": 1943,
+            "modified_utc": "2026-11-30T22:53:55.029843+00:00",
+            "sha256": "e00aff57bf29b8d808e68bf40c5bab72c4e939a29d7341ead49b84fbefb4b22a"
+        },
+        {
+            "file": "phase34_source_image_verification.py",
+            "size_bytes": 4221,
+            "modified_utc": "2026-11-30T22:59:40.554475+00:00",
+            "sha256": "5a07237d2ee0c63b5e152837e33d2b10eb9530070d36000d4150445f6bdb6879"
+        },
+        {
+            "file": "phase34_source_verification.json",
+            "size_bytes": 794,
+            "modified_utc": "2026-11-30T22:59:51.573834+00:00",
+            "sha256": "d05a776e80777c0c36598af554412129244f80220c7deb6769e6cc4f7ca00e0a"
+        },
+        {
+            "file": "phase35_rune_image_analysis.json",
+            "size_bytes": 882,
+            "modified_utc": "2026-11-30T23:04:52.662519+00:00",
+            "sha256": "e51f751fb248a87736512635fd88d4443d5f853885fcf597c350101934391923"
+        },
+        {
+            "file": "phase35_rune_image_analysis.py",
+            "size_bytes": 3468,
+            "modified_utc": "2026-11-30T23:04:31.122300+00:00",
+            "sha256": "7ce0b13b082c05aa651eee7114c622dd9f99c9a3afc56334178cff6b14b4a4e6"
+        },
+        {
+            "file": "phase36_transcription_ledger.json",
+            "size_bytes": 9512,
+            "modified_utc": "2026-11-30T23:48:15.318514+00:00",
+            "sha256": "ba428feb06fe2e02b8838be5efc0bdac3558c14cf995a49220abb33e4a3c9ad9"
+        },
+        {
+            "file": "phase36_transcription_ledger.py",
+            "size_bytes": 9381,
+            "modified_utc": "2026-11-30T23:48:15.067343+00:00",
+            "sha256": "a71ea0b635b8778e5c42244a331816cacdbcf45732dd48df01e9bc330065af83"
+        },
+        {
+            "file": "phase37_visual_review.json",
+            "size_bytes": 7481,
+            "modified_utc": "2026-12-01T00:02:45.623196+00:00",
+            "sha256": "ae4f6b9967652035380e796dc760a6d5df6de352868527487e188018a1448d6b"
+        },
+        {
+            "file": "phase37_visual_review.txt",
+            "size_bytes": 2109,
+            "modified_utc": "2026-12-01T00:02:45.625216+00:00",
+            "sha256": "df78629289fbc0bd8ae4da83fd30df03cf347045bc73e39a7da2309020ccec12"
+        },
+        {
+            "file": "phase37_visual_verification_report.py",
+            "size_bytes": 8137,
+            "modified_utc": "2026-12-01T00:02:32.582018+00:00",
+            "sha256": "9028354367c2063cd8b891b681ad70ee1a1f7c3b9e5a192bbd72fb621b65f53b"
+        },
+        {
+            "file": "phase38_comparison_report.json",
+            "size_bytes": 9651,
+            "modified_utc": "2026-12-01T00:04:42.817183+00:00",
+            "sha256": "6d603bb566550c9d2de1d230b098c8112b0a9696d721af3845cdcc63b1be3634"
+        },
+        {
+            "file": "phase38_comparison_report.txt",
+            "size_bytes": 2816,
+            "modified_utc": "2026-12-01T00:04:42.819181+00:00",
+            "sha256": "6856a7f3a4092c297d6e172145e06b5964a098d0e70c83b3b9c3885c62abaaf0"
+        },
+        {
+            "file": "phase38_transcription_comparison.py",
+            "size_bytes": 10864,
+            "modified_utc": "2026-12-01T00:04:17.712658+00:00",
+            "sha256": "918207b54ced6ea18ed00962741c82ec5f4840c7b46949b52ea943df8e69c08f"
+        },
+        {
+            "file": "phase39_discrepancy_investigation.py",
+            "size_bytes": 6063,
+            "modified_utc": "2026-12-01T00:06:14.272304+00:00",
+            "sha256": "8dc4fbdaa21c3ead95e5249a174bed4f36f26e6e0d4f5b0d3513ca02d32476f2"
+        },
+        {
+            "file": "phase39_discrepancy_report.json",
+            "size_bytes": 7248,
+            "modified_utc": "2026-12-01T00:06:26.474968+00:00",
+            "sha256": "8900b08c3f6e08009088666df472e28cc3a0755a11659070111cd80ca2f4ffd2"
+        },
+        {
+            "file": "phase39_review_queue.txt",
+            "size_bytes": 5781,
+            "modified_utc": "2026-12-01T00:06:26.476074+00:00",
+            "sha256": "afcbdeb2643b7c66b8c74e1a08df1c85a57eca820e36c480e308185dd55c2ba9"
+        },
+        {
+            "file": "phase40_decision_register.json",
+            "size_bytes": 6991,
+            "modified_utc": "2026-12-01T00:10:42.993538+00:00",
+            "sha256": "b3e67098024fabd1b748cd6aec99560a69713a44a2d92419ddb1efd4ca96b6d0"
+        },
+        {
+            "file": "phase40_decision_register.py",
+            "size_bytes": 7907,
+            "modified_utc": "2026-12-01T00:10:28.465365+00:00",
+            "sha256": "b8b37bd94c405823ed7dadf3c17c10bc96d069362ce099fff0eef9d4d9256338"
+        },
+        {
+            "file": "phase40_decision_report.txt",
+            "size_bytes": 5475,
+            "modified_utc": "2026-12-01T00:10:42.996539+00:00",
+            "sha256": "693c9b5e1b9faae8cdb1369699490a70339baee0c63b734049559fc8f8c85af3"
+        },
+        {
+            "file": "phase41_manual_review_queue.txt",
+            "size_bytes": 4480,
+            "modified_utc": "2026-12-01T00:12:24.174504+00:00",
+            "sha256": "9ffccaa9f85ec0a5a33acc8abc6e03fc3578db07f4b273bfbb41133b5cef707f"
+        },
+        {
+            "file": "phase41_remaining_discrepancy_review.py",
+            "size_bytes": 6722,
+            "modified_utc": "2026-12-01T00:12:09.333803+00:00",
+            "sha256": "7f65adac013a2a6b040b0bd107d0b842221fe813f87bb510384b3c66d51d6a1b"
+        },
+        {
+            "file": "phase41_review_data.json",
+            "size_bytes": 6736,
+            "modified_utc": "2026-12-01T00:12:24.172121+00:00",
+            "sha256": "5dfe9677691b22d99a2d6fc890096c12812761d254cbeb1ca769d4cf7bc2c031"
+        },
+        {
+            "file": "phase42_symbol_decision.py",
+            "size_bytes": 3540,
+            "modified_utc": "2026-12-01T00:15:04.310018+00:00",
+            "sha256": "e0192c925262270e32d0a0c77dafd8837abfd193cf0a6970bc866b2c5c63157a"
+        },
+        {
+            "file": "phase42_symbol_decisions.json",
+            "size_bytes": 1001,
+            "modified_utc": "2026-12-01T00:15:16.419604+00:00",
+            "sha256": "f45a315de844a02b33306a76381fdf887c0d8d891d24e4dc3cc87d6eef9b87ed"
+        },
+        {
+            "file": "phase42_symbol_decisions.txt",
+            "size_bytes": 642,
+            "modified_utc": "2026-12-01T00:15:16.421723+00:00",
+            "sha256": "71322b1a260042926c99b8567ff82a1e53c8552c4d9cf978087c7c4ffc1550a2"
+        },
+        {
+            "file": "phase43_symbol_decision.py",
+            "size_bytes": 4445,
+            "modified_utc": "2026-12-01T00:16:45.315577+00:00",
+            "sha256": "8fda669e0bab2b595a016352d46b1da9531c096dbe3b3f155a4daaf2ae81cca5"
+        },
+        {
+            "file": "phase43_symbol_decisions.json",
+            "size_bytes": 1689,
+            "modified_utc": "2026-12-01T00:16:45.687374+00:00",
+            "sha256": "45e557dabdc64383efcef0ba6c109d0633ee36292bc60c52583c0cc2da7df963"
+        },
+        {
+            "file": "phase43_symbol_decisions.txt",
+            "size_bytes": 729,
+            "modified_utc": "2026-12-01T00:16:45.691882+00:00",
+            "sha256": "4be2ee052800f7b4b989b2493ea66ef07f8b04e4b7d4a127743efa13d2136e40"
+        },
+        {
+            "file": "phase44_symbol_decision.py",
+            "size_bytes": 4808,
+            "modified_utc": "2026-12-01T00:18:08.030796+00:00",
+            "sha256": "bfb73b04ae1766967aaf78bcc47fd7516b966c69b1d8f3ba0782a3a68dbe09fe"
+        },
+        {
+            "file": "phase44_symbol_decisions.json",
+            "size_bytes": 2237,
+            "modified_utc": "2026-12-01T00:18:08.379224+00:00",
+            "sha256": "1c38855e148369d968303b03c47745b8c5ec7dcf69630d399dd6f1a7ee12f94d"
+        },
+        {
+            "file": "phase44_symbol_decisions.txt",
+            "size_bytes": 746,
+            "modified_utc": "2026-12-01T00:18:08.380216+00:00",
+            "sha256": "d36ffb4e6496ac8f7985b426978e0a21355ecd81d2bc844a07912d847794f2d8"
+        },
+        {
+            "file": "phase45_symbol_decision.py",
+            "size_bytes": 5089,
+            "modified_utc": "2026-12-01T00:19:54.383898+00:00",
+            "sha256": "b82af37abeb6f5997241ffc16888a8459df441672ac850e227a14854692c55fb"
+        },
+        {
+            "file": "phase45_symbol_decisions.json",
+            "size_bytes": 2783,
+            "modified_utc": "2026-12-01T00:19:54.749190+00:00",
+            "sha256": "9dc906cdfdcf714d2b198d1bc06c3e49df73cae680712a9fa253284e08116066"
+        },
+        {
+            "file": "phase45_symbol_decisions.txt",
+            "size_bytes": 763,
+            "modified_utc": "2026-12-01T00:19:54.751191+00:00",
+            "sha256": "79bb0b28c6754691c0e7d1af2e9f7a2decae288d4104f8cdc9ee6527d2c161bc"
+        },
+        {
+            "file": "phase46_symbol_decision.py",
+            "size_bytes": 5182,
+            "modified_utc": "2026-12-01T00:21:11.679563+00:00",
+            "sha256": "459136fcf74308976e6372a88e62426869cca50ef7f1d0105df01e5e883f6605"
+        },
+        {
+            "file": "phase46_symbol_decisions.json",
+            "size_bytes": 3329,
+            "modified_utc": "2026-12-01T00:21:12.085174+00:00",
+            "sha256": "a6754548e76ab74e541206103c36280bb4085011203c4d64a71c6fd50e42ec3a"
+        },
+        {
+            "file": "phase46_symbol_decisions.txt",
+            "size_bytes": 780,
+            "modified_utc": "2026-12-01T00:21:12.087265+00:00",
+            "sha256": "9e33d237e3f806c80adc03d06d263a42fd1f2d3116166eaa69107579f27b4a6e"
+        },
+        {
+            "file": "phase47_symbol_decision.py",
+            "size_bytes": 5386,
+            "modified_utc": "2026-12-01T00:22:21.530310+00:00",
+            "sha256": "5167bd37641ee7ba770c13f6c78d9afb1da2a6d17f719cd827e99a820d25a32d"
+        },
+        {
+            "file": "phase47_symbol_decisions.json",
+            "size_bytes": 3942,
+            "modified_utc": "2026-12-01T00:22:21.937986+00:00",
+            "sha256": "1a7ef6936b6a4059476cc3e30f57c9f4930720c9237342eae21ce4f757524259"
+        },
+        {
+            "file": "phase47_symbol_decisions.txt",
+            "size_bytes": 809,
+            "modified_utc": "2026-12-01T00:22:21.940978+00:00",
+            "sha256": "72321ec81c8fc33b6f89f04e40925b26b55239d1a2a31f6e91718c3252681ab3"
+        },
+        {
+            "file": "phase48_symbol_decision.py",
+            "size_bytes": 5368,
+            "modified_utc": "2026-12-01T00:24:08.680122+00:00",
+            "sha256": "3f7a89c451258a9b74e1567296e5879b1bed5cb2fcfac1e3d7adf13f5a8b1cb2"
+        },
+        {
+            "file": "phase48_symbol_decisions.json",
+            "size_bytes": 4488,
+            "modified_utc": "2026-12-01T00:24:09.088703+00:00",
+            "sha256": "be33df2a5ec2292f816dda5865fbb3cea7ee82aca0fef4f81064cce5b6da057b"
+        },
+        {
+            "file": "phase48_symbol_decisions.txt",
+            "size_bytes": 818,
+            "modified_utc": "2026-12-01T00:24:09.091023+00:00",
+            "sha256": "eab4c66496c3469e5032520d1e0d64d704ce154873f1af5d56403303aac5e83c"
+        },
+        {
+            "file": "phase49_symbol_decision.py",
+            "size_bytes": 5554,
+            "modified_utc": "2026-12-01T00:25:19.516843+00:00",
+            "sha256": "f391a77ef5a7903d2d676d54423942bf8ca061637ea31c0b9304d03ef77a8c9a"
+        },
+        {
+            "file": "phase49_symbol_decisions.json",
+            "size_bytes": 5090,
+            "modified_utc": "2026-12-01T00:25:19.893398+00:00",
+            "sha256": "9c584dd8d24d3171759ce2366b3391fbb2be97160d2a14389846a7d7e9cf44ac"
+        },
+        {
+            "file": "phase49_symbol_decisions.txt",
+            "size_bytes": 840,
+            "modified_utc": "2026-12-01T00:25:19.894396+00:00",
+            "sha256": "aa61eef1483cdb27903fa41e6cac267d1ec29f7f766b6f32f2a619698a17926b"
+        },
+        {
+            "file": "phase50_symbol_decision.py",
+            "size_bytes": 5574,
+            "modified_utc": "2026-12-01T00:26:58.473628+00:00",
+            "sha256": "c45b6dc27b141a1b9c8f6a77c81768256e313fa01153377abc95357e180b5868"
+        },
+        {
+            "file": "phase50_symbol_decisions.json",
+            "size_bytes": 5638,
+            "modified_utc": "2026-12-01T00:26:58.825853+00:00",
+            "sha256": "8a1f10f515269dabbd6bdf060a5b3b4af02cf5472c0e0bf55065cbb381b1b1d7"
+        },
+        {
+            "file": "phase50_symbol_decisions.txt",
+            "size_bytes": 855,
+            "modified_utc": "2026-12-01T00:26:58.829112+00:00",
+            "sha256": "d49909f8fdd5d4ec836696e808c40ee0d7300f30e1c5aaf02742149f31f0c47a"
+        },
+        {
+            "file": "phase51_symbol_decision.py",
+            "size_bytes": 6011,
+            "modified_utc": "2026-12-01T00:28:34.306379+00:00",
+            "sha256": "c29ff8349f8042f7dbc18517a999a60a70f335f4730d5f355d72178b96abe5e4"
+        },
+        {
+            "file": "phase51_symbol_decisions.json",
+            "size_bytes": 6365,
+            "modified_utc": "2026-12-01T00:28:34.670163+00:00",
+            "sha256": "755bcdbb3e972fef929e11d974229f7faae50d265b51e38f7fa74ce18407474e"
+        },
+        {
+            "file": "phase51_symbol_decisions.txt",
+            "size_bytes": 956,
+            "modified_utc": "2026-12-01T00:28:34.672328+00:00",
+            "sha256": "ae6e61472cee16c68baf6e5883faa5ac0a8d1cb49524b238f7a73e8c18997baf"
+        },
+        {
+            "file": "phase52_red_transcription.json",
+            "size_bytes": 5247,
+            "modified_utc": "2026-12-01T00:29:55.336493+00:00",
+            "sha256": "b1ee5f00baada313fbd99e87c6ee097a9f5df9457cb29a741c8ba218f4b286a4"
+        },
+        {
+            "file": "phase52_red_transcription.txt",
+            "size_bytes": 1388,
+            "modified_utc": "2026-12-01T00:29:55.343092+00:00",
+            "sha256": "04a7a22e5f83e90bc86a6e381b903835e56d029161800fb62a188f7df463ad97"
+        },
+        {
+            "file": "phase52_red_transcription_report.py",
+            "size_bytes": 6422,
+            "modified_utc": "2026-12-01T00:29:46.659035+00:00",
+            "sha256": "11249ba1ffce40e9ff9d2c0c651224246689ecc7ab39b178e65057dd9754b8eb"
+        },
+        {
+            "file": "phase53_black_symbol_decisions.json",
+            "size_bytes": 1339,
+            "modified_utc": "2026-12-01T00:34:00.824579+00:00",
+            "sha256": "08cf011a0579a13d8f23563bbaf4a1ffa7466a680e365dd7c2d88939e029f36c"
+        },
+        {
+            "file": "phase53_black_symbol_decisions.txt",
+            "size_bytes": 728,
+            "modified_utc": "2026-12-01T00:34:00.826578+00:00",
+            "sha256": "ef5bf4cf958e0f7b767b088115e98bfbc1a60af53d30287afb9a487b09b157c6"
+        },
+        {
+            "file": "phase53_symbol_decision.py",
+            "size_bytes": 3723,
+            "modified_utc": "2026-12-01T00:34:00.408594+00:00",
+            "sha256": "e54da052e9f4344a96053c958781d61840b707db31e3d2b247a2cb24c514c5cd"
+        },
+        {
+            "file": "phase54_black_symbol_decisions.json",
+            "size_bytes": 1473,
+            "modified_utc": "2026-12-01T00:36:27.007474+00:00",
+            "sha256": "41c1c589c3a8b1e1b2cf26f89c5da28e6d8520fbe4e6f0cd9e440554cb857eb5"
+        },
+        {
+            "file": "phase54_black_symbol_decisions.txt",
+            "size_bytes": 728,
+            "modified_utc": "2026-12-01T00:36:27.009472+00:00",
+            "sha256": "98846b17efb2e07991747ade648ea5219776c1885ab336e2ee0da05ff08743f0"
+        },
+        {
+            "file": "phase54_symbol_decision.py",
+            "size_bytes": 4162,
+            "modified_utc": "2026-12-01T00:36:26.647203+00:00",
+            "sha256": "4c937a7f85a9c9b9fdbc8cbfe2a9cd53ef45d20696f9156c5451f69d547bc450"
+        },
+        {
+            "file": "phase55_black_symbol_decisions.json",
+            "size_bytes": 1979,
+            "modified_utc": "2026-12-01T00:37:47.748683+00:00",
+            "sha256": "d717fa2e0cbb68003afbddea89aa724e93387465243509d388e94098bc7f229c"
+        },
+        {
+            "file": "phase55_black_symbol_decisions.txt",
+            "size_bytes": 728,
+            "modified_utc": "2026-12-01T00:37:47.748683+00:00",
+            "sha256": "1522e3a6ea55e185519db7fe180464a7b3d6630ec1789c8d446f45b4fafe05e6"
+        },
+        {
+            "file": "phase55_symbol_decision.py",
+            "size_bytes": 4162,
+            "modified_utc": "2026-12-01T00:37:47.415868+00:00",
+            "sha256": "57b9584523c0d371b0428536fac9654afb71f3bc305fbdae26cf9e3e5ae2c4b6"
+        },
+        {
+            "file": "phase56_black_symbol_decisions.json",
+            "size_bytes": 2488,
+            "modified_utc": "2026-12-01T00:41:11.055565+00:00",
+            "sha256": "8a77b323c16af2f68165f1c22ce106cea71750bff7a4553d7b0e2ad1477a0818"
+        },
+        {
+            "file": "phase56_black_symbol_decisions.txt",
+            "size_bytes": 730,
+            "modified_utc": "2026-12-01T00:41:11.056566+00:00",
+            "sha256": "f3f7ea68f1129b0023655c0d2119c6dd034225855a79c5e8dedbfec754df4166"
+        },
+        {
+            "file": "phase56_symbol_decision.py",
+            "size_bytes": 4168,
+            "modified_utc": "2026-12-01T00:41:10.867412+00:00",
+            "sha256": "28449d0197ce4f437aaacb27ea800648617e0a4bc23a325525ee5b25ddab74e9"
+        },
+        {
+            "file": "phase57_black_symbol_decisions.json",
+            "size_bytes": 2993,
+            "modified_utc": "2026-12-01T00:42:30.344026+00:00",
+            "sha256": "2610810f6516ef223a9dc1e4141d00ce6870a17e2e34892861f4e1648a378634"
+        },
+        {
+            "file": "phase57_black_symbol_decisions.txt",
+            "size_bytes": 728,
+            "modified_utc": "2026-12-01T00:42:30.345131+00:00",
+            "sha256": "dd9bfba8cf40eef94bc4e8d244fa8da205384a244f4437cf27021550ae87da16"
+        },
+        {
+            "file": "phase57_symbol_decision.py",
+            "size_bytes": 4162,
+            "modified_utc": "2026-12-01T00:42:30.169114+00:00",
+            "sha256": "cb90f4566214f527dcc2400bcf121d4e111f76394c2400230e414dc49799092c"
+        },
+        {
+            "file": "phase58_black_symbol_decisions.json",
+            "size_bytes": 3499,
+            "modified_utc": "2026-12-01T00:43:51.395559+00:00",
+            "sha256": "97604899b59289c2fa45e87a6042957a2c87f77e52eb3026ef50ca9c30117eea"
+        },
+        {
+            "file": "phase58_black_symbol_decisions.txt",
+            "size_bytes": 728,
+            "modified_utc": "2026-12-01T00:43:51.396675+00:00",
+            "sha256": "8615a55550f6342b22d00ee25afdc1716d4e2ef1167bf1c983f0a3f00db88f5f"
+        },
+        {
+            "file": "phase58_symbol_decision.py",
+            "size_bytes": 4162,
+            "modified_utc": "2026-12-01T00:43:51.187535+00:00",
+            "sha256": "08093239fe75f306b87bad5a58935919be8193f4b2d4f7e2229d801b62b4961c"
+        },
+        {
+            "file": "phase59_black_symbol_decisions.json",
+            "size_bytes": 4008,
+            "modified_utc": "2026-12-01T00:45:12.718903+00:00",
+            "sha256": "b5b5383396ed726d45c6b9beb076699fcbe57d0d8fb711f5d2ac98baf3b5ce73"
+        },
+        {
+            "file": "phase59_black_symbol_decisions.txt",
+            "size_bytes": 730,
+            "modified_utc": "2026-12-01T00:45:12.718903+00:00",
+            "sha256": "0b92f768de5e5ffaa0f12ae7786031b9c5503024f030de70c5abd6b5a0c04b0e"
+        },
+        {
+            "file": "phase59_symbol_decision.py",
+            "size_bytes": 4168,
+            "modified_utc": "2026-12-01T00:45:04.949830+00:00",
+            "sha256": "1f064bb30c1b97aa6226396fd21545c9d148fd9409c9bd9690d001801f64f742"
+        },
+        {
+            "file": "phase60_master_transcription.json",
+            "size_bytes": 21642,
+            "modified_utc": "2026-12-01T00:50:47.037146+00:00",
+            "sha256": "fc83935f9af7c77b0456651d4047f1aff77b61f259271f164a05416223817b4d"
+        },
+        {
+            "file": "phase60_master_transcription.py",
+            "size_bytes": 15991,
+            "modified_utc": "2026-12-01T00:50:46.847870+00:00",
+            "sha256": "c3091297066c5cd8ce76ca3f13d0a24906a926339073f9c92c80b0ea6bc95f64"
+        },
+        {
+            "file": "phase60_master_transcription.txt",
+            "size_bytes": 2358,
+            "modified_utc": "2026-12-01T00:50:47.038156+00:00",
+            "sha256": "171c6445a0deb5468fa96ec79d3642de006c91c78ce17140c99f7be4e2410695"
+        },
+        {
+            "file": "phase61_baseline_cipher_analysis.json",
+            "size_bytes": 41965,
+            "modified_utc": "2026-12-01T00:53:28.092931+00:00",
+            "sha256": "0ac73b3501287d6febfdd57e0adcc34c2d57d80c69ec8da5da9a5b78d6bf9cf4"
+        },
+        {
+            "file": "phase61_baseline_cipher_analysis.py",
+            "size_bytes": 9936,
+            "modified_utc": "2026-12-01T00:53:27.902590+00:00",
+            "sha256": "e9c92395658898345994bb41ee1cf37db18d9d14fb8a465cfbf61810100a7a93"
+        },
+        {
+            "file": "phase61_baseline_cipher_analysis.txt",
+            "size_bytes": 2673,
+            "modified_utc": "2026-12-01T00:53:28.093943+00:00",
+            "sha256": "afac21165a38c97f095744de51bf6909b26d4c86e12d58896c87b4ddb4021e6d"
+        },
+        {
+            "file": "phase62_fibonacci_decryption.json",
+            "size_bytes": 22744,
+            "modified_utc": "2026-12-01T00:54:58.276535+00:00",
+            "sha256": "d2f63654b698930c36da9531cfbc29d2d03e18c168e286af2a880b9e75ed7296"
+        },
+        {
+            "file": "phase62_fibonacci_decryption.py",
+            "size_bytes": 13893,
+            "modified_utc": "2026-12-01T00:54:58.086686+00:00",
+            "sha256": "b1c2f1452540a614fb3eeaae135e0d5e52c1e1f1b807931b3d49c7a21308da1d"
+        },
+        {
+            "file": "phase62_fibonacci_decryption.txt",
+            "size_bytes": 1421,
+            "modified_utc": "2026-12-01T00:54:58.278529+00:00",
+            "sha256": "0ed75bc781664fbbc6e5b37eda847e66ff713f678f7e165a752735e04618aadd"
+        },
+        {
+            "file": "phase63_fibonacci_phase_alignment.json",
+            "size_bytes": 22047,
+            "modified_utc": "2026-12-01T00:58:00.512487+00:00",
+            "sha256": "7ba872b6055b035e061fbc058df3f4eef07cc68338a6ed1cbb4bbeedd0159a1c"
+        },
+        {
+            "file": "phase63_fibonacci_phase_alignment.py",
+            "size_bytes": 9270,
+            "modified_utc": "2026-12-01T00:58:00.331419+00:00",
+            "sha256": "af5a1a9dc76fc94a215db3522ce15fdc6c1e863eaccc0ca80699b10bbda3d3ae"
+        },
+        {
+            "file": "phase63_fibonacci_phase_alignment.txt",
+            "size_bytes": 2795,
+            "modified_utc": "2026-12-01T00:58:00.513552+00:00",
+            "sha256": "3d991e030996d9a58c8441ebfb8b3c4ce28b12963c42ffb55b11a315b819baf3"
+        },
+        {
+            "file": "phase64_controlled_model_comparison.json",
+            "size_bytes": 65892,
+            "modified_utc": "2026-12-01T00:59:34.392517+00:00",
+            "sha256": "d6fa79eb00ddb4a6ccad5feaf94093abeb713b6b40fa942c9a5b4876c9d86394"
+        },
+        {
+            "file": "phase64_controlled_model_comparison.py",
+            "size_bytes": 10288,
+            "modified_utc": "2026-12-01T00:59:34.217712+00:00",
+            "sha256": "250da83b358a59ed01fdb4f5f7fddaa1abe509049e20079ff46ea420b9a4f141"
+        },
+        {
+            "file": "phase64_controlled_model_comparison.txt",
+            "size_bytes": 7410,
+            "modified_utc": "2026-12-01T00:59:34.393519+00:00",
+            "sha256": "a2d641ccf9a959a6c2a7cf1e08e187c0f5533c6f39002e9614526c5134c1928d"
+        },
+        {
+            "file": "phase65_symbol_frequency_analysis.json",
+            "size_bytes": 2957,
+            "modified_utc": "2026-12-01T01:04:10.765561+00:00",
+            "sha256": "dc528bbe0afa86b1c89c62b37150d86a850a7a94f65e6a1c57a030984278929b"
+        },
+        {
+            "file": "phase65_symbol_frequency_analysis.py",
+            "size_bytes": 12165,
+            "modified_utc": "2026-12-01T01:03:27.025920+00:00",
+            "sha256": "74c4ae16e947f4e0d5ede9bc18c5b0d936c8b62b0199a79721c1d9af78005f00"
+        },
+        {
+            "file": "phase65_symbol_frequency_analysis.txt",
+            "size_bytes": 1254,
+            "modified_utc": "2026-12-01T01:04:10.767561+00:00",
+            "sha256": "ad80684c1b87b22c3d39235aef42ce547399fc96736418ff29b03c5ed9899f1d"
+        },
+        {
+            "file": "phase66_symbol_transition_analysis.json",
+            "size_bytes": 5854,
+            "modified_utc": "2026-12-01T01:13:26.926552+00:00",
+            "sha256": "f13953a190f9dd6c0e09ba7fa621ad77fdf0ab5abe723997591fd42797666226"
+        },
+        {
+            "file": "phase66_symbol_transition_analysis.py",
+            "size_bytes": 15560,
+            "modified_utc": "2026-12-01T01:13:26.428504+00:00",
+            "sha256": "174a2cf123a13abe7652a0bd8cccb62e7615edffc3d01771c96dd495d0d95a78"
+        },
+        {
+            "file": "phase66_symbol_transition_analysis.txt",
+            "size_bytes": 3287,
+            "modified_utc": "2026-12-01T01:13:26.928542+00:00",
+            "sha256": "5010efe6b3f6bcecdf3d9603733dc2671e889f0f9000cb95592918521059b23f"
+        },
+        {
+            "file": "phase67_trigram_analysis.json",
+            "size_bytes": 6433,
+            "modified_utc": "2026-12-01T01:15:42.132695+00:00",
+            "sha256": "6535dcffbb0774efd5ece61b8d0e5210dc583532d399b206311cfca5ab0c5449"
+        },
+        {
+            "file": "phase67_trigram_analysis.py",
+            "size_bytes": 15213,
+            "modified_utc": "2026-12-01T01:15:41.614795+00:00",
+            "sha256": "9428ac8637921fbf51e956b9c990e2328d062b4e3aa0e4af9df1803e5ac58b84"
+        },
+        {
+            "file": "phase67_trigram_analysis.txt",
+            "size_bytes": 3713,
+            "modified_utc": "2026-12-01T01:15:42.134963+00:00",
+            "sha256": "43f3e923335c330ad35419800d1e8f55a776ea1eefe7f635506ad963cbbe6ed2"
+        },
+        {
+            "file": "phase68_modular_position_analysis.json",
+            "size_bytes": 10005,
+            "modified_utc": "2026-12-01T01:18:07.997520+00:00",
+            "sha256": "609e2f5f6e971cda454ae9126ed107b1f96935c0261192a9fd3dcc018598c16b"
+        },
+        {
+            "file": "phase68_modular_position_analysis.py",
+            "size_bytes": 18638,
+            "modified_utc": "2026-12-01T01:18:01.788984+00:00",
+            "sha256": "65e68043d14f94ffb5daf0cca4f56da7158f3bf3f941cac2fc35da495e60986a"
+        },
+        {
+            "file": "phase68_modular_position_analysis.txt",
+            "size_bytes": 4274,
+            "modified_utc": "2026-12-01T01:18:07.999521+00:00",
+            "sha256": "a79967f44712ec1a209d4b1ac70863037d8dfce5ea01073e6c02563faff79591"
+        },
+        {
+            "file": "phase69_positional_periodicity.json",
+            "size_bytes": 57006,
+            "modified_utc": "2026-12-01T01:20:04.772658+00:00",
+            "sha256": "9fc329b856b6e8f873350577e4a6f6ff866b5925323ed38877362ab683c17211"
+        },
+        {
+            "file": "phase69_positional_periodicity.py",
+            "size_bytes": 12035,
+            "modified_utc": "2026-12-01T01:20:01.918230+00:00",
+            "sha256": "acbcc3e7114cd0e6f8cb24fbeb407260ab45a797eba7137266eee2bb315ccc97"
+        },
+        {
+            "file": "phase69_positional_periodicity.txt",
+            "size_bytes": 3339,
+            "modified_utc": "2026-12-01T01:20:04.774654+00:00",
+            "sha256": "70e98f6d22441bcc1fb047097ed608cc130d10e740fae4b53e2b6720bd8439da"
+        },
+        {
+            "file": "phase70_modular_autocorrelation.json",
+            "size_bytes": 39498,
+            "modified_utc": "2026-12-01T01:21:26.137307+00:00",
+            "sha256": "e1b3a596f3cad3d382697a7c17ea2c4bbc7104dba6a10145c05f5067f35eff08"
+        },
+        {
+            "file": "phase70_modular_autocorrelation.py",
+            "size_bytes": 14352,
+            "modified_utc": "2026-12-01T01:21:20.991101+00:00",
+            "sha256": "35f298a70978d2143d9ec2c809942eccafbc27cca6874a54ad2fd9bef0b531db"
+        },
+        {
+            "file": "phase70_modular_autocorrelation.txt",
+            "size_bytes": 7298,
+            "modified_utc": "2026-12-01T01:21:26.144323+00:00",
+            "sha256": "69aea86a9173445f791d5d26b3cade7b30868fd442ca75403b0d9af5e974e8f2"
+        },
+        {
+            "file": "phase71_red_lag3_investigation.json",
+            "size_bytes": 7576,
+            "modified_utc": "2026-12-01T01:25:31.344427+00:00",
+            "sha256": "ec8d20cce3a65aed82674985691ec7f368dea9d6a076d05287b1b1ff9a0c784d"
+        },
+        {
+            "file": "phase71_red_lag3_investigation.py",
+            "size_bytes": 12777,
+            "modified_utc": "2026-12-01T01:25:30.423543+00:00",
+            "sha256": "8f47c24e695905d832fd00ab3e9a54bda6526d51670a404c8e341d699e1ce859"
+        },
+        {
+            "file": "phase71_red_lag3_investigation.txt",
+            "size_bytes": 1973,
+            "modified_utc": "2026-12-01T01:25:31.345427+00:00",
+            "sha256": "b75005acea97e95e25b0ad8864f50f2318d12ded96800f6d165948edf4782694"
+        },
+        {
+            "file": "phase72_transcription_sensitivity.json",
+            "size_bytes": 26436,
+            "modified_utc": "2026-12-01T01:33:35.405431+00:00",
+            "sha256": "a4cf244815b8bdda37b3bdecf84a16e7d7bdc053b406935e9398e6020f5d488e"
+        },
+        {
+            "file": "phase72_transcription_sensitivity.txt",
+            "size_bytes": 3083,
+            "modified_utc": "2026-12-01T01:33:35.406493+00:00",
+            "sha256": "77be3d09bb9303555669a2113df0a27c460bf7982aa7be756a6a7d52aef10f97"
+        },
+        {
+            "file": "phase72_transcription_sensitivity_analysis.py",
+            "size_bytes": 14922,
+            "modified_utc": "2026-12-01T01:33:34.340937+00:00",
+            "sha256": "e1b18822930893f2e3bbd6abf969e96353dc6184b945e3e125e5853206a0a7cf"
+        },
+        {
+            "file": "phase73_transposition_analysis.json",
+            "size_bytes": 32875,
+            "modified_utc": "2026-12-01T01:36:23.066842+00:00",
+            "sha256": "5b099be636aa68d67c4fab8a83d2f0d5f8304516ffba67108fe4a8f4c437ec9d"
+        },
+        {
+            "file": "phase73_transposition_analysis.txt",
+            "size_bytes": 3715,
+            "modified_utc": "2026-12-01T01:36:23.067860+00:00",
+            "sha256": "839794ccab6ad23ad08b884ddf2c1b93e3a0f22d21079ef9d7537a02d1c95c18"
+        },
+        {
+            "file": "phase73_transposition_cipher_analysis.py",
+            "size_bytes": 13086,
+            "modified_utc": "2026-12-01T01:36:22.864098+00:00",
+            "sha256": "e50916c7c91447cf3ddfc2cd15114d1f126bd88dd7f04da060535cb0dbb581f5"
+        },
+        {
+            "file": "phase74_periodic_block_analysis.json",
+            "size_bytes": 30050,
+            "modified_utc": "2026-12-01T01:42:05.650414+00:00",
+            "sha256": "473c62ed5fd719a53a2487d47444ade50a3def84a33fccd083af1a7e9675b6a3"
+        },
+        {
+            "file": "phase74_periodic_block_analysis.py",
+            "size_bytes": 17242,
+            "modified_utc": "2026-12-01T01:42:05.042524+00:00",
+            "sha256": "c4069bc178eaf691bdbe5e90cb6cdeafa66d8ee62cc2e81390f396e99c773457"
+        },
+        {
+            "file": "phase74_periodic_block_analysis.txt",
+            "size_bytes": 4154,
+            "modified_utc": "2026-12-01T01:42:05.651414+00:00",
+            "sha256": "bc09a2cbb6f6bb84aece16994fa2c9dfbb8cec4f0226371b0b546a1c4fc50c75"
+        },
+        {
+            "file": "phase75_dual_system_decoding.json",
+            "size_bytes": 601417,
+            "modified_utc": "2026-12-01T18:39:47.775836+00:00",
+            "sha256": "c804b5349a5e220cc24a6e6fb672cbdc24c533775fc752ebccf8a970250f3d89"
+        },
+        {
+            "file": "phase75_dual_system_decoding.py",
+            "size_bytes": 15765,
+            "modified_utc": "2026-12-01T18:39:47.497099+00:00",
+            "sha256": "05491a4a98a87a15ecf2ff9ea6358d14c62ddb0e720ff18e4ee145d874a76348"
+        },
+        {
+            "file": "phase75_dual_system_decoding.txt",
+            "size_bytes": 49828,
+            "modified_utc": "2026-12-01T18:39:47.777836+00:00",
+            "sha256": "47b743cbd809d16d5d7f0b8b133581508e8e0516caa133b931d2cf958ac9b679"
+        },
+        {
+            "file": "phase76_cross_system_pattern_analysis.json",
+            "size_bytes": 46873,
+            "modified_utc": "2026-12-01T19:43:25.727496+00:00",
+            "sha256": "712341ace85b5611cbdef896a2a59099b79eddde4c1d444e14ea3671154a3e40"
+        },
+        {
+            "file": "phase76_cross_system_pattern_analysis.py",
+            "size_bytes": 16057,
+            "modified_utc": "2026-12-01T19:43:25.473602+00:00",
+            "sha256": "11cf4d25ac186edf6ea0acf564fa164e8d9889c5cfb43010df986d73563f2ebf"
+        },
+        {
+            "file": "phase76_cross_system_pattern_analysis.txt",
+            "size_bytes": 5885,
+            "modified_utc": "2026-12-01T19:43:25.728500+00:00",
+            "sha256": "d5b20e8cf83b9f5bbe0c8bdc549588e05f8d723baacd86f73ca8fe7dbf4eb51e"
+        },
+        {
+            "file": "phase78_hill_matrix_decryption.json",
+            "size_bytes": 950373,
+            "modified_utc": "2026-12-03T01:30:53.606547+00:00",
+            "sha256": "9e558226a1f25e0dc2c712fd4bbd5fcb69e31ac9abefb5478200a7c800a43b70"
+        },
+        {
+            "file": "phase78_hill_matrix_decryption.py",
+            "size_bytes": 20034,
+            "modified_utc": "2026-12-02T04:56:11.952871+00:00",
+            "sha256": "99bd418100c76b7038feee489bbea11aa22ba03111894f0d0f6f77c20b701d8a"
+        },
+        {
+            "file": "phase78_hill_matrix_decryption.txt",
+            "size_bytes": 0,
+            "modified_utc": "2026-12-03T01:30:53.609731+00:00",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+            "file": "phase79_hash_discovery.json",
+            "size_bytes": 82340,
+            "modified_utc": "2026-12-03T03:28:35.914483+00:00",
+            "sha256": "fa39b330803f67ef9b4675e27e3efa5b83958cac4ce2303ad3cbc6c937a2366f"
+        },
+        {
+            "file": "phase79_hash_discovery.py",
+            "size_bytes": 11105,
+            "modified_utc": "2026-12-03T03:28:31.840931+00:00",
+            "sha256": "4c1f59e25a689b1c8538def43f2fa8c1e633ac3056a6911cc5cce99dd6190880"
+        },
+        {
+            "file": "phase79_hash_discovery.txt",
+            "size_bytes": 17899,
+            "modified_utc": "2026-12-03T03:28:35.917483+00:00",
+            "sha256": "8ceda66e0b8f2cb751bf3d772732543b55997b798163b0526e7045d2c6d5adc9"
+        },
+        {
+            "file": "phase80_hash_origin_analysis.json",
+            "size_bytes": 6772,
+            "modified_utc": "2026-12-03T03:31:18.574497+00:00",
+            "sha256": "296b2fde4559a183c02c333d15e0d9342dcd12e9453c56f7c81ebd9a1049cdfb"
+        },
+        {
+            "file": "phase80_hash_origin_analysis.py",
+            "size_bytes": 13831,
+            "modified_utc": "2026-12-03T03:31:18.136083+00:00",
+            "sha256": "983f41fca2f679f062f37028877931d7dea8f2dd611696b4395bda11cc5b157d"
+        },
+        {
+            "file": "phase80_hash_origin_analysis.txt",
+            "size_bytes": 2769,
+            "modified_utc": "2026-12-03T03:31:18.576770+00:00",
+            "sha256": "2fe994996709403afe7d3621898dcd2bd36fe6c9e10f3cc6e48c80c255e6fe46"
+        },
+        {
+            "file": "phase81_hash_fingerprint_verification.json",
+            "size_bytes": 6932,
+            "modified_utc": "2026-12-03T03:33:30.707794+00:00",
+            "sha256": "b1c45cd2e3e0dcbbc896ef1bb597e2ad6e93741bf5bd1213cd41a64a3ac3f25b"
+        },
+        {
+            "file": "phase81_hash_fingerprint_verification.py",
+            "size_bytes": 12427,
+            "modified_utc": "2026-12-03T03:33:30.401951+00:00",
+            "sha256": "273b14ada6b62ac73e8ec7471bc568c0d3ff03b270ba1e10d017d5177a3b1358"
+        },
+        {
+            "file": "phase81_hash_fingerprint_verification.txt",
+            "size_bytes": 4121,
+            "modified_utc": "2026-12-03T03:33:30.710825+00:00",
+            "sha256": "425fd24995069f23fbc2db614985eb74f91178bc652d711927392bb4b7b19084"
+        },
+        {
+            "file": "phase82_third_hash_origin_trace.json",
+            "size_bytes": 8197,
+            "modified_utc": "2026-12-03T03:35:52.547231+00:00",
+            "sha256": "3aa4a3ac4102e3c466af254ea59454bf34ab4ca50e6a6c0e681a4e8694af44c1"
+        },
+        {
+            "file": "phase82_third_hash_origin_trace.py",
+            "size_bytes": 9155,
+            "modified_utc": "2026-12-03T03:35:51.305975+00:00",
+            "sha256": "13fed4a509482fea421426fb6c7c2d5e8028f4ea0e456a592c434dfce415c9b8"
+        },
+        {
+            "file": "phase82_third_hash_origin_trace.txt",
+            "size_bytes": 582,
+            "modified_utc": "2026-12-03T03:35:52.548724+00:00",
+            "sha256": "15242b6a9eff075e101b7473f3d9899896061801f47a2731e8b200c7233644a1"
+        },
+        {
+            "file": "phase83_master_transcription_verification.py",
+            "size_bytes": 4641,
+            "modified_utc": "2026-12-03T03:37:20.439888+00:00",
+            "sha256": "188a9153d6081ef19463e06e1ed66ead140f4c0a8634184980ed68ba0b48ae10"
+        },
+        {
+            "file": "phase83_master_verification.json",
+            "size_bytes": 1546,
+            "modified_utc": "2026-12-03T03:37:20.727818+00:00",
+            "sha256": "b92fdd4ed219011876e79b984d930eb4aba32ef2a8efa0e47a83dc817f221072"
+        },
+        {
+            "file": "phase83_master_verification.txt",
+            "size_bytes": 779,
+            "modified_utc": "2026-12-03T03:37:20.728836+00:00",
+            "sha256": "b54e33aa5807ca9280e15d4870a0188583383caa635c9fc684b30dc45433a9f8"
+        },
+        {
+            "file": "phase83b_sequence_position_verification.py",
+            "size_bytes": 5758,
+            "modified_utc": "2026-12-03T03:39:05.501199+00:00",
+            "sha256": "75f0ee1ae63887d65339471865f66687e8afd13d58307e1140d388f98484cf4a"
+        },
+        {
+            "file": "phase83b_sequence_verification.json",
+            "size_bytes": 4131,
+            "modified_utc": "2026-12-03T03:39:05.772439+00:00",
+            "sha256": "59134c6d14ac03d27f7b6c90871857660092cf4e56e95de2e7b72cac71f25b0a"
+        },
+        {
+            "file": "phase83b_sequence_verification.txt",
+            "size_bytes": 838,
+            "modified_utc": "2026-12-03T03:39:05.773511+00:00",
+            "sha256": "047e159c14a58738c0fe11d9d156c1869ce65f9de1500d88543be993d3d4aa6e"
+        },
+        {
+            "file": "phase84_research_fingerprint_registry.py",
+            "size_bytes": 3356,
+            "modified_utc": "2026-12-03T03:41:27.654242+00:00",
+            "sha256": "fce41bb6db3d3cd98885606e2449f984b0fa69c8e0ece25bda518f274ed7e403"
+        },
+        {
+            "file": "research_sources/liberprimus_0.jpeg",
+            "size_bytes": 928671,
+            "modified_utc": "2026-11-30T22:59:51.567829+00:00",
+            "sha256": "65014db2e059ad9a16c1896d64446482ee6d9499480c082ba44a895d83ff815c"
+        },
+        {
+            "file": "research_sources/liberprimus_0_grayscale.png",
+            "size_bytes": 589810,
+            "modified_utc": "2026-11-30T23:04:52.656915+00:00",
+            "sha256": "6694f021070ce69af31bb20e745f2d4376384fe8cb43e1db4c832e8ce8e869f2"
+        }
+    ],
+    "limitations": [
+        "A file hash verifies byte-level integrity, not authenticity.",
+        "File timestamps are filesystem metadata and may be changed.",
+        "This registry does not establish a Cicada 3301 connection.",
+        "This registry does not establish dark-web provenance."
+    ]
+}

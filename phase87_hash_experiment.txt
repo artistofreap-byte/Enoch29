@@ -1,0 +1,18 @@
+PHASE 87 — HASH EXPERIMENT RESULTS
+=======================================================
+Online calculator match: True
+Text versus binary results differ: True
+
+Test 1: Original hash as UTF-8 text
+SHA-256: 12b7fe5d3c881a2a1992b2dbe034aeacc379058b15e92385034a4fdd90c996b1
+
+Test 2: Original hash decoded into raw bytes
+SHA-256: 287a6cb64859f33886cc4b58deb43d75102cb25087cf4f67e35cdb60035e846a
+
+Test 3: Double hash as UTF-8 text
+SHA-256: 7a784b21fee9058fb7e81b6cf3a14f7aaea9397d9c132b6981b3b37ba008ba58
+
+JSON report: phase87_hash_experiment.json
+Text report: phase87_hash_experiment.txt
+
+PHASE 87 COMPLETE

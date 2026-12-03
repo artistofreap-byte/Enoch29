@@ -1,0 +1,171 @@
+{
+    "project": "ENOCH-29",
+    "phase": 32,
+    "researcher": "Tiffany J. Mathias Bowman",
+    "source": "User-uploaded Gematria Primus chart",
+    "alphabet_modulus": 29,
+    "index_range": [
+        0,
+        28
+    ],
+    "numerical_systems": {
+        "index": "Zero-based alphabet position",
+        "gematria_value": "Prime number from reference chart"
+    },
+    "entries": [
+        {
+            "index": 0,
+            "letter": "F",
+            "gematria_value": 2
+        },
+        {
+            "index": 1,
+            "letter": "U",
+            "gematria_value": 3
+        },
+        {
+            "index": 2,
+            "letter": "TH",
+            "gematria_value": 5
+        },
+        {
+            "index": 3,
+            "letter": "O",
+            "gematria_value": 7
+        },
+        {
+            "index": 4,
+            "letter": "R",
+            "gematria_value": 11
+        },
+        {
+            "index": 5,
+            "letter": "C/K",
+            "gematria_value": 13
+        },
+        {
+            "index": 6,
+            "letter": "G",
+            "gematria_value": 17
+        },
+        {
+            "index": 7,
+            "letter": "W",
+            "gematria_value": 19
+        },
+        {
+            "index": 8,
+            "letter": "H",
+            "gematria_value": 23
+        },
+        {
+            "index": 9,
+            "letter": "N",
+            "gematria_value": 29
+        },
+        {
+            "index": 10,
+            "letter": "I",
+            "gematria_value": 31
+        },
+        {
+            "index": 11,
+            "letter": "J",
+            "gematria_value": 37
+        },
+        {
+            "index": 12,
+            "letter": "EO",
+            "gematria_value": 41
+        },
+        {
+            "index": 13,
+            "letter": "P",
+            "gematria_value": 43
+        },
+        {
+            "index": 14,
+            "letter": "X",
+            "gematria_value": 47
+        },
+        {
+            "index": 15,
+            "letter": "S/Z",
+            "gematria_value": 53
+        },
+        {
+            "index": 16,
+            "letter": "T",
+            "gematria_value": 59
+        },
+        {
+            "index": 17,
+            "letter": "B",
+            "gematria_value": 61
+        },
+        {
+            "index": 18,
+            "letter": "E",
+            "gematria_value": 67
+        },
+        {
+            "index": 19,
+            "letter": "M",
+            "gematria_value": 71
+        },
+        {
+            "index": 20,
+            "letter": "L",
+            "gematria_value": 73
+        },
+        {
+            "index": 21,
+            "letter": "NG/ING",
+            "gematria_value": 79
+        },
+        {
+            "index": 22,
+            "letter": "OE",
+            "gematria_value": 83
+        },
+        {
+            "index": 23,
+            "letter": "D",
+            "gematria_value": 89
+        },
+        {
+            "index": 24,
+            "letter": "A",
+            "gematria_value": 97
+        },
+        {
+            "index": 25,
+            "letter": "AE",
+            "gematria_value": 101
+        },
+        {
+            "index": 26,
+            "letter": "Y",
+            "gematria_value": 103
+        },
+        {
+            "index": 27,
+            "letter": "IA/IO",
+            "gematria_value": 107
+        },
+        {
+            "index": 28,
+            "letter": "EA",
+            "gematria_value": 109
+        }
+    ],
+    "validation": {
+        "29_entries": true,
+        "indices_0_to_28": true,
+        "prime_values_unique": true,
+        "first_entry_F": true,
+        "last_entry_EA": true,
+        "index_and_prime_values_separate": true
+    },
+    "all_checks_passed": true
+}

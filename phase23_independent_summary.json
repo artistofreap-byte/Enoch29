@@ -1,0 +1,314 @@
+{
+    "project": "ENOCH-29",
+    "phase": 23,
+    "modulus": 29,
+    "calendar_days": 364,
+    "quarter_length": 91,
+    "target_seed": [
+        3,
+        5
+    ],
+    "target_period": 14,
+    "target_unique_values": 10,
+    "target_quarter_sums": [
+        777,
+        731,
+        777,
+        731
+    ],
+    "seed_pair_count": 841,
+    "seed_pairs_matching_pattern": 841,
+    "phase_count": 14,
+    "phases_matching_pattern": 14,
+    "phase_results": [
+        {
+            "phase": 0,
+            "first_value": 3,
+            "quarter_sums": [
+                777,
+                731,
+                777,
+                731
+            ],
+            "alternating_quarters": true,
+            "unique_values": 10
+        },
+        {
+            "phase": 1,
+            "first_value": 5,
+            "quarter_sums": [
+                776,
+                732,
+                776,
+                732
+            ],
+            "alternating_quarters": true,
+            "unique_values": 10
+        },
+        {
+            "phase": 2,
+            "first_value": 8,
+            "quarter_sums": [
+                799,
+                709,
+                799,
+                709
+            ],
+            "alternating_quarters": true,
+            "unique_values": 10
+        },
+        {
+            "phase": 3,
+            "first_value": 13,
+            "quarter_sums": [
+                792,
+                716,
+                792,
+                716
+            ],
+            "alternating_quarters": true,
+            "unique_values": 10
+        },
+        {
+            "phase": 4,
+            "first_value": 21,
+            "quarter_sums": [
+                779,
+                729,
+                779,
+                729
+            ],
+            "alternating_quarters": true,
+            "unique_values": 10
+        },
+        {
+            "phase": 5,
+            "first_value": 5,
+            "quarter_sums": [
+                759,
+                749,
+                759,
+                749
+            ],
+            "alternating_quarters": true,
+            "unique_values": 10
+        },
+        {
+            "phase": 6,
+            "first_value": 26,
+            "quarter_sums": [
+                755,
+                753,
+                755,
+                753
+            ],
+            "alternating_quarters": true,
+            "unique_values": 10
+        },
+        {
+            "phase": 7,
+            "first_value": 2,
+            "quarter_sums": [
+                731,
+                777,
+                731,
+                777
+            ],
+            "alternating_quarters": true,
+            "unique_values": 10
+        },
+        {
+            "phase": 8,
+            "first_value": 28,
+            "quarter_sums": [
+                732,
+                776,
+                732,
+                776
+            ],
+            "alternating_quarters": true,
+            "unique_values": 10
+        },
+        {
+            "phase": 9,
+            "first_value": 1,
+            "quarter_sums": [
+                709,
+                799,
+                709,
+                799
+            ],
+            "alternating_quarters": true,
+            "unique_values": 10
+        },
+        {
+            "phase": 10,
+            "first_value": 0,
+            "quarter_sums": [
+                716,
+                792,
+                716,
+                792
+            ],
+            "alternating_quarters": true,
+            "unique_values": 10
+        },
+        {
+            "phase": 11,
+            "first_value": 1,
+            "quarter_sums": [
+                729,
+                779,
+                729,
+                779
+            ],
+            "alternating_quarters": true,
+            "unique_values": 10
+        },
+        {
+            "phase": 12,
+            "first_value": 1,
+            "quarter_sums": [
+                749,
+                759,
+                749,
+                759
+            ],
+            "alternating_quarters": true,
+            "unique_values": 10
+        },
+        {
+            "phase": 13,
+            "first_value": 2,
+            "quarter_sums": [
+                753,
+                755,
+                753,
+                755
+            ],
+            "alternating_quarters": true,
+            "unique_values": 10
+        }
+    ],
+    "frequency_preserving_control": {
+        "trials": 10000,
+        "random_seed": 20261130,
+        "original_quarter_sums": [
+            777,
+            731,
+            777,
+            731
+        ],
+        "original_alternating_pattern": true,
+        "matching_both_equalities": 0,
+        "estimated_pattern_probability": 9.999000099990002e-05,
+        "q1_equals_q3_count": 24,
+        "q2_equals_q4_count": 31
+    },
+    "alternative_recurrences": [
+        {
+            "a": 1,
+            "b": 1,
+            "period": 14,
+            "unique_values": 10,
+            "quarter_sums": [
+                777,
+                731,
+                777,
+                731
+            ],
+            "alternating_quarters": true
+        },
+        {
+            "a": 1,
+            "b": 2,
+            "period": 28,
+            "unique_values": 21,
+            "quarter_sums": [
+                1064,
+                1038,
+                1044,
+                1001
+            ],
+            "alternating_quarters": false
+        },
+        {
+            "a": 2,
+            "b": 1,
+            "period": 20,
+            "unique_values": 16,
+            "quarter_sums": [
+                1271,
+                1347,
+                1303,
+                1322
+            ],
+            "alternating_quarters": false
+        },
+        {
+            "a": 2,
+            "b": 3,
+            "period": 28,
+            "unique_values": 21,
+            "quarter_sums": [
+                1317,
+                1291,
+                1324,
+                1346
+            ],
+            "alternating_quarters": false
+        },
+        {
+            "a": 3,
+            "b": 2,
+            "period": 840,
+            "unique_values": 29,
+            "quarter_sums": [
+                1247,
+                1359,
+                1256,
+                1273
+            ],
+            "alternating_quarters": false
+        },
+        {
+            "a": 1,
+            "b": 3,
+            "period": 28,
+            "unique_values": 18,
+            "quarter_sums": [
+                1115,
+                1149,
+                1147,
+                1113
+            ],
+            "alternating_quarters": false
+        },
+        {
+            "a": 3,
+            "b": 1,
+            "period": 28,
+            "unique_values": 28,
+            "quarter_sums": [
+                1282,
+                1290,
+                1357,
+                1349
+            ],
+            "alternating_quarters": false
+        },
+        {
+            "a": 2,
+            "b": 2,
+            "period": 840,
+            "unique_values": 29,
+            "quarter_sums": [
+                1159,
+                1309,
+                1258,
+                1293
+            ],
+            "alternating_quarters": false
+        }
+    ]
+}

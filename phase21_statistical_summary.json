@@ -1,0 +1,312 @@
+{
+    "project": "ENOCH-29",
+    "phase": 21,
+    "calendar_days": 364,
+    "modulus": 29,
+    "seed": [
+        3,
+        5
+    ],
+    "period": 14,
+    "complete_cycles": 26,
+    "calendar_remainder": 0,
+    "period_repeats": true,
+    "unique_values": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8,
+        13,
+        21,
+        26,
+        28
+    ],
+    "quarter_sums": [
+        777,
+        731,
+        777,
+        731
+    ],
+    "all_offsets": [
+        {
+            "offset": 0,
+            "unique_values": 10,
+            "quarter_1_sum": 777,
+            "quarter_2_sum": 731,
+            "quarter_3_sum": 777,
+            "quarter_4_sum": 731,
+            "first_value": 3
+        },
+        {
+            "offset": 1,
+            "unique_values": 10,
+            "quarter_1_sum": 776,
+            "quarter_2_sum": 732,
+            "quarter_3_sum": 776,
+            "quarter_4_sum": 732,
+            "first_value": 5
+        },
+        {
+            "offset": 2,
+            "unique_values": 10,
+            "quarter_1_sum": 799,
+            "quarter_2_sum": 709,
+            "quarter_3_sum": 799,
+            "quarter_4_sum": 709,
+            "first_value": 8
+        },
+        {
+            "offset": 3,
+            "unique_values": 10,
+            "quarter_1_sum": 792,
+            "quarter_2_sum": 716,
+            "quarter_3_sum": 792,
+            "quarter_4_sum": 716,
+            "first_value": 13
+        },
+        {
+            "offset": 4,
+            "unique_values": 10,
+            "quarter_1_sum": 779,
+            "quarter_2_sum": 729,
+            "quarter_3_sum": 779,
+            "quarter_4_sum": 729,
+            "first_value": 21
+        },
+        {
+            "offset": 5,
+            "unique_values": 10,
+            "quarter_1_sum": 759,
+            "quarter_2_sum": 749,
+            "quarter_3_sum": 759,
+            "quarter_4_sum": 749,
+            "first_value": 5
+        },
+        {
+            "offset": 6,
+            "unique_values": 10,
+            "quarter_1_sum": 755,
+            "quarter_2_sum": 753,
+            "quarter_3_sum": 755,
+            "quarter_4_sum": 753,
+            "first_value": 26
+        },
+        {
+            "offset": 7,
+            "unique_values": 10,
+            "quarter_1_sum": 731,
+            "quarter_2_sum": 777,
+            "quarter_3_sum": 731,
+            "quarter_4_sum": 777,
+            "first_value": 2
+        },
+        {
+            "offset": 8,
+            "unique_values": 10,
+            "quarter_1_sum": 732,
+            "quarter_2_sum": 776,
+            "quarter_3_sum": 732,
+            "quarter_4_sum": 776,
+            "first_value": 28
+        },
+        {
+            "offset": 9,
+            "unique_values": 10,
+            "quarter_1_sum": 709,
+            "quarter_2_sum": 799,
+            "quarter_3_sum": 709,
+            "quarter_4_sum": 799,
+            "first_value": 1
+        },
+        {
+            "offset": 10,
+            "unique_values": 10,
+            "quarter_1_sum": 716,
+            "quarter_2_sum": 792,
+            "quarter_3_sum": 716,
+            "quarter_4_sum": 792,
+            "first_value": 0
+        },
+        {
+            "offset": 11,
+            "unique_values": 10,
+            "quarter_1_sum": 729,
+            "quarter_2_sum": 779,
+            "quarter_3_sum": 729,
+            "quarter_4_sum": 779,
+            "first_value": 1
+        },
+        {
+            "offset": 12,
+            "unique_values": 10,
+            "quarter_1_sum": 749,
+            "quarter_2_sum": 759,
+            "quarter_3_sum": 749,
+            "quarter_4_sum": 759,
+            "first_value": 1
+        },
+        {
+            "offset": 13,
+            "unique_values": 10,
+            "quarter_1_sum": 753,
+            "quarter_2_sum": 755,
+            "quarter_3_sum": 753,
+            "quarter_4_sum": 755,
+            "first_value": 2
+        },
+        {
+            "offset": 14,
+            "unique_values": 10,
+            "quarter_1_sum": 777,
+            "quarter_2_sum": 731,
+            "quarter_3_sum": 777,
+            "quarter_4_sum": 731,
+            "first_value": 3
+        },
+        {
+            "offset": 15,
+            "unique_values": 10,
+            "quarter_1_sum": 776,
+            "quarter_2_sum": 732,
+            "quarter_3_sum": 776,
+            "quarter_4_sum": 732,
+            "first_value": 5
+        },
+        {
+            "offset": 16,
+            "unique_values": 10,
+            "quarter_1_sum": 799,
+            "quarter_2_sum": 709,
+            "quarter_3_sum": 799,
+            "quarter_4_sum": 709,
+            "first_value": 8
+        },
+        {
+            "offset": 17,
+            "unique_values": 10,
+            "quarter_1_sum": 792,
+            "quarter_2_sum": 716,
+            "quarter_3_sum": 792,
+            "quarter_4_sum": 716,
+            "first_value": 13
+        },
+        {
+            "offset": 18,
+            "unique_values": 10,
+            "quarter_1_sum": 779,
+            "quarter_2_sum": 729,
+            "quarter_3_sum": 779,
+            "quarter_4_sum": 729,
+            "first_value": 21
+        },
+        {
+            "offset": 19,
+            "unique_values": 10,
+            "quarter_1_sum": 759,
+            "quarter_2_sum": 749,
+            "quarter_3_sum": 759,
+            "quarter_4_sum": 749,
+            "first_value": 5
+        },
+        {
+            "offset": 20,
+            "unique_values": 10,
+            "quarter_1_sum": 755,
+            "quarter_2_sum": 753,
+            "quarter_3_sum": 755,
+            "quarter_4_sum": 753,
+            "first_value": 26
+        },
+        {
+            "offset": 21,
+            "unique_values": 10,
+            "quarter_1_sum": 731,
+            "quarter_2_sum": 777,
+            "quarter_3_sum": 731,
+            "quarter_4_sum": 777,
+            "first_value": 2
+        },
+        {
+            "offset": 22,
+            "unique_values": 10,
+            "quarter_1_sum": 732,
+            "quarter_2_sum": 776,
+            "quarter_3_sum": 732,
+            "quarter_4_sum": 776,
+            "first_value": 28
+        },
+        {
+            "offset": 23,
+            "unique_values": 10,
+            "quarter_1_sum": 709,
+            "quarter_2_sum": 799,
+            "quarter_3_sum": 709,
+            "quarter_4_sum": 799,
+            "first_value": 1
+        },
+        {
+            "offset": 24,
+            "unique_values": 10,
+            "quarter_1_sum": 716,
+            "quarter_2_sum": 792,
+            "quarter_3_sum": 716,
+            "quarter_4_sum": 792,
+            "first_value": 0
+        },
+        {
+            "offset": 25,
+            "unique_values": 10,
+            "quarter_1_sum": 729,
+            "quarter_2_sum": 779,
+            "quarter_3_sum": 729,
+            "quarter_4_sum": 779,
+            "first_value": 1
+        },
+        {
+            "offset": 26,
+            "unique_values": 10,
+            "quarter_1_sum": 749,
+            "quarter_2_sum": 759,
+            "quarter_3_sum": 749,
+            "quarter_4_sum": 759,
+            "first_value": 1
+        },
+        {
+            "offset": 27,
+            "unique_values": 10,
+            "quarter_1_sum": 753,
+            "quarter_2_sum": 755,
+            "quarter_3_sum": 753,
+            "quarter_4_sum": 755,
+            "first_value": 2
+        },
+        {
+            "offset": 28,
+            "unique_values": 10,
+            "quarter_1_sum": 777,
+            "quarter_2_sum": 731,
+            "quarter_3_sum": 777,
+            "quarter_4_sum": 731,
+            "first_value": 3
+        }
+    ],
+    "randomized_comparison": {
+        "trials": 10000,
+        "random_seed": 20261130,
+        "fibonacci_unique_values": 10,
+        "random_mean_unique_values": 29.0,
+        "random_min_unique_values": 29,
+        "random_max_unique_values": 29,
+        "random_fraction_with_at_most_fibonacci_unique": 0.0,
+        "fibonacci_quarter_sums": [
+            777,
+            731,
+            777,
+            731
+        ],
+        "random_matching_quarter_sum_patterns": 1,
+        "random_matching_quarter_pattern_fraction": 0.0001
+    }
+}

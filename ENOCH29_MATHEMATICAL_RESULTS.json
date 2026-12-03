@@ -1,0 +1,66 @@
+
+{
+  "project": "ENOCH-29",
+  "phase": 27,
+  "title": "Consolidated Mathematical Results",
+  "researcher": "Tiffany J. Mathias Bowman",
+  "status": "Experimental research",
+  "calendar_model": {
+    "days": 364,
+    "quarters": 4,
+    "days_per_quarter": 91
+  },
+  "alphabet_model": {
+    "modulus": 29,
+    "symbol_count": 29
+  },
+  "fibonacci_model": {
+    "starting_values": [3, 5],
+    "recurrence": "(F[n+1] + F[n]) mod 29",
+    "period": 14,
+    "complete_cycles": 26,
+    "first_cycle": [
+      3, 5, 8, 13, 21, 5, 26,
+      2, 28, 1, 0, 1, 1, 2
+    ]
+  },
+  "quarter_analysis": {
+    "quarter_length": 91,
+    "complete_cycles_per_quarter": 6,
+    "remaining_terms_per_quarter": 7,
+    "first_seven_sum": 81,
+    "second_seven_sum": 35,
+    "absolute_difference": 46,
+    "quarter_sums": [777, 731, 777, 731]
+  },
+  "offset_analysis": {
+    "calendar_remainder_mod_29": 16,
+    "tested_equivalent_offsets": [2, 16],
+    "equivalence_explanation": "The offsets differ by 14, the sequence period."
+  },
+  "validation": {
+    "phase_24_checks_passed": 7,
+    "phase_24_all_checks_passed": true,
+    "phase_25_execution_exit_code": 0
+  },
+  "statistical_findings": {
+    "uniform_random_trials": 10000,
+    "frequency_preserving_shuffle_trials": 10000,
+    "shuffle_matches_reported": 0,
+    "plus_one_estimate": 0.0000999900009999,
+    "interpretation": "Exploratory results; not a definitive significance test."
+  },
+  "historical_interpretation": {
+    "connection_to_1_enoch": "Not established",
+    "connection_to_cicada_3301": "Not established",
+    "fibonacci_cipher_use": "Experimental hypothesis",
+    "historical_offset_16": "Unverified hypothesis"
+  },
+  "limitations": [
+    "The mathematical pattern is explained by the recurrence period and quarter structure.",
+    "The starting values 3 and 5 have not been shown to be uniquely significant.",
+    "Statistical conclusions require stronger controls and correction for multiple comparisons.",
+    "Computational validation does not establish historical use.",
+    "Authentic source transcriptions are required for credible cipher testing."
+  ]
+}

@@ -1,0 +1,24 @@
+{
+    "project": "ENOCH-29",
+    "phase": 35,
+    "researcher": "Tiffany J. Mathias Bowman",
+    "analysis_utc": "2026-11-30T23:04:52.662504+00:00",
+    "original_image": {
+        "filename": "liberprimus_0.jpeg",
+        "format": "JPEG",
+        "width_pixels": 2400,
+        "height_pixels": 3600,
+        "mode": "RGB",
+        "file_size_bytes": 928671,
+        "sha256": "65014db2e059ad9a16c1896d64446482ee6d9499480c082ba44a895d83ff815c"
+    },
+    "grayscale_copy": {
+        "filename": "liberprimus_0_grayscale.png",
+        "format": "PNG",
+        "sha256": "6694f021070ce69af31bb20e745f2d4376384fe8cb43e1db4c832e8ce8e869f2",
+        "original_preserved": true
+    },
+    "transcription_status": "Not yet performed",
+    "rune_identification_status": "Requires manual verification",
+    "historical_authenticity": "Not independently established"
+}

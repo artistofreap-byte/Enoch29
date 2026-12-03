@@ -1,0 +1,180 @@
+=================================================================
+ENOCH-29 — PHASE 41
+REMAINING DISCREPANCY REVIEW
+=================================================================
+
+RED SYMBOL DISCREPANCIES
+-----------------------------------------------------------------
+
+REVIEW ITEM 001
+Comparison: Original Phase 36 vs Phase 37 — RED
+Position: 2
+First observation: N
+Second observation: H
+Review status: NOT REVIEWED
+Researcher decision: PENDING
+Provisional label: NONE
+
+REVIEW ITEM 002
+Comparison: Original Phase 36 vs Phase 37 — RED
+Position: 3
+First observation: M
+Second observation: E
+Review status: NOT REVIEWED
+Researcher decision: PENDING
+Provisional label: NONE
+
+REVIEW ITEM 003
+Comparison: Original Phase 36 vs Phase 37 — RED
+Position: 4
+First observation: F
+Second observation: O
+Review status: NOT REVIEWED
+Researcher decision: PENDING
+Provisional label: NONE
+
+REVIEW ITEM 004
+Comparison: Original Phase 36 vs Phase 37 — RED
+Position: 5
+First observation: X
+Second observation: G
+Review status: NOT REVIEWED
+Researcher decision: PENDING
+Provisional label: NONE
+
+REVIEW ITEM 005
+Comparison: Original Phase 36 vs Phase 37 — RED
+Position: 6
+First observation: F
+Second observation: M
+Review status: NOT REVIEWED
+Researcher decision: PENDING
+Provisional label: NONE
+
+REVIEW ITEM 006
+Comparison: Original Phase 36 vs Phase 37 — RED
+Position: 7
+First observation: Z
+Second observation: IA/IO
+Review status: NOT REVIEWED
+Researcher decision: PENDING
+Provisional label: NONE
+
+REVIEW ITEM 007
+Comparison: Original Phase 36 vs Phase 37 — RED
+Position: 8
+First observation: N
+Second observation: F
+Review status: NOT REVIEWED
+Researcher decision: PENDING
+Provisional label: NONE
+
+REVIEW ITEM 008
+Comparison: Original Phase 36 vs Phase 37 — RED
+Position: 9
+First observation: M
+Second observation: S/Z
+Review status: NOT REVIEWED
+Researcher decision: PENDING
+Provisional label: NONE
+
+REVIEW ITEM 009
+Comparison: Original Phase 36 vs Phase 37 — RED
+Position: 10
+First observation: X
+Second observation: Y
+Review status: NOT REVIEWED
+Researcher decision: PENDING
+Provisional label: NONE
+
+REVIEW ITEM 010
+Comparison: Original Phase 36 vs Phase 37 — RED
+Position: 11
+First observation: H
+Second observation: NG/ING
+Review status: NOT REVIEWED
+Researcher decision: PENDING
+Provisional label: NONE
+
+BLACK SYMBOL DISCREPANCIES
+-----------------------------------------------------------------
+
+REVIEW ITEM 001
+Comparison: Original Phase 36 vs Phase 37 — BLACK
+Position: 1
+First observation: P
+Second observation: W
+Review status: NOT REVIEWED
+Researcher decision: PENDING
+Provisional label: NONE
+
+REVIEW ITEM 002
+Comparison: Original Phase 36 vs Phase 37 — BLACK
+Position: 2
+First observation: I
+Second observation: J
+Review status: NOT REVIEWED
+Researcher decision: PENDING
+Provisional label: NONE
+
+REVIEW ITEM 003
+Comparison: Original Phase 36 vs Phase 37 — BLACK
+Position: 3
+First observation: X
+Second observation: G
+Review status: NOT REVIEWED
+Researcher decision: PENDING
+Provisional label: NONE
+
+REVIEW ITEM 004
+Comparison: Original Phase 36 vs Phase 37 — BLACK
+Position: 4
+First observation: F
+Second observation: AE
+Review status: NOT REVIEWED
+Researcher decision: PENDING
+Provisional label: NONE
+
+REVIEW ITEM 005
+Comparison: Original Phase 36 vs Phase 37 — BLACK
+Position: 5
+First observation: E
+Second observation: F
+Review status: NOT REVIEWED
+Researcher decision: PENDING
+Provisional label: NONE
+
+REVIEW ITEM 006
+Comparison: Original Phase 36 vs Phase 37 — BLACK
+Position: 6
+First observation: I
+Second observation: J
+Review status: NOT REVIEWED
+Researcher decision: PENDING
+Provisional label: NONE
+
+REVIEW ITEM 007
+Comparison: Original Phase 36 vs Phase 37 — BLACK
+Position: 7
+First observation: R
+Second observation: OE
+Review status: NOT REVIEWED
+Researcher decision: PENDING
+Provisional label: NONE
+
+=================================================================
+PHASE 41 SUMMARY
+=================================================================
+Total pending records: 17
+Red pending records: 10
+Black pending records: 7
+Reviewed: 0
+Unreviewed: 17
+
+Original observations preserved: YES
+Automatic corrections: NONE
+Translation: NOT ATTEMPTED
+Decryption: NOT TESTED
+
+PHASE 41 COMPLETE
+=================================================================

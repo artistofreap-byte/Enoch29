@@ -1,0 +1,19 @@
+{
+    "phase": 85,
+    "title": "Independent Liber Primus Image Hash Comparison",
+    "timestamp_utc": "2026-12-03T03:42:35.883315+00:00",
+    "reference_url": "https://raw.githubusercontent.com/pnotisdev/cicada3301/main/scripts/image_hashes.txt",
+    "reference_hash_count": 75,
+    "local_files_scanned": 260,
+    "exact_matches": [
+        {
+            "local_file": "ENOCH29_SOURCE/Liber Primus/liberprimus_0.jpg",
+            "reference_file": "17.jpg",
+            "sha256": "197e1e153958b9a2736b09c10eea7d8bb00e0632fd22a8d9606840becc79942e",
+            "exact_byte_match": true
+        }
+    ],
+    "match_count": 1,
+    "errors": [],
+    "interpretation": "Exact SHA-256 matches establish byte-for-byte identity with the corresponding files in this published reference list. They do not independently establish original authorship or dark-web provenance."
+}

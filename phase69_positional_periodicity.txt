@@ -1,0 +1,86 @@
+ENOCH-29 — PHASE 69
+POSITIONAL PERIODICITY ANALYSIS
+======================================================================
+Maximum lag: 8
+Randomization trials: 10000
+
+======================================================================
+RED
+======================================================================
+Lag 1: 0 matches out of 9
+Lag 2: 0 matches out of 8
+Lag 3: 0 matches out of 7
+Lag 4: 0 matches out of 6
+Lag 5: 0 matches out of 5
+Lag 6: 0 matches out of 4
+Lag 7: 0 matches out of 3
+Lag 8: 0 matches out of 2
+======================================================================
+BLACK
+======================================================================
+Lag 1: 0 matches out of 6
+Lag 2: 0 matches out of 5
+Lag 3: 0 matches out of 4
+Lag 4: 1 matches out of 3
+Lag 5: 0 matches out of 2
+Lag 6: 0 matches out of 1
+======================================================================
+COMBINED
+======================================================================
+Lag 1: 0 matches out of 16
+Lag 2: 0 matches out of 15
+Lag 3: 0 matches out of 14
+Lag 4: 1 matches out of 13
+Lag 5: 0 matches out of 12
+Lag 6: 0 matches out of 11
+Lag 7: 0 matches out of 10
+Lag 8: 1 matches out of 9
+
+RANDOMIZATION RESULTS
+
+RED
+Lag 1: Observed=0, Mean=0.0000, Lower=1.000000, Upper=1.000000
+Lag 2: Observed=0, Mean=0.0000, Lower=1.000000, Upper=1.000000
+Lag 3: Observed=0, Mean=0.0000, Lower=1.000000, Upper=1.000000
+Lag 4: Observed=0, Mean=0.0000, Lower=1.000000, Upper=1.000000
+Lag 5: Observed=0, Mean=0.0000, Lower=1.000000, Upper=1.000000
+Lag 6: Observed=0, Mean=0.0000, Lower=1.000000, Upper=1.000000
+Lag 7: Observed=0, Mean=0.0000, Lower=1.000000, Upper=1.000000
+Lag 8: Observed=0, Mean=0.0000, Lower=1.000000, Upper=1.000000
+
+BLACK
+Lag 1: Observed=0, Mean=0.2823, Lower=0.717728, Upper=1.000000
+Lag 2: Observed=0, Mean=0.2384, Lower=0.761624, Upper=1.000000
+Lag 3: Observed=0, Mean=0.1859, Lower=0.814119, Upper=1.000000
+Lag 4: Observed=1, Mean=0.1417, Lower=1.000000, Upper=0.141786
+Lag 5: Observed=0, Mean=0.0972, Lower=0.902810, Upper=1.000000
+Lag 6: Observed=0, Mean=0.0490, Lower=0.951005, Upper=1.000000
+
+COMBINED
+Lag 1: Observed=0, Mean=0.3448, Lower=0.697130, Upper=1.000000
+Lag 2: Observed=0, Mean=0.3338, Lower=0.704930, Upper=1.000000
+Lag 3: Observed=0, Mean=0.3062, Lower=0.726127, Upper=1.000000
+Lag 4: Observed=1, Mean=0.2891, Lower=0.969003, Upper=0.257474
+Lag 5: Observed=0, Mean=0.2714, Lower=0.753525, Upper=1.000000
+Lag 6: Observed=0, Mean=0.2374, Lower=0.781622, Upper=1.000000
+Lag 7: Observed=0, Mean=0.2207, Lower=0.797820, Upper=1.000000
+Lag 8: Observed=1, Mean=0.1969, Lower=0.985601, Upper=0.181982
+
+VALIDATION
+PASS: Red contains 10 known symbols
+PASS: Black contains 7 symbols
+PASS: Combined contains 17 symbols
+PASS: Unknown red symbol excluded
+PASS: Red lag analysis has 8 lags
+PASS: Black lag analysis has 6 lags
+PASS: Combined lag analysis has 8 lags
+PASS: Red lag 1 has 9 comparisons
+PASS: Black lag 1 has 6 comparisons
+PASS: Combined lag 1 has 16 comparisons
+PASS: Randomization completed for all tested lags
+PASS: All matching fractions are valid
+
+INTERPRETATION
+This phase tests positional recurrence at selected lags.
+Results are exploratory, not proof of a cipher.
+No plaintext or historical connection is established.

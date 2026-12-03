@@ -1,0 +1,289 @@
+{
+    "project": "ENOCH-29",
+    "phase": 38,
+    "report_title": "Transcription Comparison Report",
+    "researcher": "Tiffany J. Mathias Bowman",
+    "created_utc": "2026-12-01T00:04:42.816310+00:00",
+    "source_files": [
+        "phase36_transcription_ledger.json",
+        "phase37_visual_review.json"
+    ],
+    "comparison_method": "Exact positional label comparison",
+    "normalization": "None. Labels are compared exactly as recorded.",
+    "comparisons": [
+        {
+            "comparison_name": "Original Phase 36 vs Phase 37 — RED",
+            "first_count": 11,
+            "second_count": 11,
+            "matches": 0,
+            "disagreements": 11,
+            "missing_entries": 0,
+            "positions_compared": 11,
+            "positions": [
+                {
+                    "position": 1,
+                    "first_value": "I",
+                    "second_value": "[UNKNOWN]",
+                    "status": "DISAGREEMENT"
+                },
+                {
+                    "position": 2,
+                    "first_value": "N",
+                    "second_value": "H",
+                    "status": "DISAGREEMENT"
+                },
+                {
+                    "position": 3,
+                    "first_value": "M",
+                    "second_value": "E",
+                    "status": "DISAGREEMENT"
+                },
+                {
+                    "position": 4,
+                    "first_value": "F",
+                    "second_value": "O",
+                    "status": "DISAGREEMENT"
+                },
+                {
+                    "position": 5,
+                    "first_value": "X",
+                    "second_value": "G",
+                    "status": "DISAGREEMENT"
+                },
+                {
+                    "position": 6,
+                    "first_value": "F",
+                    "second_value": "M",
+                    "status": "DISAGREEMENT"
+                },
+                {
+                    "position": 7,
+                    "first_value": "Z",
+                    "second_value": "IA/IO",
+                    "status": "DISAGREEMENT"
+                },
+                {
+                    "position": 8,
+                    "first_value": "N",
+                    "second_value": "F",
+                    "status": "DISAGREEMENT"
+                },
+                {
+                    "position": 9,
+                    "first_value": "M",
+                    "second_value": "S/Z",
+                    "status": "DISAGREEMENT"
+                },
+                {
+                    "position": 10,
+                    "first_value": "X",
+                    "second_value": "Y",
+                    "status": "DISAGREEMENT"
+                },
+                {
+                    "position": 11,
+                    "first_value": "H",
+                    "second_value": "NG/ING",
+                    "status": "DISAGREEMENT"
+                }
+            ]
+        },
+        {
+            "comparison_name": "Original Phase 36 vs Phase 37 — BLACK",
+            "first_count": 7,
+            "second_count": 7,
+            "matches": 0,
+            "disagreements": 7,
+            "missing_entries": 0,
+            "positions_compared": 7,
+            "positions": [
+                {
+                    "position": 1,
+                    "first_value": "P",
+                    "second_value": "W",
+                    "status": "DISAGREEMENT"
+                },
+                {
+                    "position": 2,
+                    "first_value": "I",
+                    "second_value": "J",
+                    "status": "DISAGREEMENT"
+                },
+                {
+                    "position": 3,
+                    "first_value": "X",
+                    "second_value": "G",
+                    "status": "DISAGREEMENT"
+                },
+                {
+                    "position": 4,
+                    "first_value": "F",
+                    "second_value": "AE",
+                    "status": "DISAGREEMENT"
+                },
+                {
+                    "position": 5,
+                    "first_value": "E",
+                    "second_value": "F",
+                    "status": "DISAGREEMENT"
+                },
+                {
+                    "position": 6,
+                    "first_value": "I",
+                    "second_value": "J",
+                    "status": "DISAGREEMENT"
+                },
+                {
+                    "position": 7,
+                    "first_value": "R",
+                    "second_value": "OE",
+                    "status": "DISAGREEMENT"
+                }
+            ]
+        },
+        {
+            "comparison_name": "Phase 36 Review Pass 1 vs Phase 37 — RED",
+            "first_count": 11,
+            "second_count": 11,
+            "matches": 10,
+            "disagreements": 1,
+            "missing_entries": 0,
+            "positions_compared": 11,
+            "positions": [
+                {
+                    "position": 1,
+                    "first_value": "I",
+                    "second_value": "[UNKNOWN]",
+                    "status": "DISAGREEMENT"
+                },
+                {
+                    "position": 2,
+                    "first_value": "H",
+                    "second_value": "H",
+                    "status": "MATCH"
+                },
+                {
+                    "position": 3,
+                    "first_value": "E",
+                    "second_value": "E",
+                    "status": "MATCH"
+                },
+                {
+                    "position": 4,
+                    "first_value": "O",
+                    "second_value": "O",
+                    "status": "MATCH"
+                },
+                {
+                    "position": 5,
+                    "first_value": "G",
+                    "second_value": "G",
+                    "status": "MATCH"
+                },
+                {
+                    "position": 6,
+                    "first_value": "M",
+                    "second_value": "M",
+                    "status": "MATCH"
+                },
+                {
+                    "position": 7,
+                    "first_value": "IA/IO",
+                    "second_value": "IA/IO",
+                    "status": "MATCH"
+                },
+                {
+                    "position": 8,
+                    "first_value": "F",
+                    "second_value": "F",
+                    "status": "MATCH"
+                },
+                {
+                    "position": 9,
+                    "first_value": "S/Z",
+                    "second_value": "S/Z",
+                    "status": "MATCH"
+                },
+                {
+                    "position": 10,
+                    "first_value": "Y",
+                    "second_value": "Y",
+                    "status": "MATCH"
+                },
+                {
+                    "position": 11,
+                    "first_value": "NG/ING",
+                    "second_value": "NG/ING",
+                    "status": "MATCH"
+                }
+            ]
+        },
+        {
+            "comparison_name": "Phase 36 Review Pass 1 vs Phase 37 — BLACK",
+            "first_count": 7,
+            "second_count": 7,
+            "matches": 7,
+            "disagreements": 0,
+            "missing_entries": 0,
+            "positions_compared": 7,
+            "positions": [
+                {
+                    "position": 1,
+                    "first_value": "W",
+                    "second_value": "W",
+                    "status": "MATCH"
+                },
+                {
+                    "position": 2,
+                    "first_value": "J",
+                    "second_value": "J",
+                    "status": "MATCH"
+                },
+                {
+                    "position": 3,
+                    "first_value": "G",
+                    "second_value": "G",
+                    "status": "MATCH"
+                },
+                {
+                    "position": 4,
+                    "first_value": "AE",
+                    "second_value": "AE",
+                    "status": "MATCH"
+                },
+                {
+                    "position": 5,
+                    "first_value": "F",
+                    "second_value": "F",
+                    "status": "MATCH"
+                },
+                {
+                    "position": 6,
+                    "first_value": "J",
+                    "second_value": "J",
+                    "status": "MATCH"
+                },
+                {
+                    "position": 7,
+                    "first_value": "OE",
+                    "second_value": "OE",
+                    "status": "MATCH"
+                }
+            ]
+        }
+    ],
+    "summary": {
+        "comparison_count": 4,
+        "total_matches": 17,
+        "total_disagreements": 19,
+        "total_missing_entries": 0
+    },
+    "interpretation_policy": "A match indicates identical recorded labels only. It does not establish visual correctness.",
+    "source_integrity": {
+        "phase36_modified": false,
+        "phase37_modified": false
+    },
+    "translation_status": "NOT ATTEMPTED",
+    "decryption_status": "NOT TESTED",
+    "correct_transcription_selected": false
+}

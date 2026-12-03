@@ -1,0 +1,68 @@
+ENOCH-29 — PHASE 61
+BASELINE CIPHER ANALYSIS
+=================================================================
+
+Researcher: Tiffany J. Mathias Bowman
+
+RED ORIGINAL:
+[UNKNOWN] H E O G M IA/IO F S/Z Y NG/ING
+
+BLACK ORIGINAL:
+W J G AE F J OE
+
+RED NUMERICAL VALUES:
+[None, 8, 18, 3, 6, 19, 27, 0, 15, 26, 21]
+
+BLACK NUMERICAL VALUES:
+[7, 11, 6, 25, 0, 11, 23]
+
+COMBINED ATBASH:
+[UNKNOWN] L I AE D N U EA P TH W NG B D O EA B C
+
+ALL 29 CAESAR SHIFTS
+-----------------------------------------------------------------
+Shift 00: [UNKNOWN] H E O G M IA F S Y NG W J G AE F J OE
+Shift 01: [UNKNOWN] W B TH C E Y EA X AE L G I C A EA I D
+Shift 02: [UNKNOWN] G T U R B AE IA P A M C N R OE IA N NG
+Shift 03: [UNKNOWN] C S F O T A Y EO OE E R H O D Y H L
+Shift 04: [UNKNOWN] R X EA TH S OE AE J D B O W TH NG AE W M
+Shift 05: [UNKNOWN] O P IA U X D A I NG T TH G U L A G E
+Shift 06: [UNKNOWN] TH EO Y F P NG OE N L S U C F M OE C B
+Shift 07: [UNKNOWN] U J AE EA EO L D H M X F R EA E D R T
+Shift 08: [UNKNOWN] F I A IA J M NG W E P EA O IA B NG O S
+Shift 09: [UNKNOWN] EA N OE Y I E L G B EO IA TH Y T L TH X
+Shift 10: [UNKNOWN] IA H D AE N B M C T J Y U AE S M U P
+Shift 11: [UNKNOWN] Y W NG A H T E R S I AE F A X E F EO
+Shift 12: [UNKNOWN] AE G L OE W S B O X N A EA OE P B EA J
+Shift 13: [UNKNOWN] A C M D G X T TH P H OE IA D EO T IA I
+Shift 14: [UNKNOWN] OE R E NG C P S U EO W D Y NG J S Y N
+Shift 15: [UNKNOWN] D O B L R EO X F J G NG AE L I X AE H
+Shift 16: [UNKNOWN] NG TH T M O J P EA I C L A M N P A W
+Shift 17: [UNKNOWN] L U S E TH I EO IA N R M OE E H EO OE G
+Shift 18: [UNKNOWN] M F X B U N J Y H O E D B W J D C
+Shift 19: [UNKNOWN] E EA P T F H I AE W TH B NG T G I NG R
+Shift 20: [UNKNOWN] B IA EO S EA W N A G U T L S C N L O
+Shift 21: [UNKNOWN] T Y J X IA G H OE C F S M X R H M TH
+Shift 22: [UNKNOWN] S AE I P Y C W D R EA X E P O W E U
+Shift 23: [UNKNOWN] X A N EO AE R G NG O IA P B EO TH G B F
+Shift 24: [UNKNOWN] P OE H J A O C L TH Y EO T J U C T EA
+Shift 25: [UNKNOWN] EO D W I OE TH R M U AE J S I F R S IA
+Shift 26: [UNKNOWN] J NG G N D U O E F A I X N EA O X Y
+Shift 27: [UNKNOWN] I L C H NG F TH B EA OE N P H IA TH P AE
+Shift 28: [UNKNOWN] N M R W L EA U T IA D H EO W Y U EO A
+
+VALIDATION RESULTS
+-----------------------------------------------------------------
+PASS: 29 alphabet tokens
+PASS: 11 red positions
+PASS: 7 black positions
+PASS: 18 combined positions
+PASS: 1 unknown position
+PASS: 29 Caesar shifts tested
+PASS: Atbash preserves position count
+
+Plaintext established: NO
+Translation attempted: NO
+Historical cipher method established: NO
+
+PHASE 61 COMPLETED SUCCESSFULLY.

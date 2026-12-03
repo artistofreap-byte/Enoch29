@@ -1,0 +1,51 @@
+{
+    "project": "ENOCH-29",
+    "phase": 30,
+    "researcher": "Tiffany J. Mathias Bowman",
+    "method": "Independent implementation",
+    "modulus": 29,
+    "seed": [
+        3,
+        5
+    ],
+    "period": 14,
+    "calendar_days": 364,
+    "quarter_length": 91,
+    "first_14_values": [
+        3,
+        5,
+        8,
+        13,
+        21,
+        5,
+        26,
+        2,
+        28,
+        1,
+        0,
+        1,
+        1,
+        2
+    ],
+    "quarter_sums": [
+        777,
+        731,
+        777,
+        731
+    ],
+    "first_seven_sum": 81,
+    "second_seven_sum": 35,
+    "difference": 46,
+    "checks": {
+        "period_is_14": true,
+        "calendar_is_364_days": true,
+        "calendar_contains_26_cycles": true,
+        "quarters_are_91_days": true,
+        "first_seven_sum_is_81": true,
+        "second_seven_sum_is_35": true,
+        "difference_is_46": true,
+        "quarter_sums_match": true
+    },
+    "all_checks_passed": true,
+    "historical_connection_established": false
+}

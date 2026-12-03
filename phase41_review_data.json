@@ -1,0 +1,192 @@
+{
+    "project": "ENOCH-29",
+    "phase": 41,
+    "researcher": "Tiffany J. Mathias Bowman",
+    "created_utc": "2026-12-01T00:12:24.171332+00:00",
+    "source_file": "phase40_decision_register.json",
+    "red_records": [
+        {
+            "comparison_name": "Original Phase 36 vs Phase 37 — RED",
+            "position": 2,
+            "first_observation": "N",
+            "second_observation": "H",
+            "review_status": "NOT REVIEWED",
+            "researcher_decision": null,
+            "provisional_label": null,
+            "notes": null
+        },
+        {
+            "comparison_name": "Original Phase 36 vs Phase 37 — RED",
+            "position": 3,
+            "first_observation": "M",
+            "second_observation": "E",
+            "review_status": "NOT REVIEWED",
+            "researcher_decision": null,
+            "provisional_label": null,
+            "notes": null
+        },
+        {
+            "comparison_name": "Original Phase 36 vs Phase 37 — RED",
+            "position": 4,
+            "first_observation": "F",
+            "second_observation": "O",
+            "review_status": "NOT REVIEWED",
+            "researcher_decision": null,
+            "provisional_label": null,
+            "notes": null
+        },
+        {
+            "comparison_name": "Original Phase 36 vs Phase 37 — RED",
+            "position": 5,
+            "first_observation": "X",
+            "second_observation": "G",
+            "review_status": "NOT REVIEWED",
+            "researcher_decision": null,
+            "provisional_label": null,
+            "notes": null
+        },
+        {
+            "comparison_name": "Original Phase 36 vs Phase 37 — RED",
+            "position": 6,
+            "first_observation": "F",
+            "second_observation": "M",
+            "review_status": "NOT REVIEWED",
+            "researcher_decision": null,
+            "provisional_label": null,
+            "notes": null
+        },
+        {
+            "comparison_name": "Original Phase 36 vs Phase 37 — RED",
+            "position": 7,
+            "first_observation": "Z",
+            "second_observation": "IA/IO",
+            "review_status": "NOT REVIEWED",
+            "researcher_decision": null,
+            "provisional_label": null,
+            "notes": null
+        },
+        {
+            "comparison_name": "Original Phase 36 vs Phase 37 — RED",
+            "position": 8,
+            "first_observation": "N",
+            "second_observation": "F",
+            "review_status": "NOT REVIEWED",
+            "researcher_decision": null,
+            "provisional_label": null,
+            "notes": null
+        },
+        {
+            "comparison_name": "Original Phase 36 vs Phase 37 — RED",
+            "position": 9,
+            "first_observation": "M",
+            "second_observation": "S/Z",
+            "review_status": "NOT REVIEWED",
+            "researcher_decision": null,
+            "provisional_label": null,
+            "notes": null
+        },
+        {
+            "comparison_name": "Original Phase 36 vs Phase 37 — RED",
+            "position": 10,
+            "first_observation": "X",
+            "second_observation": "Y",
+            "review_status": "NOT REVIEWED",
+            "researcher_decision": null,
+            "provisional_label": null,
+            "notes": null
+        },
+        {
+            "comparison_name": "Original Phase 36 vs Phase 37 — RED",
+            "position": 11,
+            "first_observation": "H",
+            "second_observation": "NG/ING",
+            "review_status": "NOT REVIEWED",
+            "researcher_decision": null,
+            "provisional_label": null,
+            "notes": null
+        }
+    ],
+    "black_records": [
+        {
+            "comparison_name": "Original Phase 36 vs Phase 37 — BLACK",
+            "position": 1,
+            "first_observation": "P",
+            "second_observation": "W",
+            "review_status": "NOT REVIEWED",
+            "researcher_decision": null,
+            "provisional_label": null,
+            "notes": null
+        },
+        {
+            "comparison_name": "Original Phase 36 vs Phase 37 — BLACK",
+            "position": 2,
+            "first_observation": "I",
+            "second_observation": "J",
+            "review_status": "NOT REVIEWED",
+            "researcher_decision": null,
+            "provisional_label": null,
+            "notes": null
+        },
+        {
+            "comparison_name": "Original Phase 36 vs Phase 37 — BLACK",
+            "position": 3,
+            "first_observation": "X",
+            "second_observation": "G",
+            "review_status": "NOT REVIEWED",
+            "researcher_decision": null,
+            "provisional_label": null,
+            "notes": null
+        },
+        {
+            "comparison_name": "Original Phase 36 vs Phase 37 — BLACK",
+            "position": 4,
+            "first_observation": "F",
+            "second_observation": "AE",
+            "review_status": "NOT REVIEWED",
+            "researcher_decision": null,
+            "provisional_label": null,
+            "notes": null
+        },
+        {
+            "comparison_name": "Original Phase 36 vs Phase 37 — BLACK",
+            "position": 5,
+            "first_observation": "E",
+            "second_observation": "F",
+            "review_status": "NOT REVIEWED",
+            "researcher_decision": null,
+            "provisional_label": null,
+            "notes": null
+        },
+        {
+            "comparison_name": "Original Phase 36 vs Phase 37 — BLACK",
+            "position": 6,
+            "first_observation": "I",
+            "second_observation": "J",
+            "review_status": "NOT REVIEWED",
+            "researcher_decision": null,
+            "provisional_label": null,
+            "notes": null
+        },
+        {
+            "comparison_name": "Original Phase 36 vs Phase 37 — BLACK",
+            "position": 7,
+            "first_observation": "R",
+            "second_observation": "OE",
+            "review_status": "NOT REVIEWED",
+            "researcher_decision": null,
+            "provisional_label": null,
+            "notes": null
+        }
+    ],
+    "summary": {
+        "total_pending_records": 17,
+        "red_pending_records": 10,
+        "black_pending_records": 7,
+        "reviewed": 0,
+        "unreviewed": 17
+    },
+    "automatic_corrections": false,
+    "original_observations_preserved": true,
+    "translation_status": "NOT ATTEMPTED",
+    "decryption_status": "NOT TESTED"
+}

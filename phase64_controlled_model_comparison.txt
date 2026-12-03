@@ -1,0 +1,247 @@
+ENOCH-29 — PHASE 64
+CONTROLLED MODEL COMPARISON
+======================================================================
+Fibonacci cycle: [3, 5, 8, 13, 21, 5, 26, 2, 28, 1, 0, 1, 1, 2]
+Fibonacci period: 14
+Calendar offset: 16
+Total experiments: 42
+
+======================================================================
+MODEL_1_KEY_OFFSET_16
+Repeating key [3, 5], calendar offset 16
+======================================================================
+
+Phase 00 (start 3):
+Combined: [UNKNOWN] NG W A H O C I A G TH T D T N P F S
+Red: [UNKNOWN] NG W A H O C I A G TH
+Black: T D T N P F S
+
+Phase 01 (start 5):
+Combined: [UNKNOWN] A EO O NG A I W Y C O T OE B J T C OE
+Red: [UNKNOWN] A EO O NG A I W Y C O
+Black: T OE B J T C OE
+
+Phase 02 (start 8):
+Combined: [UNKNOWN] F L T P F W N AE G O B A M X NG P W
+Red: [UNKNOWN] F L T P F W N AE G O
+Black: B A M X NG P W
+
+Phase 03 (start 13):
+Combined: [UNKNOWN] H R H E Y N H Y G R E Y D M F Y EA
+Red: [UNKNOWN] H R H E Y N H Y G R
+Black: E Y D M F Y EA
+
+Phase 04 (start 21):
+Combined: [UNKNOWN] NG AE P S EA H N Y W C L F IA IA P E R
+Red: [UNKNOWN] NG AE P S EA H N Y W C
+Black: L F IA IA P E R
+
+Phase 05 (start 5):
+Combined: [UNKNOWN] P U I B IA N N IA H W OE C G J C OE U
+Red: [UNKNOWN] P U I B IA N N IA H W
+Black: OE C G J C OE U
+
+Phase 06 (start 26):
+Combined: [UNKNOWN] E IA EO T EA N I EA I I EA P M O I L O
+Red: [UNKNOWN] E IA EO T EA N I EA I I
+Black: EA P M O I L O
+
+Phase 07 (start 2):
+Combined: [UNKNOWN] S F J B EA I J U P S W Y J H W D TH
+Red: [UNKNOWN] S F J B EA I J U P S
+Black: W Y J H W D TH
+
+Phase 08 (start 28):
+Combined: [UNKNOWN] B EA EO B F J P R E OE L E T C N NG O
+Red: [UNKNOWN] B EA EO B F J P R E OE
+Black: L E T C N NG O
+
+Phase 09 (start 1):
+Combined: [UNKNOWN] T F EO E U P T N Y W EO OE P W H D O
+Red: [UNKNOWN] T F EO E U P T N Y W
+Black: EO OE P W H D O
+
+Phase 10 (start 0):
+Combined: [UNKNOWN] B F P M O T NG B I EA B L S G N D R
+Red: [UNKNOWN] B F P M O T NG B I EA
+Black: B L S G N D R
+
+Phase 11 (start 1):
+Combined: [UNKNOWN] B U X NG G NG F U TH R X D X W N OE C
+Red: [UNKNOWN] B U X NG G NG F U TH R
+Black: X D X W N OE C
+
+Phase 12 (start 1):
+Combined: [UNKNOWN] E TH T A J F P D W U T NG S W I A W
+Red: [UNKNOWN] E TH T A J F P D W U
+Black: T NG S W I A W
+
+Phase 13 (start 2):
+Combined: [UNKNOWN] M R M F M P C IA R O S D S H J Y I
+Red: [UNKNOWN] M R M F M P C IA R O
+Black: S D S H J Y I
+
+======================================================================
+MODEL_2_KEY_OFFSET_0
+Repeating key [3, 5], no calendar offset
+======================================================================
+
+Phase 00 (start 3):
+Combined: [UNKNOWN] H OE J A M NG Y J D E O N O AE F T TH
+Red: [UNKNOWN] H OE J A M NG Y J D E
+Black: O N O AE F T TH
+
+Phase 01 (start 5):
+Combined: [UNKNOWN] J EA M H J Y OE P NG M O I R IA O NG I
+Red: [UNKNOWN] J EA M H J Y OE P NG M
+Black: O I R IA O NG I
+
+Phase 02 (start 8):
+Combined: [UNKNOWN] T W O F T OE AE EO D M R J G U H F OE
+Red: [UNKNOWN] T W O F T OE AE EO D M
+Black: R J G U H F OE
+
+Phase 03 (start 13):
+Combined: [UNKNOWN] A L A C P AE A P D L C P N G T P S
+Red: [UNKNOWN] A L A C P AE A P D L
+Black: C P N G T P S
+
+Phase 04 (start 21):
+Combined: [UNKNOWN] H EO F TH S A AE P OE NG W T X X F C L
+Red: [UNKNOWN] H EO F TH S A AE P OE NG
+Black: W T X X F C L
+
+Phase 05 (start 5):
+Combined: [UNKNOWN] F B Y R X AE AE X A OE I NG D IA NG I B
+Red: [UNKNOWN] F B Y R X AE AE X A OE
+Black: I NG D IA NG I B
+
+Phase 06 (start 26):
+Combined: [UNKNOWN] C X EA O S AE Y S Y Y S F G M Y W M
+Red: [UNKNOWN] C X EA O S AE Y S Y Y
+Black: S F G M Y W M
+
+Phase 07 (start 2):
+Combined: [UNKNOWN] TH T IA R S Y IA B F TH OE P IA A OE N E
+Red: [UNKNOWN] TH T IA R S Y IA B F TH
+Black: OE P IA A OE N E
+
+Phase 08 (start 28):
+Combined: [UNKNOWN] R S EA R T IA F L C I W C O NG AE H M
+Red: [UNKNOWN] R S EA R T IA F L C I
+Black: W C O NG AE H M
+
+Phase 09 (start 1):
+Combined: [UNKNOWN] O T EA C B F O AE P OE EA I F OE A N M
+Red: [UNKNOWN] O T EA C B F O AE P OE
+Black: EA I F OE A N M
+
+Phase 10 (start 0):
+Combined: [UNKNOWN] R T F G M O H R Y S R W TH D AE N L
+Red: [UNKNOWN] R T F G M O H R Y S
+Black: R W TH D AE N L
+
+Phase 11 (start 1):
+Combined: [UNKNOWN] R B U H D H T B E L U N U OE AE I NG
+Red: [UNKNOWN] R B U H D H T B E L
+Black: U N U OE AE I NG
+
+Phase 12 (start 1):
+Combined: [UNKNOWN] C E O J IA T F N OE B O H TH OE Y J OE
+Red: [UNKNOWN] C E O J IA T F N OE B
+Black: O H TH OE Y J OE
+
+Phase 13 (start 2):
+Combined: [UNKNOWN] G L G T G F NG X L M TH N TH A IA P Y
+Red: [UNKNOWN] G L G T G F NG X L M
+Black: TH N TH A IA P Y
+
+======================================================================
+MODEL_3_NO_KEY_OFFSET_16
+No repeating key, calendar offset 16
+======================================================================
+
+Phase 00 (start 3):
+Combined: [UNKNOWN] Y I F J H H S IA J C NG AE NG EO E O L
+Red: [UNKNOWN] Y I F J H H S IA J C
+Black: NG AE NG EO E O L
+
+Phase 01 (start 5):
+Combined: [UNKNOWN] F S H A F P EO F I G NG Y D X NG H EA
+Red: [UNKNOWN] F S H A F P EO F I G
+Black: NG Y D X NG H EA
+
+Phase 02 (start 8):
+Combined: [UNKNOWN] C OE NG T C I X EA J G D IA A B Y T EO
+Red: [UNKNOWN] C OE NG T C I X EA J G
+Black: D IA A B Y T EO
+
+Phase 03 (start 13):
+Combined: [UNKNOWN] P W P NG TH EO P F J W OE F IA D C F R
+Red: [UNKNOWN] P W P NG TH EO P F J W
+Black: OE F IA D C F R
+
+Phase 04 (start 21):
+Combined: [UNKNOWN] Y EA E E R J X F EO H AE O O U E NG N
+Red: [UNKNOWN] Y EA E E R J X F EO H
+Black: AE O O U E NG N
+
+Phase 05 (start 5):
+Combined: [UNKNOWN] E R S L O EO X U P I EA H J X I Y G
+Red: [UNKNOWN] E R S L O EO X U P I
+Black: EA H J X I Y G
+
+Phase 06 (start 26):
+Combined: [UNKNOWN] OE U B M R EO S TH S P R T A G S OE H
+Red: [UNKNOWN] OE U B M R EO S TH S P
+Black: R T A G S OE H
+
+Phase 07 (start 2):
+Combined: [UNKNOWN] L O T L R P T R E E EO F T J EO AE W
+Red: [UNKNOWN] L O T L R P T R E E
+Black: EO F T J EO AE W
+
+Phase 08 (start 28):
+Combined: [UNKNOWN] D TH B L C X E W OE Y AE NG NG H X A H
+Red: [UNKNOWN] D TH B L C X E W OE Y
+Black: AE NG NG H X A H
+
+Phase 09 (start 1):
+Combined: [UNKNOWN] NG O B NG G T NG EO TH I B Y E I P AE H
+Red: [UNKNOWN] NG O B NG G T NG EO TH I
+Black: B Y E I P AE H
+
+Phase 10 (start 0):
+Combined: [UNKNOWN] D O E D H M Y L S TH D OE L N X AE N
+Red: [UNKNOWN] D O E D H M Y L S TH
+Black: D OE L N X AE N
+
+Phase 11 (start 1):
+Combined: [UNKNOWN] D R M A J A C R W W M AE M I X Y I
+Red: [UNKNOWN] D R M A J A C R W W
+Black: M AE M I X Y I
+
+Phase 12 (start 1):
+Combined: [UNKNOWN] OE C NG IA T O E AE EO R NG A L I S IA EO
+Red: [UNKNOWN] OE C NG IA T O E AE EO R
+Black: NG A L I S IA EO
+
+Phase 13 (start 2):
+Combined: [UNKNOWN] A W A O A T I U N G L AE L J T F S
+Red: [UNKNOWN] A W A O A T I U N G
+Black: L AE L J T F S
+
+[VALIDATION]
+PASS: Alphabet contains 29 tokens
+PASS: Fibonacci period equals 14
+PASS: Fibonacci cycle matches expected sequence
+PASS: Ciphertext contains 18 positions
+PASS: One unknown symbol is preserved
+PASS: Calendar offset equals 16
+PASS: Three models tested
+PASS: Fourteen phases tested per model
+PASS: Forty-two total experiments completed
+PASS: All outputs preserve 18 positions
+PASS: All outputs preserve red and black lengths
+
+Interpretation: exploratory results only.

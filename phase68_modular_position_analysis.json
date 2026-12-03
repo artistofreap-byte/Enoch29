@@ -1,0 +1,299 @@
+{
+    "phase": 68,
+    "title": "Symbol Position and Modular Difference Analysis",
+    "alphabet_modulus": 29,
+    "random_seed": 20261130,
+    "shuffle_trials": 10000,
+    "known_red": [
+        8,
+        18,
+        3,
+        6,
+        19,
+        27,
+        0,
+        15,
+        26,
+        21
+    ],
+    "known_black": [
+        7,
+        11,
+        6,
+        25,
+        0,
+        11,
+        23
+    ],
+    "combined": [
+        8,
+        18,
+        3,
+        6,
+        19,
+        27,
+        0,
+        15,
+        26,
+        21,
+        7,
+        11,
+        6,
+        25,
+        0,
+        11,
+        23
+    ],
+    "unknown_symbols_excluded": 1,
+    "observed_analysis": {
+        "red": {
+            "differences": {
+                "symbol_count": 10,
+                "difference_count": 9,
+                "differences": [
+                    10,
+                    14,
+                    3,
+                    13,
+                    8,
+                    2,
+                    15,
+                    11,
+                    24
+                ],
+                "unique_difference_count": 9,
+                "repeated_difference_types": 0,
+                "duplicate_difference_occurrences": 0,
+                "maximum_difference_frequency": 1,
+                "difference_counts": {
+                    "10": 1,
+                    "14": 1,
+                    "3": 1,
+                    "13": 1,
+                    "8": 1,
+                    "2": 1,
+                    "15": 1,
+                    "11": 1,
+                    "24": 1
+                },
+                "repeated_differences": {}
+            },
+            "consecutive_pairs": {
+                "pair_count": 8,
+                "unique_pair_count": 8,
+                "repeated_pair_types": 0,
+                "duplicate_pair_occurrences": 0,
+                "pair_counts": {
+                    "10->14": 1,
+                    "14->3": 1,
+                    "3->13": 1,
+                    "13->8": 1,
+                    "8->2": 1,
+                    "2->15": 1,
+                    "15->11": 1,
+                    "11->24": 1
+                },
+                "repeated_pairs": {}
+            }
+        },
+        "black": {
+            "differences": {
+                "symbol_count": 7,
+                "difference_count": 6,
+                "differences": [
+                    4,
+                    24,
+                    19,
+                    4,
+                    11,
+                    12
+                ],
+                "unique_difference_count": 5,
+                "repeated_difference_types": 1,
+                "duplicate_difference_occurrences": 1,
+                "maximum_difference_frequency": 2,
+                "difference_counts": {
+                    "4": 2,
+                    "24": 1,
+                    "19": 1,
+                    "11": 1,
+                    "12": 1
+                },
+                "repeated_differences": {
+                    "4": 2
+                }
+            },
+            "consecutive_pairs": {
+                "pair_count": 5,
+                "unique_pair_count": 5,
+                "repeated_pair_types": 0,
+                "duplicate_pair_occurrences": 0,
+                "pair_counts": {
+                    "4->24": 1,
+                    "24->19": 1,
+                    "19->4": 1,
+                    "4->11": 1,
+                    "11->12": 1
+                },
+                "repeated_pairs": {}
+            }
+        },
+        "combined": {
+            "differences": {
+                "symbol_count": 17,
+                "difference_count": 16,
+                "differences": [
+                    10,
+                    14,
+                    3,
+                    13,
+                    8,
+                    2,
+                    15,
+                    11,
+                    24,
+                    15,
+                    4,
+                    24,
+                    19,
+                    4,
+                    11,
+                    12
+                ],
+                "unique_difference_count": 12,
+                "repeated_difference_types": 4,
+                "duplicate_difference_occurrences": 4,
+                "maximum_difference_frequency": 2,
+                "difference_counts": {
+                    "10": 1,
+                    "14": 1,
+                    "3": 1,
+                    "13": 1,
+                    "8": 1,
+                    "2": 1,
+                    "15": 2,
+                    "11": 2,
+                    "24": 2,
+                    "4": 2,
+                    "19": 1,
+                    "12": 1
+                },
+                "repeated_differences": {
+                    "15": 2,
+                    "11": 2,
+                    "24": 2,
+                    "4": 2
+                }
+            },
+            "consecutive_pairs": {
+                "pair_count": 15,
+                "unique_pair_count": 15,
+                "repeated_pair_types": 0,
+                "duplicate_pair_occurrences": 0,
+                "pair_counts": {
+                    "10->14": 1,
+                    "14->3": 1,
+                    "3->13": 1,
+                    "13->8": 1,
+                    "8->2": 1,
+                    "2->15": 1,
+                    "15->11": 1,
+                    "11->24": 1,
+                    "24->15": 1,
+                    "15->4": 1,
+                    "4->24": 1,
+                    "24->19": 1,
+                    "19->4": 1,
+                    "4->11": 1,
+                    "11->12": 1
+                },
+                "repeated_pairs": {}
+            }
+        }
+    },
+    "randomization_tests": {
+        "red": {
+            "trials": 10000,
+            "random_seed": 20261130,
+            "observed_duplicate_differences": 0,
+            "mean_shuffled_duplicate_differences": 1.21,
+            "minimum_shuffled_duplicate_differences": 0,
+            "maximum_shuffled_duplicate_differences": 5,
+            "difference_matches_or_below": 2284,
+            "difference_lower_tail_fraction": 0.22847715228477153,
+            "difference_matches_or_above": 10000,
+            "difference_upper_tail_fraction": 1.0,
+            "observed_duplicate_difference_pairs": 0,
+            "mean_shuffled_duplicate_difference_pairs": 0.0343,
+            "minimum_shuffled_duplicate_difference_pairs": 0,
+            "maximum_shuffled_duplicate_difference_pairs": 2,
+            "pair_matches_or_below": 9664,
+            "pair_lower_tail_fraction": 0.9664033596640336,
+            "pair_matches_or_above": 10000,
+            "pair_upper_tail_fraction": 1.0
+        },
+        "black": {
+            "trials": 10000,
+            "random_seed": 20261131,
+            "observed_duplicate_differences": 1,
+            "mean_shuffled_duplicate_differences": 0.3381,
+            "minimum_shuffled_duplicate_differences": 0,
+            "maximum_shuffled_duplicate_differences": 2,
+            "difference_matches_or_below": 9716,
+            "difference_lower_tail_fraction": 0.9716028397160283,
+            "difference_matches_or_above": 3097,
+            "difference_upper_tail_fraction": 0.3097690230976902,
+            "observed_duplicate_difference_pairs": 0,
+            "mean_shuffled_duplicate_difference_pairs": 0.0,
+            "minimum_shuffled_duplicate_difference_pairs": 0,
+            "maximum_shuffled_duplicate_difference_pairs": 0,
+            "pair_matches_or_below": 10000,
+            "pair_lower_tail_fraction": 1.0,
+            "pair_matches_or_above": 10000,
+            "pair_upper_tail_fraction": 1.0
+        },
+        "combined": {
+            "trials": 10000,
+            "random_seed": 20261132,
+            "observed_duplicate_differences": 4,
+            "mean_shuffled_duplicate_differences": 3.5018,
+            "minimum_shuffled_duplicate_differences": 0,
+            "maximum_shuffled_duplicate_differences": 8,
+            "difference_matches_or_below": 7806,
+            "difference_lower_tail_fraction": 0.7806219378062194,
+            "difference_matches_or_above": 4952,
+            "difference_upper_tail_fraction": 0.49525047495250474,
+            "observed_duplicate_difference_pairs": 0,
+            "mean_shuffled_duplicate_difference_pairs": 0.1229,
+            "minimum_shuffled_duplicate_difference_pairs": 0,
+            "maximum_shuffled_duplicate_difference_pairs": 4,
+            "pair_matches_or_below": 8868,
+            "pair_lower_tail_fraction": 0.8868113188681132,
+            "pair_matches_or_above": 10000,
+            "pair_upper_tail_fraction": 1.0
+        }
+    },
+    "validation": {
+        "Alphabet contains 29 symbols": true,
+        "Ten known red symbols": true,
+        "Seven known black symbols": true,
+        "Seventeen combined known symbols": true,
+        "Unknown symbol excluded": true,
+        "Red has nine modular differences": true,
+        "Black has six modular differences": true,
+        "Combined has sixteen modular differences": true,
+        "All modular differences are between 0 and 28": true,
+        "All three randomization tests completed": true,
+        "All empirical tail fractions are valid": true
+    },
+    "limitations": [
+        "Only 17 known symbols are available.",
+        "The transcription remains provisional.",
+        "The first red symbol is excluded.",
+        "The red and black sections are short.",
+        "The combined sequence includes the red-black boundary.",
+        "Randomization preserves symbol frequencies but changes positions.",
+        "Modular differences are exploratory mathematical features.",
+        "No historical cipher relationship or plaintext is established."
+    ]
+}

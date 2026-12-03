@@ -1,0 +1,14 @@
+.idea/
+__pycache__/
+.venv/
+venv/
+env/
+*.py[cod]
+*.pyo
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+ENOCH29_SOURCE/
+research_sources/

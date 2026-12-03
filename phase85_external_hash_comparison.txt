@@ -1,0 +1,18 @@
+=================================================================
+PHASE 85 — RESULTS
+=================================================================
+Reference hashes loaded: 75
+Local files scanned: 260
+Exact matches: 1
+Errors: 0
+
+MATCHES:
+ENOCH29_SOURCE/Liber Primus/liberprimus_0.jpg == 17.jpg
+
+A match proves byte-for-byte identity with the listed reference,
+not authorship or dark-web provenance.
+
+JSON report: phase85_external_hash_comparison.json
+Text report: phase85_external_hash_comparison.txt
+
+PHASE 85 COMPLETE

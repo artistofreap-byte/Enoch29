@@ -1,0 +1,153 @@
+{
+    "project": "ENOCH-29",
+    "phase": 51,
+    "researcher": "Tiffany J. Mathias Bowman",
+    "created_utc": "2026-12-01T00:28:34.668434+00:00",
+    "source_files": [
+        "phase41_review_data.json",
+        "phase50_symbol_decisions.json"
+    ],
+    "decisions": [
+        {
+            "symbol_id": "RED_SYMBOL_02",
+            "section": "RED",
+            "position": 2,
+            "original_observation": "N",
+            "second_visual_review": "H",
+            "provisional_label": "H",
+            "decision": "USER APPROVED",
+            "verification_status": "NOT INDEPENDENTLY VERIFIED",
+            "original_observations_preserved": true,
+            "notes": "User selected H as the provisional label. Both earlier observations are retained."
+        },
+        {
+            "symbol_id": "RED_SYMBOL_03",
+            "section": "RED",
+            "position": 3,
+            "original_observation": "M",
+            "second_visual_review": "E",
+            "provisional_label": "E",
+            "decision": "USER APPROVED",
+            "verification_status": "NOT INDEPENDENTLY VERIFIED",
+            "original_observations_preserved": true,
+            "notes": "User selected E as the provisional label. Both earlier observations are retained."
+        },
+        {
+            "symbol_id": "RED_SYMBOL_04",
+            "section": "RED",
+            "position": 4,
+            "original_observation": "F",
+            "second_visual_review": "O",
+            "provisional_label": "O",
+            "decision": "USER APPROVED",
+            "verification_status": "NOT INDEPENDENTLY VERIFIED",
+            "original_observations_preserved": true,
+            "notes": "User selected O as the provisional label. Both earlier observations are retained."
+        },
+        {
+            "symbol_id": "RED_SYMBOL_05",
+            "section": "RED",
+            "position": 5,
+            "original_observation": "X",
+            "second_visual_review": "G",
+            "provisional_label": "G",
+            "decision": "USER APPROVED",
+            "verification_status": "NOT INDEPENDENTLY VERIFIED",
+            "original_observations_preserved": true,
+            "notes": "User selected G as the provisional label. Both earlier observations are retained."
+        },
+        {
+            "symbol_id": "RED_SYMBOL_06",
+            "section": "RED",
+            "position": 6,
+            "original_observation": "F",
+            "second_visual_review": "M",
+            "provisional_label": "M",
+            "decision": "USER APPROVED",
+            "verification_status": "NOT INDEPENDENTLY VERIFIED",
+            "original_observations_preserved": true,
+            "notes": "User selected M as the provisional label. Both earlier observations are retained."
+        },
+        {
+            "symbol_id": "RED_SYMBOL_07",
+            "section": "RED",
+            "position": 7,
+            "original_observation": "Z",
+            "second_visual_review": "IA/IO",
+            "provisional_label": "IA/IO",
+            "decision": "USER APPROVED",
+            "verification_status": "NOT INDEPENDENTLY VERIFIED",
+            "original_observations_preserved": true,
+            "notes": "User selected IA/IO as the provisional label. Both earlier observations are retained. IA/IO remains an unresolved transcription variant."
+        },
+        {
+            "symbol_id": "RED_SYMBOL_08",
+            "section": "RED",
+            "position": 8,
+            "original_observation": "N",
+            "second_visual_review": "F",
+            "provisional_label": "F",
+            "decision": "USER APPROVED",
+            "verification_status": "NOT INDEPENDENTLY VERIFIED",
+            "original_observations_preserved": true,
+            "notes": "User selected F as the provisional label. Both earlier observations are retained."
+        },
+        {
+            "symbol_id": "RED_SYMBOL_09",
+            "section": "RED",
+            "position": 9,
+            "original_observation": "M",
+            "second_visual_review": "S/Z",
+            "provisional_label": "S/Z",
+            "decision": "USER APPROVED",
+            "verification_status": "NOT INDEPENDENTLY VERIFIED",
+            "original_observations_preserved": true,
+            "notes": "User selected S/Z as the provisional label. Both earlier observations are retained. S/Z remains an unresolved transcription variant."
+        },
+        {
+            "symbol_id": "RED_SYMBOL_10",
+            "section": "RED",
+            "position": 10,
+            "original_observation": "X",
+            "second_visual_review": "Y",
+            "provisional_label": "Y",
+            "decision": "USER APPROVED",
+            "verification_status": "NOT INDEPENDENTLY VERIFIED",
+            "original_observations_preserved": true,
+            "notes": "User selected Y as the provisional label. Both earlier observations are retained."
+        },
+        {
+            "symbol_id": "RED_SYMBOL_11",
+            "section": "RED",
+            "position": 11,
+            "original_observation": "H",
+            "second_visual_review": "NG/ING",
+            "provisional_label": "NG/ING",
+            "decision": "USER APPROVED",
+            "verification_status": "NOT INDEPENDENTLY VERIFIED",
+            "original_observations_preserved": true,
+            "notes": "User selected NG/ING as the provisional label. Both earlier observations are retained. NG/ING remains a transcription variant pending independent verification."
+        }
+    ],
+    "summary": {
+        "cumulative_decisions": 10,
+        "new_decisions_this_phase": 1,
+        "red_symbol_2": "H",
+        "red_symbol_3": "E",
+        "red_symbol_4": "O",
+        "red_symbol_5": "G",
+        "red_symbol_6": "M",
+        "red_symbol_7": "IA/IO",
+        "red_symbol_8": "F",
+        "red_symbol_9": "S/Z",
+        "red_symbol_10": "Y",
+        "red_symbol_11": "NG/ING",
+        "red_positions_reviewed": 10,
+        "red_positions_pending_decision": 0,
+        "remaining_phase41_records": 7,
+        "automatic_corrections": 0
+    },
+    "original_observations_preserved": true,
+    "translation_status": "NOT ATTEMPTED",
+    "decryption_status": "NOT TESTED"
+}

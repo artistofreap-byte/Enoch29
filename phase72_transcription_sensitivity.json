@@ -1,0 +1,882 @@
+{
+    "phase": 72,
+    "title": "Independent Transcription Sensitivity Analysis",
+    "created_utc": "2026-12-01T01:33:35.402339+00:00",
+    "source_file": "phase60_master_transcription.json",
+    "source_file_sha256": "fc83935f9af7c77b0456651d4047f1aff77b61f259271f164a05416223817b4d",
+    "alphabet_modulus": 29,
+    "randomization_trials": 10000,
+    "random_seed": 20261130,
+    "primary_red_labels": [
+        "[UNKNOWN]",
+        "H",
+        "E",
+        "O",
+        "G",
+        "M",
+        "IA/IO",
+        "F",
+        "S/Z",
+        "Y",
+        "NG/ING"
+    ],
+    "primary_black_labels": [
+        "W",
+        "J",
+        "G",
+        "AE",
+        "F",
+        "J",
+        "OE"
+    ],
+    "red_numeric_values": [
+        null,
+        8,
+        18,
+        3,
+        6,
+        19,
+        null,
+        0,
+        null,
+        26,
+        null
+    ],
+    "black_numeric_values": [
+        7,
+        11,
+        6,
+        25,
+        0,
+        11,
+        23
+    ],
+    "sequence_results": {
+        "red": {
+            "1": {
+                "lag": 1,
+                "valid_pairs": 4,
+                "modular_differences": [
+                    10,
+                    14,
+                    3,
+                    13
+                ],
+                "circular_resultant": 0.6311751200635072
+            },
+            "2": {
+                "lag": 2,
+                "valid_pairs": 5,
+                "modular_differences": [
+                    24,
+                    17,
+                    16,
+                    10,
+                    26
+                ],
+                "circular_resultant": 0.3714946874978295
+            },
+            "3": {
+                "lag": 3,
+                "valid_pairs": 3,
+                "modular_differences": [
+                    27,
+                    1,
+                    23
+                ],
+                "circular_resultant": 0.8161724026852943
+            },
+            "4": {
+                "lag": 4,
+                "valid_pairs": 3,
+                "modular_differences": [
+                    11,
+                    26,
+                    7
+                ],
+                "circular_resultant": 0.36272464679456423
+            },
+            "5": {
+                "lag": 5,
+                "valid_pairs": 2,
+                "modular_differences": [
+                    11,
+                    20
+                ],
+                "circular_resultant": 0.5611870653623823
+            },
+            "6": {
+                "lag": 6,
+                "valid_pairs": 2,
+                "modular_differences": [
+                    21,
+                    23
+                ],
+                "circular_resultant": 0.9766205557100867
+            },
+            "7": {
+                "lag": 7,
+                "valid_pairs": 1,
+                "modular_differences": [
+                    8
+                ],
+                "circular_resultant": 1.0
+            },
+            "8": {
+                "lag": 8,
+                "valid_pairs": 1,
+                "modular_differences": [
+                    18
+                ],
+                "circular_resultant": 1.0
+            }
+        },
+        "black": {
+            "1": {
+                "lag": 1,
+                "valid_pairs": 6,
+                "modular_differences": [
+                    4,
+                    24,
+                    19,
+                    4,
+                    11,
+                    12
+                ],
+                "circular_resultant": 0.18089855354880469
+            },
+            "2": {
+                "lag": 2,
+                "valid_pairs": 5,
+                "modular_differences": [
+                    28,
+                    14,
+                    23,
+                    15,
+                    23
+                ],
+                "circular_resultant": 0.4388900550240023
+            },
+            "3": {
+                "lag": 3,
+                "valid_pairs": 4,
+                "modular_differences": [
+                    18,
+                    18,
+                    5,
+                    27
+                ],
+                "circular_resultant": 0.2287346321449771
+            },
+            "4": {
+                "lag": 4,
+                "valid_pairs": 3,
+                "modular_differences": [
+                    22,
+                    0,
+                    17
+                ],
+                "circular_resultant": 0.508961944248098
+            },
+            "5": {
+                "lag": 5,
+                "valid_pairs": 2,
+                "modular_differences": [
+                    4,
+                    12
+                ],
+                "circular_resultant": 0.6473862847818277
+            },
+            "6": {
+                "lag": 6,
+                "valid_pairs": 1,
+                "modular_differences": [
+                    16
+                ],
+                "circular_resultant": 1.0
+            },
+            "7": {
+                "lag": 7,
+                "valid_pairs": 0,
+                "modular_differences": [],
+                "circular_resultant": null
+            },
+            "8": {
+                "lag": 8,
+                "valid_pairs": 0,
+                "modular_differences": [],
+                "circular_resultant": null
+            }
+        },
+        "combined": {
+            "1": {
+                "lag": 1,
+                "valid_pairs": 10,
+                "modular_differences": [
+                    10,
+                    14,
+                    3,
+                    13,
+                    4,
+                    24,
+                    19,
+                    4,
+                    11,
+                    12
+                ],
+                "circular_resultant": 0.35544124664141175
+            },
+            "2": {
+                "lag": 2,
+                "valid_pairs": 11,
+                "modular_differences": [
+                    24,
+                    17,
+                    16,
+                    10,
+                    26,
+                    10,
+                    28,
+                    14,
+                    23,
+                    15,
+                    23
+                ],
+                "circular_resultant": 0.32106045971721536
+            },
+            "3": {
+                "lag": 3,
+                "valid_pairs": 8,
+                "modular_differences": [
+                    27,
+                    1,
+                    23,
+                    14,
+                    18,
+                    18,
+                    5,
+                    27
+                ],
+                "circular_resultant": 0.28115534686497434
+            },
+            "4": {
+                "lag": 4,
+                "valid_pairs": 8,
+                "modular_differences": [
+                    11,
+                    26,
+                    7,
+                    7,
+                    9,
+                    22,
+                    0,
+                    17
+                ],
+                "circular_resultant": 0.1868114638261509
+            },
+            "5": {
+                "lag": 5,
+                "valid_pairs": 6,
+                "modular_differences": [
+                    11,
+                    20,
+                    11,
+                    28,
+                    4,
+                    12
+                ],
+                "circular_resultant": 0.3068916180611914
+            },
+            "6": {
+                "lag": 6,
+                "valid_pairs": 6,
+                "modular_differences": [
+                    21,
+                    23,
+                    17,
+                    6,
+                    3,
+                    16
+                ],
+                "circular_resultant": 0.22872212003448822
+            },
+            "7": {
+                "lag": 7,
+                "valid_pairs": 5,
+                "modular_differences": [
+                    8,
+                    1,
+                    21,
+                    25,
+                    14
+                ],
+                "circular_resultant": 0.10707145852576556
+            },
+            "8": {
+                "lag": 8,
+                "valid_pairs": 6,
+                "modular_differences": [
+                    18,
+                    4,
+                    5,
+                    16,
+                    0,
+                    26
+                ],
+                "circular_resultant": 0.20644869649920772
+            }
+        }
+    },
+    "sensitivity_conditions": {
+        "primary_all_unresolved_excluded": {
+            "sequence_length": 18,
+            "known_symbols": 14,
+            "unresolved_positions": [
+                1,
+                7,
+                9,
+                11
+            ],
+            "lag_analysis": {
+                "1": {
+                    "lag": 1,
+                    "valid_pairs": 10,
+                    "modular_differences": [
+                        10,
+                        14,
+                        3,
+                        13,
+                        4,
+                        24,
+                        19,
+                        4,
+                        11,
+                        12
+                    ],
+                    "circular_resultant": 0.35544124664141175
+                },
+                "2": {
+                    "lag": 2,
+                    "valid_pairs": 11,
+                    "modular_differences": [
+                        24,
+                        17,
+                        16,
+                        10,
+                        26,
+                        10,
+                        28,
+                        14,
+                        23,
+                        15,
+                        23
+                    ],
+                    "circular_resultant": 0.32106045971721536
+                },
+                "3": {
+                    "lag": 3,
+                    "valid_pairs": 8,
+                    "modular_differences": [
+                        27,
+                        1,
+                        23,
+                        14,
+                        18,
+                        18,
+                        5,
+                        27
+                    ],
+                    "circular_resultant": 0.28115534686497434
+                },
+                "4": {
+                    "lag": 4,
+                    "valid_pairs": 8,
+                    "modular_differences": [
+                        11,
+                        26,
+                        7,
+                        7,
+                        9,
+                        22,
+                        0,
+                        17
+                    ],
+                    "circular_resultant": 0.1868114638261509
+                },
+                "5": {
+                    "lag": 5,
+                    "valid_pairs": 6,
+                    "modular_differences": [
+                        11,
+                        20,
+                        11,
+                        28,
+                        4,
+                        12
+                    ],
+                    "circular_resultant": 0.3068916180611914
+                },
+                "6": {
+                    "lag": 6,
+                    "valid_pairs": 6,
+                    "modular_differences": [
+                        21,
+                        23,
+                        17,
+                        6,
+                        3,
+                        16
+                    ],
+                    "circular_resultant": 0.22872212003448822
+                },
+                "7": {
+                    "lag": 7,
+                    "valid_pairs": 5,
+                    "modular_differences": [
+                        8,
+                        1,
+                        21,
+                        25,
+                        14
+                    ],
+                    "circular_resultant": 0.10707145852576556
+                },
+                "8": {
+                    "lag": 8,
+                    "valid_pairs": 6,
+                    "modular_differences": [
+                        18,
+                        4,
+                        5,
+                        16,
+                        0,
+                        26
+                    ],
+                    "circular_resultant": 0.20644869649920772
+                }
+            }
+        },
+        "exclude_IA_IO_only": {
+            "sequence_length": 18,
+            "known_symbols": 14,
+            "unresolved_positions": [
+                1,
+                7,
+                9,
+                11
+            ],
+            "lag_analysis": {
+                "1": {
+                    "lag": 1,
+                    "valid_pairs": 10,
+                    "modular_differences": [
+                        10,
+                        14,
+                        3,
+                        13,
+                        4,
+                        24,
+                        19,
+                        4,
+                        11,
+                        12
+                    ],
+                    "circular_resultant": 0.35544124664141175
+                },
+                "2": {
+                    "lag": 2,
+                    "valid_pairs": 11,
+                    "modular_differences": [
+                        24,
+                        17,
+                        16,
+                        10,
+                        26,
+                        10,
+                        28,
+                        14,
+                        23,
+                        15,
+                        23
+                    ],
+                    "circular_resultant": 0.32106045971721536
+                },
+                "3": {
+                    "lag": 3,
+                    "valid_pairs": 8,
+                    "modular_differences": [
+                        27,
+                        1,
+                        23,
+                        14,
+                        18,
+                        18,
+                        5,
+                        27
+                    ],
+                    "circular_resultant": 0.28115534686497434
+                },
+                "4": {
+                    "lag": 4,
+                    "valid_pairs": 8,
+                    "modular_differences": [
+                        11,
+                        26,
+                        7,
+                        7,
+                        9,
+                        22,
+                        0,
+                        17
+                    ],
+                    "circular_resultant": 0.1868114638261509
+                },
+                "5": {
+                    "lag": 5,
+                    "valid_pairs": 6,
+                    "modular_differences": [
+                        11,
+                        20,
+                        11,
+                        28,
+                        4,
+                        12
+                    ],
+                    "circular_resultant": 0.3068916180611914
+                },
+                "6": {
+                    "lag": 6,
+                    "valid_pairs": 6,
+                    "modular_differences": [
+                        21,
+                        23,
+                        17,
+                        6,
+                        3,
+                        16
+                    ],
+                    "circular_resultant": 0.22872212003448822
+                },
+                "7": {
+                    "lag": 7,
+                    "valid_pairs": 5,
+                    "modular_differences": [
+                        8,
+                        1,
+                        21,
+                        25,
+                        14
+                    ],
+                    "circular_resultant": 0.10707145852576556
+                },
+                "8": {
+                    "lag": 8,
+                    "valid_pairs": 6,
+                    "modular_differences": [
+                        18,
+                        4,
+                        5,
+                        16,
+                        0,
+                        26
+                    ],
+                    "circular_resultant": 0.20644869649920772
+                }
+            }
+        },
+        "exclude_S_Z_only": {
+            "sequence_length": 18,
+            "known_symbols": 14,
+            "unresolved_positions": [
+                1,
+                7,
+                9,
+                11
+            ],
+            "lag_analysis": {
+                "1": {
+                    "lag": 1,
+                    "valid_pairs": 10,
+                    "modular_differences": [
+                        10,
+                        14,
+                        3,
+                        13,
+                        4,
+                        24,
+                        19,
+                        4,
+                        11,
+                        12
+                    ],
+                    "circular_resultant": 0.35544124664141175
+                },
+                "2": {
+                    "lag": 2,
+                    "valid_pairs": 11,
+                    "modular_differences": [
+                        24,
+                        17,
+                        16,
+                        10,
+                        26,
+                        10,
+                        28,
+                        14,
+                        23,
+                        15,
+                        23
+                    ],
+                    "circular_resultant": 0.32106045971721536
+                },
+                "3": {
+                    "lag": 3,
+                    "valid_pairs": 8,
+                    "modular_differences": [
+                        27,
+                        1,
+                        23,
+                        14,
+                        18,
+                        18,
+                        5,
+                        27
+                    ],
+                    "circular_resultant": 0.28115534686497434
+                },
+                "4": {
+                    "lag": 4,
+                    "valid_pairs": 8,
+                    "modular_differences": [
+                        11,
+                        26,
+                        7,
+                        7,
+                        9,
+                        22,
+                        0,
+                        17
+                    ],
+                    "circular_resultant": 0.1868114638261509
+                },
+                "5": {
+                    "lag": 5,
+                    "valid_pairs": 6,
+                    "modular_differences": [
+                        11,
+                        20,
+                        11,
+                        28,
+                        4,
+                        12
+                    ],
+                    "circular_resultant": 0.3068916180611914
+                },
+                "6": {
+                    "lag": 6,
+                    "valid_pairs": 6,
+                    "modular_differences": [
+                        21,
+                        23,
+                        17,
+                        6,
+                        3,
+                        16
+                    ],
+                    "circular_resultant": 0.22872212003448822
+                },
+                "7": {
+                    "lag": 7,
+                    "valid_pairs": 5,
+                    "modular_differences": [
+                        8,
+                        1,
+                        21,
+                        25,
+                        14
+                    ],
+                    "circular_resultant": 0.10707145852576556
+                },
+                "8": {
+                    "lag": 8,
+                    "valid_pairs": 6,
+                    "modular_differences": [
+                        18,
+                        4,
+                        5,
+                        16,
+                        0,
+                        26
+                    ],
+                    "circular_resultant": 0.20644869649920772
+                }
+            }
+        },
+        "exclude_NG_ING_only": {
+            "sequence_length": 18,
+            "known_symbols": 14,
+            "unresolved_positions": [
+                1,
+                7,
+                9,
+                11
+            ],
+            "lag_analysis": {
+                "1": {
+                    "lag": 1,
+                    "valid_pairs": 10,
+                    "modular_differences": [
+                        10,
+                        14,
+                        3,
+                        13,
+                        4,
+                        24,
+                        19,
+                        4,
+                        11,
+                        12
+                    ],
+                    "circular_resultant": 0.35544124664141175
+                },
+                "2": {
+                    "lag": 2,
+                    "valid_pairs": 11,
+                    "modular_differences": [
+                        24,
+                        17,
+                        16,
+                        10,
+                        26,
+                        10,
+                        28,
+                        14,
+                        23,
+                        15,
+                        23
+                    ],
+                    "circular_resultant": 0.32106045971721536
+                },
+                "3": {
+                    "lag": 3,
+                    "valid_pairs": 8,
+                    "modular_differences": [
+                        27,
+                        1,
+                        23,
+                        14,
+                        18,
+                        18,
+                        5,
+                        27
+                    ],
+                    "circular_resultant": 0.28115534686497434
+                },
+                "4": {
+                    "lag": 4,
+                    "valid_pairs": 8,
+                    "modular_differences": [
+                        11,
+                        26,
+                        7,
+                        7,
+                        9,
+                        22,
+                        0,
+                        17
+                    ],
+                    "circular_resultant": 0.1868114638261509
+                },
+                "5": {
+                    "lag": 5,
+                    "valid_pairs": 6,
+                    "modular_differences": [
+                        11,
+                        20,
+                        11,
+                        28,
+                        4,
+                        12
+                    ],
+                    "circular_resultant": 0.3068916180611914
+                },
+                "6": {
+                    "lag": 6,
+                    "valid_pairs": 6,
+                    "modular_differences": [
+                        21,
+                        23,
+                        17,
+                        6,
+                        3,
+                        16
+                    ],
+                    "circular_resultant": 0.22872212003448822
+                },
+                "7": {
+                    "lag": 7,
+                    "valid_pairs": 5,
+                    "modular_differences": [
+                        8,
+                        1,
+                        21,
+                        25,
+                        14
+                    ],
+                    "circular_resultant": 0.10707145852576556
+                },
+                "8": {
+                    "lag": 8,
+                    "valid_pairs": 6,
+                    "modular_differences": [
+                        18,
+                        4,
+                        5,
+                        16,
+                        0,
+                        26
+                    ],
+                    "circular_resultant": 0.20644869649920772
+                }
+            }
+        }
+    },
+    "red_randomization_test": {
+        "trials": 10000,
+        "random_seed": 20261130,
+        "lag3_observed": 0.8161724026852943,
+        "lag3_random_mean": 0.5400047564039336,
+        "lag3_exceedances": 1832,
+        "lag3_plus_one_fraction": 0.1832816718328167,
+        "maximum_observed": 1.0,
+        "maximum_random_mean": 1.0,
+        "maximum_exceedances": 9275,
+        "maximum_plus_one_fraction": 0.9275072492750724
+    },
+    "validation": {
+        "checks": {
+            "phase60_master_file_exists": true,
+            "red_has_11_positions": true,
+            "black_has_7_positions": true,
+            "combined_has_18_positions": true,
+            "red_unknown_and_ambiguous_positions_preserved": true,
+            "black_has_no_unresolved_positions": true,
+            "all_values_within_modulus": true,
+            "eight_lags_tested": true,
+            "four_sensitivity_conditions_created": true,
+            "randomization_trials_completed": true,
+            "source_file_hash_recorded": true
+        },
+        "passed": 11,
+        "total": 11,
+        "all_passed": true
+    },
+    "interpretation": {
+        "ambiguous_symbols_were_not_assigned_new_values": true,
+        "original_positions_were_preserved": true,
+        "master_transcription_was_not_modified": true,
+        "historical_authenticity_established": false,
+        "cipher_solution_established": false,
+        "note": "This phase tests numerical sensitivity to unresolved transcription positions. It does not authenticate the image, establish a historical cipher, or decode plaintext."
+    }
+}

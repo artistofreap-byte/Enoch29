@@ -1,0 +1,385 @@
+{
+    "project": "ENOCH-29",
+    "phase": 20,
+    "calendar_days": 364,
+    "modulus": 29,
+    "seed": [
+        3,
+        5
+    ],
+    "pair_period": 14,
+    "complete_cycles": 26,
+    "remaining_days": 0,
+    "calendar_remainder_mod_29": 16,
+    "unique_values": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8,
+        13,
+        21,
+        26,
+        28
+    ],
+    "frequency_distribution": {
+        "0": 26,
+        "1": 78,
+        "2": 52,
+        "3": 26,
+        "5": 52,
+        "8": 26,
+        "13": 26,
+        "21": 26,
+        "26": 26,
+        "28": 26
+    },
+    "quarters": [
+        {
+            "quarter": 1,
+            "days": 91,
+            "unique_values": 10,
+            "sum": 777,
+            "average": 8.5385
+        },
+        {
+            "quarter": 2,
+            "days": 91,
+            "unique_values": 10,
+            "sum": 731,
+            "average": 8.033
+        },
+        {
+            "quarter": 3,
+            "days": 91,
+            "unique_values": 10,
+            "sum": 777,
+            "average": 8.5385
+        },
+        {
+            "quarter": 4,
+            "days": 91,
+            "unique_values": 10,
+            "sum": 731,
+            "average": 8.033
+        }
+    ],
+    "offset_analysis": [
+        {
+            "offset": 0,
+            "days": 364,
+            "unique_values": 10,
+            "frequency_distribution": {
+                "0": 26,
+                "1": 78,
+                "2": 52,
+                "3": 26,
+                "5": 52,
+                "8": 26,
+                "13": 26,
+                "21": 26,
+                "26": 26,
+                "28": 26
+            },
+            "first_14_values": [
+                3,
+                5,
+                8,
+                13,
+                21,
+                5,
+                26,
+                2,
+                28,
+                1,
+                0,
+                1,
+                1,
+                2
+            ],
+            "quarters": [
+                {
+                    "quarter": 1,
+                    "days": 91,
+                    "unique_values": 10,
+                    "sum": 777,
+                    "average": 8.5385
+                },
+                {
+                    "quarter": 2,
+                    "days": 91,
+                    "unique_values": 10,
+                    "sum": 731,
+                    "average": 8.033
+                },
+                {
+                    "quarter": 3,
+                    "days": 91,
+                    "unique_values": 10,
+                    "sum": 777,
+                    "average": 8.5385
+                },
+                {
+                    "quarter": 4,
+                    "days": 91,
+                    "unique_values": 10,
+                    "sum": 731,
+                    "average": 8.033
+                }
+            ]
+        },
+        {
+            "offset": 1,
+            "days": 364,
+            "unique_values": 10,
+            "frequency_distribution": {
+                "0": 26,
+                "1": 78,
+                "2": 52,
+                "3": 26,
+                "5": 52,
+                "8": 26,
+                "13": 26,
+                "21": 26,
+                "26": 26,
+                "28": 26
+            },
+            "first_14_values": [
+                5,
+                8,
+                13,
+                21,
+                5,
+                26,
+                2,
+                28,
+                1,
+                0,
+                1,
+                1,
+                2,
+                3
+            ],
+            "quarters": [
+                {
+                    "quarter": 1,
+                    "days": 91,
+                    "unique_values": 10,
+                    "sum": 776,
+                    "average": 8.5275
+                },
+                {
+                    "quarter": 2,
+                    "days": 91,
+                    "unique_values": 10,
+                    "sum": 732,
+                    "average": 8.044
+                },
+                {
+                    "quarter": 3,
+                    "days": 91,
+                    "unique_values": 10,
+                    "sum": 776,
+                    "average": 8.5275
+                },
+                {
+                    "quarter": 4,
+                    "days": 91,
+                    "unique_values": 10,
+                    "sum": 732,
+                    "average": 8.044
+                }
+            ]
+        },
+        {
+            "offset": 14,
+            "days": 364,
+            "unique_values": 10,
+            "frequency_distribution": {
+                "0": 26,
+                "1": 78,
+                "2": 52,
+                "3": 26,
+                "5": 52,
+                "8": 26,
+                "13": 26,
+                "21": 26,
+                "26": 26,
+                "28": 26
+            },
+            "first_14_values": [
+                3,
+                5,
+                8,
+                13,
+                21,
+                5,
+                26,
+                2,
+                28,
+                1,
+                0,
+                1,
+                1,
+                2
+            ],
+            "quarters": [
+                {
+                    "quarter": 1,
+                    "days": 91,
+                    "unique_values": 10,
+                    "sum": 777,
+                    "average": 8.5385
+                },
+                {
+                    "quarter": 2,
+                    "days": 91,
+                    "unique_values": 10,
+                    "sum": 731,
+                    "average": 8.033
+                },
+                {
+                    "quarter": 3,
+                    "days": 91,
+                    "unique_values": 10,
+                    "sum": 777,
+                    "average": 8.5385
+                },
+                {
+                    "quarter": 4,
+                    "days": 91,
+                    "unique_values": 10,
+                    "sum": 731,
+                    "average": 8.033
+                }
+            ]
+        },
+        {
+            "offset": 16,
+            "days": 364,
+            "unique_values": 10,
+            "frequency_distribution": {
+                "0": 26,
+                "1": 78,
+                "2": 52,
+                "3": 26,
+                "5": 52,
+                "8": 26,
+                "13": 26,
+                "21": 26,
+                "26": 26,
+                "28": 26
+            },
+            "first_14_values": [
+                8,
+                13,
+                21,
+                5,
+                26,
+                2,
+                28,
+                1,
+                0,
+                1,
+                1,
+                2,
+                3,
+                5
+            ],
+            "quarters": [
+                {
+                    "quarter": 1,
+                    "days": 91,
+                    "unique_values": 10,
+                    "sum": 799,
+                    "average": 8.7802
+                },
+                {
+                    "quarter": 2,
+                    "days": 91,
+                    "unique_values": 10,
+                    "sum": 709,
+                    "average": 7.7912
+                },
+                {
+                    "quarter": 3,
+                    "days": 91,
+                    "unique_values": 10,
+                    "sum": 799,
+                    "average": 8.7802
+                },
+                {
+                    "quarter": 4,
+                    "days": 91,
+                    "unique_values": 10,
+                    "sum": 709,
+                    "average": 7.7912
+                }
+            ]
+        },
+        {
+            "offset": 28,
+            "days": 364,
+            "unique_values": 10,
+            "frequency_distribution": {
+                "0": 26,
+                "1": 78,
+                "2": 52,
+                "3": 26,
+                "5": 52,
+                "8": 26,
+                "13": 26,
+                "21": 26,
+                "26": 26,
+                "28": 26
+            },
+            "first_14_values": [
+                3,
+                5,
+                8,
+                13,
+                21,
+                5,
+                26,
+                2,
+                28,
+                1,
+                0,
+                1,
+                1,
+                2
+            ],
+            "quarters": [
+                {
+                    "quarter": 1,
+                    "days": 91,
+                    "unique_values": 10,
+                    "sum": 777,
+                    "average": 8.5385
+                },
+                {
+                    "quarter": 2,
+                    "days": 91,
+                    "unique_values": 10,
+                    "sum": 731,
+                    "average": 8.033
+                },
+                {
+                    "quarter": 3,
+                    "days": 91,
+                    "unique_values": 10,
+                    "sum": 777,
+                    "average": 8.5385
+                },
+                {
+                    "quarter": 4,
+                    "days": 91,
+                    "unique_values": 10,
+                    "sum": 731,
+                    "average": 8.033
+                }
+            ]
+        }
+    ]
+}

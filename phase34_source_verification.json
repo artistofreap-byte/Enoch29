@@ -1,0 +1,20 @@
+{
+    "project": "ENOCH-29",
+    "phase": 34,
+    "researcher": "Tiffany J. Mathias Bowman",
+    "source_verification": {
+        "url": "https://i.imgur.com/m4ZdcTq.jpeg",
+        "filename": "liberprimus_0.jpeg",
+        "format": "JPEG",
+        "content_type": "image/jpeg",
+        "http_status": 200,
+        "file_size_bytes": 928671,
+        "width_pixels": null,
+        "height_pixels": null,
+        "sha256": "65014db2e059ad9a16c1896d64446482ee6d9499480c082ba44a895d83ff815c",
+        "local_copy": "C:\\Users\\Owner\\PycharmProjects\\PythonProject4\\research_sources\\liberprimus_0.jpeg",
+        "downloaded_utc": "2026-11-30T22:59:51.573018+00:00"
+    },
+    "source_authenticity": "Not independently established",
+    "historical_connection_verified": false
+}

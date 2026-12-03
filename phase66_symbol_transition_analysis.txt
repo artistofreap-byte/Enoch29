@@ -1,0 +1,122 @@
+ENOCH-29 — PHASE 66
+SYMBOL TRANSITION & SEQUENCE STRUCTURE ANALYSIS
+======================================================================
+Known red symbols: 10
+Known black symbols: 7
+Combined known symbols: 17
+
+=================================================================
+RED TRANSITIONS
+=================================================================
+Transition count: 9
+Unique transitions: 9
+Repeated pair types: 0
+Duplicate occurrences: 0
+F -> S : 1
+O -> G : 1
+G -> M : 1
+H -> E : 1
+S -> Y : 1
+E -> O : 1
+M -> IA : 1
+Y -> NG : 1
+IA -> F : 1
+
+=================================================================
+BLACK TRANSITIONS
+=================================================================
+Transition count: 6
+Unique transitions: 6
+Repeated pair types: 0
+Duplicate occurrences: 0
+F -> J : 1
+G -> AE : 1
+W -> J : 1
+J -> G : 1
+J -> OE : 1
+AE -> F : 1
+
+=================================================================
+COMBINED TRANSITIONS
+=================================================================
+Transition count: 16
+Unique transitions: 16
+Repeated pair types: 0
+Duplicate occurrences: 0
+F -> J : 1
+F -> S : 1
+O -> G : 1
+G -> M : 1
+G -> AE : 1
+W -> J : 1
+H -> E : 1
+J -> G : 1
+J -> OE : 1
+S -> Y : 1
+E -> O : 1
+M -> IA : 1
+NG -> W : 1
+AE -> F : 1
+Y -> NG : 1
+IA -> F : 1
+
+RANDOMIZATION TESTS
+
+RED
+trials: 10000
+random_seed: 20261130
+observed_duplicate_occurrences: 0
+mean_shuffled_duplicate_occurrences: 0.0
+minimum_shuffled_duplicate_occurrences: 0
+maximum_shuffled_duplicate_occurrences: 0
+duplicate_matches_or_exceeds: 10000
+duplicate_plus_one_tail_fraction: 1.0
+observed_repeated_pair_count: 0
+mean_shuffled_repeated_pair_count: 0.0
+repeated_pair_matches_or_exceeds: 10000
+repeated_pair_plus_one_tail_fraction: 1.0
+
+BLACK
+trials: 10000
+random_seed: 20261131
+observed_duplicate_occurrences: 0
+mean_shuffled_duplicate_occurrences: 0.0
+minimum_shuffled_duplicate_occurrences: 0
+maximum_shuffled_duplicate_occurrences: 0
+duplicate_matches_or_exceeds: 10000
+duplicate_plus_one_tail_fraction: 1.0
+observed_repeated_pair_count: 0
+mean_shuffled_repeated_pair_count: 0.0
+repeated_pair_matches_or_exceeds: 10000
+repeated_pair_plus_one_tail_fraction: 1.0
+
+COMBINED
+trials: 10000
+random_seed: 20261132
+observed_duplicate_occurrences: 0
+mean_shuffled_duplicate_occurrences: 0.0459
+minimum_shuffled_duplicate_occurrences: 0
+maximum_shuffled_duplicate_occurrences: 2
+duplicate_matches_or_exceeds: 10000
+duplicate_plus_one_tail_fraction: 1.0
+observed_repeated_pair_count: 0
+mean_shuffled_repeated_pair_count: 0.0459
+repeated_pair_matches_or_exceeds: 10000
+repeated_pair_plus_one_tail_fraction: 1.0
+
+VALIDATION
+PASS: Alphabet contains 29 symbols
+PASS: Ten known red symbols
+PASS: Seven known black symbols
+PASS: Seventeen combined known symbols
+PASS: Unknown symbol excluded
+PASS: Red transition count equals 9
+PASS: Black transition count equals 6
+PASS: Combined transition count equals 16
+PASS: Combined transitions include the red-black boundary
+PASS: All three shuffle tests completed
+PASS: Randomization results contain valid tail fractions
+
+INTERPRETATION
+Exploratory sequence analysis only.
+No plaintext or historical cipher relationship established.

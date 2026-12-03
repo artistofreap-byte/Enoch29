@@ -1,0 +1,98 @@
+=================================================================
+ENOCH-29 — PHASE 38
+TRANSCRIPTION COMPARISON REPORT
+=================================================================
+
+Original Phase 36 vs Phase 37 — RED
+-----------------------------------------------------------------
+First sequence: 11 symbols
+Second sequence: 11 symbols
+
+Position 01: I vs [UNKNOWN] | DISAGREEMENT
+Position 02: N vs H | DISAGREEMENT
+Position 03: M vs E | DISAGREEMENT
+Position 04: F vs O | DISAGREEMENT
+Position 05: X vs G | DISAGREEMENT
+Position 06: F vs M | DISAGREEMENT
+Position 07: Z vs IA/IO | DISAGREEMENT
+Position 08: N vs F | DISAGREEMENT
+Position 09: M vs S/Z | DISAGREEMENT
+Position 10: X vs Y | DISAGREEMENT
+Position 11: H vs NG/ING | DISAGREEMENT
+
+Matches: 0
+Disagreements: 11
+Missing entries: 0
+
+Original Phase 36 vs Phase 37 — BLACK
+-----------------------------------------------------------------
+First sequence: 7 symbols
+Second sequence: 7 symbols
+
+Position 01: P vs W | DISAGREEMENT
+Position 02: I vs J | DISAGREEMENT
+Position 03: X vs G | DISAGREEMENT
+Position 04: F vs AE | DISAGREEMENT
+Position 05: E vs F | DISAGREEMENT
+Position 06: I vs J | DISAGREEMENT
+Position 07: R vs OE | DISAGREEMENT
+
+Matches: 0
+Disagreements: 7
+Missing entries: 0
+
+Phase 36 Review Pass 1 vs Phase 37 — RED
+-----------------------------------------------------------------
+First sequence: 11 symbols
+Second sequence: 11 symbols
+
+Position 01: I vs [UNKNOWN] | DISAGREEMENT
+Position 02: H vs H | MATCH
+Position 03: E vs E | MATCH
+Position 04: O vs O | MATCH
+Position 05: G vs G | MATCH
+Position 06: M vs M | MATCH
+Position 07: IA/IO vs IA/IO | MATCH
+Position 08: F vs F | MATCH
+Position 09: S/Z vs S/Z | MATCH
+Position 10: Y vs Y | MATCH
+Position 11: NG/ING vs NG/ING | MATCH
+
+Matches: 10
+Disagreements: 1
+Missing entries: 0
+
+Phase 36 Review Pass 1 vs Phase 37 — BLACK
+-----------------------------------------------------------------
+First sequence: 7 symbols
+Second sequence: 7 symbols
+
+Position 01: W vs W | MATCH
+Position 02: J vs J | MATCH
+Position 03: G vs G | MATCH
+Position 04: AE vs AE | MATCH
+Position 05: F vs F | MATCH
+Position 06: J vs J | MATCH
+Position 07: OE vs OE | MATCH
+
+Matches: 7
+Disagreements: 0
+Missing entries: 0
+
+FINAL SUMMARY
+-----------------------------------------------------------------
+Comparisons performed: 4
+Total matches: 17
+Total disagreements: 19
+Total missing entries: 0
+
+SOURCE FILES MODIFIED: NO
+Correct transcription selected: NO
+Translation: NOT ATTEMPTED
+Decryption: NOT TESTED
+
+A matching label is not proof of visual correctness.
+
+=================================================================
+PHASE 38 COMPLETE
+=================================================================

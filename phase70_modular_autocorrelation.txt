@@ -1,0 +1,189 @@
+ENOCH-29 — PHASE 70
+MODULAR AUTOCORRELATION ANALYSIS
+======================================================================
+Modulus: 29
+Maximum lag: 8
+Randomization trials: 10000
+
+======================================================================
+RED
+======================================================================
+Lag 1: differences=[10, 14, 3, 13, 8, 2, 15, 11, 24]
+  Circular resultant=0.410906
+  Randomized mean resultant=0.315241
+  Resultant upper-tail fraction=0.267773
+  Observed max frequency=1
+  Randomized mean max frequency=1.861300
+  Frequency upper-tail fraction=1.000000
+Lag 2: differences=[24, 17, 16, 21, 10, 17, 26, 6]
+  Circular resultant=0.343943
+  Randomized mean resultant=0.331941
+  Resultant upper-tail fraction=0.435956
+  Observed max frequency=2
+  Randomized mean max frequency=1.736300
+  Frequency upper-tail fraction=0.670433
+Lag 3: differences=[27, 1, 24, 23, 25, 28, 21]
+  Circular resultant=0.818079
+  Randomized mean resultant=0.357869
+  Resultant upper-tail fraction=0.007499
+  Observed max frequency=1
+  Randomized mean max frequency=1.614900
+  Frequency upper-tail fraction=1.000000
+Lag 4: differences=[11, 9, 26, 9, 7, 23]
+  Circular resultant=0.334328
+  Randomized mean resultant=0.381764
+  Resultant upper-tail fraction=0.559944
+  Observed max frequency=2
+  Randomized mean max frequency=1.479200
+  Frequency upper-tail fraction=0.451255
+Lag 5: differences=[19, 11, 12, 20, 2]
+  Circular resultant=0.322428
+  Randomized mean resultant=0.414688
+  Resultant upper-tail fraction=0.629937
+  Observed max frequency=1
+  Randomized mean max frequency=1.332700
+  Frequency upper-tail fraction=1.000000
+Lag 6: differences=[21, 26, 23, 15]
+  Circular resultant=0.666317
+  Randomized mean resultant=0.455575
+  Resultant upper-tail fraction=0.189481
+  Observed max frequency=1
+  Randomized mean max frequency=1.209000
+  Frequency upper-tail fraction=1.000000
+Lag 7: differences=[7, 8, 18]
+  Circular resultant=0.514120
+  Randomized mean resultant=0.534035
+  Resultant upper-tail fraction=0.466153
+  Observed max frequency=1
+  Randomized mean max frequency=1.109300
+  Frequency upper-tail fraction=1.000000
+Lag 8: differences=[18, 3]
+  Circular resultant=0.054139
+  Randomized mean resultant=0.643275
+  Resultant upper-tail fraction=0.987001
+  Observed max frequency=1
+  Randomized mean max frequency=1.037700
+  Frequency upper-tail fraction=1.000000
+======================================================================
+BLACK
+======================================================================
+Lag 1: differences=[4, 24, 19, 4, 11, 12]
+  Circular resultant=0.180899
+  Randomized mean resultant=0.374313
+  Resultant upper-tail fraction=0.850515
+  Observed max frequency=2
+  Randomized mean max frequency=1.308800
+  Frequency upper-tail fraction=0.308869
+Lag 2: differences=[28, 14, 23, 15, 23]
+  Circular resultant=0.438890
+  Randomized mean resultant=0.406652
+  Resultant upper-tail fraction=0.422658
+  Observed max frequency=2
+  Randomized mean max frequency=1.211100
+  Frequency upper-tail fraction=0.211179
+Lag 3: differences=[18, 18, 5, 27]
+  Circular resultant=0.228735
+  Randomized mean resultant=0.467825
+  Resultant upper-tail fraction=0.875612
+  Observed max frequency=2
+  Randomized mean max frequency=1.117800
+  Frequency upper-tail fraction=0.117888
+Lag 4: differences=[22, 0, 17]
+  Circular resultant=0.508962
+  Randomized mean resultant=0.539725
+  Resultant upper-tail fraction=0.550845
+  Observed max frequency=1
+  Randomized mean max frequency=1.058200
+  Frequency upper-tail fraction=1.000000
+Lag 5: differences=[4, 12]
+  Circular resultant=0.647386
+  Randomized mean resultant=0.656860
+  Resultant upper-tail fraction=0.587541
+  Observed max frequency=1
+  Randomized mean max frequency=1.019700
+  Frequency upper-tail fraction=1.000000
+Lag 6: differences=[16]
+  Circular resultant=1.000000
+  Randomized mean resultant=1.000000
+  Resultant upper-tail fraction=0.716828
+  Observed max frequency=1
+  Randomized mean max frequency=1.000000
+  Frequency upper-tail fraction=1.000000
+======================================================================
+COMBINED
+======================================================================
+Lag 1: differences=[10, 14, 3, 13, 8, 2, 15, 11, 24, 15, 4, 24, 19, 4, 11, 12]
+  Circular resultant=0.329888
+  Randomized mean resultant=0.230211
+  Resultant upper-tail fraction=0.194781
+  Observed max frequency=2
+  Randomized mean max frequency=2.461300
+  Frequency upper-tail fraction=0.992301
+Lag 2: differences=[24, 17, 16, 21, 10, 17, 26, 6, 10, 19, 28, 14, 23, 15, 23]
+  Circular resultant=0.361212
+  Randomized mean resultant=0.238190
+  Resultant upper-tail fraction=0.160784
+  Observed max frequency=2
+  Randomized mean max frequency=2.389300
+  Frequency upper-tail fraction=0.988401
+Lag 3: differences=[27, 1, 24, 23, 25, 28, 21, 21, 14, 14, 18, 18, 5, 27]
+  Circular resultant=0.428074
+  Randomized mean resultant=0.246386
+  Resultant upper-tail fraction=0.086691
+  Observed max frequency=2
+  Randomized mean max frequency=2.306500
+  Frequency upper-tail fraction=0.977402
+Lag 4: differences=[11, 9, 26, 9, 7, 23, 7, 25, 9, 4, 22, 0, 17]
+  Circular resultant=0.194474
+  Randomized mean resultant=0.253559
+  Resultant upper-tail fraction=0.639736
+  Observed max frequency=3
+  Randomized mean max frequency=2.222600
+  Frequency upper-tail fraction=0.241176
+Lag 5: differences=[19, 11, 12, 20, 2, 9, 11, 20, 28, 8, 4, 12]
+  Circular resultant=0.298934
+  Randomized mean resultant=0.262589
+  Resultant upper-tail fraction=0.372563
+  Observed max frequency=2
+  Randomized mean max frequency=2.137900
+  Frequency upper-tail fraction=0.923408
+Lag 6: differences=[21, 26, 23, 15, 17, 13, 6, 10, 3, 19, 16]
+  Circular resultant=0.301818
+  Randomized mean resultant=0.272682
+  Resultant upper-tail fraction=0.387961
+  Observed max frequency=1
+  Randomized mean max frequency=2.041800
+  Frequency upper-tail fraction=1.000000
+Lag 7: differences=[7, 8, 18, 1, 21, 8, 25, 14, 14, 2]
+  Circular resultant=0.151642
+  Randomized mean resultant=0.287107
+  Resultant upper-tail fraction=0.806119
+  Observed max frequency=2
+  Randomized mean max frequency=1.951700
+  Frequency upper-tail fraction=0.831817
+Lag 8: differences=[18, 3, 4, 5, 16, 27, 0, 25, 26]
+  Circular resultant=0.403355
+  Randomized mean resultant=0.302176
+  Resultant upper-tail fraction=0.244276
+  Observed max frequency=1
+  Randomized mean max frequency=1.831200
+  Frequency upper-tail fraction=1.000000
+
+VALIDATION
+PASS: Alphabet modulus is 29
+PASS: Red contains 10 known symbols
+PASS: Black contains 7 symbols
+PASS: Combined contains 17 symbols
+PASS: Unknown red symbol excluded
+PASS: Red has 8 lag results
+PASS: Black has 6 lag results
+PASS: Combined has 8 lag results
+PASS: All modular differences are between 0 and 28
+PASS: All randomized tests completed
+PASS: All circular resultants are between 0 and 1
+PASS: All empirical tail fractions are valid
+
+INTERPRETATION
+This phase measures concentration of modular differences.
+Results are exploratory and depend on the provisional transcription.
+No plaintext or historical cipher relationship is established.

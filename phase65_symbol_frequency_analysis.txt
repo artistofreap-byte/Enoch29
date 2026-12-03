@@ -1,0 +1,50 @@
+ENOCH-29 — PHASE 65
+SYMBOL FREQUENCY & STATISTICAL BASELINE
+======================================================================
+Known symbols: 17
+Unknown symbols: 1
+Unique symbols: 14
+Observed IC: 0.022058823529411766
+Uniform reference IC: 0.034482758620689655
+
+SYMBOL FREQUENCIES
+F: 2 (11.76%)
+O: 1 (5.88%)
+G: 2 (11.76%)
+W: 1 (5.88%)
+H: 1 (5.88%)
+J: 2 (11.76%)
+S: 1 (5.88%)
+E: 1 (5.88%)
+M: 1 (5.88%)
+NG: 1 (5.88%)
+OE: 1 (5.88%)
+AE: 1 (5.88%)
+Y: 1 (5.88%)
+IA: 1 (5.88%)
+
+RED AND BLACK COMPARISON
+Red IC: 0.0
+Black IC: 0.047619047619047616
+
+SHUFFLE TEST
+Trials: 10000
+Mean shuffled IC: 0.022058823529411766
+Observed IC: 0.022058823529411766
+Matches or exceeds: 10000
+Plus-one empirical tail fraction: 1.0
+
+VALIDATION
+PASS: Alphabet contains 29 symbols
+PASS: Original transcription contains 18 positions
+PASS: Exactly one unknown position
+PASS: Seventeen known symbols analyzed
+PASS: All known values are valid alphabet indices
+PASS: Frequency counts total 17
+PASS: Observed IC is valid
+PASS: Shuffle test completed 10000 trials
+PASS: Shuffle comparison produced valid empirical fraction
+
+INTERPRETATION
+Exploratory statistical baseline only.
+No plaintext or historical cipher relationship established.

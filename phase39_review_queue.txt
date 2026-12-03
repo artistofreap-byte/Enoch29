@@ -1,0 +1,210 @@
+=================================================================
+ENOCH-29 — PHASE 39
+DISCREPANCY INVESTIGATION QUEUE
+=================================================================
+
+INVESTIGATION 001
+-----------------------------------------------------------------
+Comparison: Original Phase 36 vs Phase 37 — RED
+Position: 1
+First observation: I
+Second observation: [UNKNOWN]
+Status: REQUIRES INVESTIGATION
+Decision: PENDING
+Verified label: NONE
+
+INVESTIGATION 002
+-----------------------------------------------------------------
+Comparison: Original Phase 36 vs Phase 37 — RED
+Position: 2
+First observation: N
+Second observation: H
+Status: REQUIRES INVESTIGATION
+Decision: PENDING
+Verified label: NONE
+
+INVESTIGATION 003
+-----------------------------------------------------------------
+Comparison: Original Phase 36 vs Phase 37 — RED
+Position: 3
+First observation: M
+Second observation: E
+Status: REQUIRES INVESTIGATION
+Decision: PENDING
+Verified label: NONE
+
+INVESTIGATION 004
+-----------------------------------------------------------------
+Comparison: Original Phase 36 vs Phase 37 — RED
+Position: 4
+First observation: F
+Second observation: O
+Status: REQUIRES INVESTIGATION
+Decision: PENDING
+Verified label: NONE
+
+INVESTIGATION 005
+-----------------------------------------------------------------
+Comparison: Original Phase 36 vs Phase 37 — RED
+Position: 5
+First observation: X
+Second observation: G
+Status: REQUIRES INVESTIGATION
+Decision: PENDING
+Verified label: NONE
+
+INVESTIGATION 006
+-----------------------------------------------------------------
+Comparison: Original Phase 36 vs Phase 37 — RED
+Position: 6
+First observation: F
+Second observation: M
+Status: REQUIRES INVESTIGATION
+Decision: PENDING
+Verified label: NONE
+
+INVESTIGATION 007
+-----------------------------------------------------------------
+Comparison: Original Phase 36 vs Phase 37 — RED
+Position: 7
+First observation: Z
+Second observation: IA/IO
+Status: REQUIRES INVESTIGATION
+Decision: PENDING
+Verified label: NONE
+
+INVESTIGATION 008
+-----------------------------------------------------------------
+Comparison: Original Phase 36 vs Phase 37 — RED
+Position: 8
+First observation: N
+Second observation: F
+Status: REQUIRES INVESTIGATION
+Decision: PENDING
+Verified label: NONE
+
+INVESTIGATION 009
+-----------------------------------------------------------------
+Comparison: Original Phase 36 vs Phase 37 — RED
+Position: 9
+First observation: M
+Second observation: S/Z
+Status: REQUIRES INVESTIGATION
+Decision: PENDING
+Verified label: NONE
+
+INVESTIGATION 010
+-----------------------------------------------------------------
+Comparison: Original Phase 36 vs Phase 37 — RED
+Position: 10
+First observation: X
+Second observation: Y
+Status: REQUIRES INVESTIGATION
+Decision: PENDING
+Verified label: NONE
+
+INVESTIGATION 011
+-----------------------------------------------------------------
+Comparison: Original Phase 36 vs Phase 37 — RED
+Position: 11
+First observation: H
+Second observation: NG/ING
+Status: REQUIRES INVESTIGATION
+Decision: PENDING
+Verified label: NONE
+
+INVESTIGATION 012
+-----------------------------------------------------------------
+Comparison: Original Phase 36 vs Phase 37 — BLACK
+Position: 1
+First observation: P
+Second observation: W
+Status: REQUIRES INVESTIGATION
+Decision: PENDING
+Verified label: NONE
+
+INVESTIGATION 013
+-----------------------------------------------------------------
+Comparison: Original Phase 36 vs Phase 37 — BLACK
+Position: 2
+First observation: I
+Second observation: J
+Status: REQUIRES INVESTIGATION
+Decision: PENDING
+Verified label: NONE
+
+INVESTIGATION 014
+-----------------------------------------------------------------
+Comparison: Original Phase 36 vs Phase 37 — BLACK
+Position: 3
+First observation: X
+Second observation: G
+Status: REQUIRES INVESTIGATION
+Decision: PENDING
+Verified label: NONE
+
+INVESTIGATION 015
+-----------------------------------------------------------------
+Comparison: Original Phase 36 vs Phase 37 — BLACK
+Position: 4
+First observation: F
+Second observation: AE
+Status: REQUIRES INVESTIGATION
+Decision: PENDING
+Verified label: NONE
+
+INVESTIGATION 016
+-----------------------------------------------------------------
+Comparison: Original Phase 36 vs Phase 37 — BLACK
+Position: 5
+First observation: E
+Second observation: F
+Status: REQUIRES INVESTIGATION
+Decision: PENDING
+Verified label: NONE
+
+INVESTIGATION 017
+-----------------------------------------------------------------
+Comparison: Original Phase 36 vs Phase 37 — BLACK
+Position: 6
+First observation: I
+Second observation: J
+Status: REQUIRES INVESTIGATION
+Decision: PENDING
+Verified label: NONE
+
+INVESTIGATION 018
+-----------------------------------------------------------------
+Comparison: Original Phase 36 vs Phase 37 — BLACK
+Position: 7
+First observation: R
+Second observation: OE
+Status: REQUIRES INVESTIGATION
+Decision: PENDING
+Verified label: NONE
+
+INVESTIGATION 019
+-----------------------------------------------------------------
+Comparison: Phase 36 Review Pass 1 vs Phase 37 — RED
+Position: 1
+First observation: I
+Second observation: [UNKNOWN]
+Status: REQUIRES INVESTIGATION
+Decision: PENDING
+Verified label: NONE
+
+=================================================================
+SUMMARY
+=================================================================
+Total discrepancies: 19
+Red comparisons: 12
+Black comparisons: 7
+Unresolved: 19
+Resolved: 0
+
+Automatic corrections: NONE
+Translation: NOT ATTEMPTED
+Decryption: NOT TESTED
+
+PHASE 39 COMPLETE
+=================================================================

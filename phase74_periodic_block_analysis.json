@@ -1,0 +1,1032 @@
+{
+    "phase": 74,
+    "title": "Periodic Structure and Block-Size Analysis",
+    "created_utc": "2026-12-01T01:42:05.646373+00:00",
+    "source_file": "phase60_master_transcription.json",
+    "source_sha256": "fc83935f9af7c77b0456651d4047f1aff77b61f259271f164a05416223817b4d",
+    "alphabet_modulus": 29,
+    "transcription": {
+        "red": [
+            "[UNKNOWN]",
+            "H",
+            "E",
+            "O",
+            "G",
+            "M",
+            "IA/IO",
+            "F",
+            "S/Z",
+            "Y",
+            "NG/ING"
+        ],
+        "black": [
+            "W",
+            "J",
+            "G",
+            "AE",
+            "F",
+            "J",
+            "OE"
+        ],
+        "known_symbols_analyzed": [
+            "H",
+            "E",
+            "O",
+            "G",
+            "M",
+            "IA",
+            "F",
+            "S",
+            "Y",
+            "NG",
+            "W",
+            "J",
+            "G",
+            "AE",
+            "F",
+            "J",
+            "OE"
+        ],
+        "numerical_values": [
+            8,
+            18,
+            3,
+            6,
+            19,
+            27,
+            0,
+            15,
+            26,
+            21,
+            7,
+            11,
+            6,
+            25,
+            0,
+            11,
+            23
+        ],
+        "normalization": {
+            "IA/IO": "IA",
+            "S/Z": "S",
+            "NG/ING": "NG"
+        }
+    },
+    "block_sizes_tested": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+    ],
+    "block_analysis": {
+        "2": {
+            "block_size": 2,
+            "row_count": 9,
+            "rows": [
+                [
+                    "H",
+                    "E"
+                ],
+                [
+                    "O",
+                    "G"
+                ],
+                [
+                    "M",
+                    "IA"
+                ],
+                [
+                    "F",
+                    "S"
+                ],
+                [
+                    "Y",
+                    "NG"
+                ],
+                [
+                    "W",
+                    "J"
+                ],
+                [
+                    "G",
+                    "AE"
+                ],
+                [
+                    "F",
+                    "J"
+                ],
+                [
+                    "OE"
+                ]
+            ],
+            "columns": [
+                {
+                    "column_number": 1,
+                    "symbols": [
+                        "H",
+                        "O",
+                        "M",
+                        "F",
+                        "Y",
+                        "W",
+                        "G",
+                        "F",
+                        "OE"
+                    ],
+                    "length": 9,
+                    "unique_symbols": 8,
+                    "symbol_counts": {
+                        "H": 1,
+                        "O": 1,
+                        "M": 1,
+                        "F": 2,
+                        "Y": 1,
+                        "W": 1,
+                        "G": 1,
+                        "OE": 1
+                    },
+                    "index_of_coincidence": 0.027777777777777776
+                },
+                {
+                    "column_number": 2,
+                    "symbols": [
+                        "E",
+                        "G",
+                        "IA",
+                        "S",
+                        "NG",
+                        "J",
+                        "AE",
+                        "J"
+                    ],
+                    "length": 8,
+                    "unique_symbols": 7,
+                    "symbol_counts": {
+                        "E": 1,
+                        "G": 1,
+                        "IA": 1,
+                        "S": 1,
+                        "NG": 1,
+                        "J": 2,
+                        "AE": 1
+                    },
+                    "index_of_coincidence": 0.03571428571428571
+                }
+            ],
+            "column_ic_mean": 0.031746031746031744
+        },
+        "3": {
+            "block_size": 3,
+            "row_count": 6,
+            "rows": [
+                [
+                    "H",
+                    "E",
+                    "O"
+                ],
+                [
+                    "G",
+                    "M",
+                    "IA"
+                ],
+                [
+                    "F",
+                    "S",
+                    "Y"
+                ],
+                [
+                    "NG",
+                    "W",
+                    "J"
+                ],
+                [
+                    "G",
+                    "AE",
+                    "F"
+                ],
+                [
+                    "J",
+                    "OE"
+                ]
+            ],
+            "columns": [
+                {
+                    "column_number": 1,
+                    "symbols": [
+                        "H",
+                        "G",
+                        "F",
+                        "NG",
+                        "G",
+                        "J"
+                    ],
+                    "length": 6,
+                    "unique_symbols": 5,
+                    "symbol_counts": {
+                        "H": 1,
+                        "G": 2,
+                        "F": 1,
+                        "NG": 1,
+                        "J": 1
+                    },
+                    "index_of_coincidence": 0.06666666666666667
+                },
+                {
+                    "column_number": 2,
+                    "symbols": [
+                        "E",
+                        "M",
+                        "S",
+                        "W",
+                        "AE",
+                        "OE"
+                    ],
+                    "length": 6,
+                    "unique_symbols": 6,
+                    "symbol_counts": {
+                        "E": 1,
+                        "M": 1,
+                        "S": 1,
+                        "W": 1,
+                        "AE": 1,
+                        "OE": 1
+                    },
+                    "index_of_coincidence": 0.0
+                },
+                {
+                    "column_number": 3,
+                    "symbols": [
+                        "O",
+                        "IA",
+                        "Y",
+                        "J",
+                        "F"
+                    ],
+                    "length": 5,
+                    "unique_symbols": 5,
+                    "symbol_counts": {
+                        "O": 1,
+                        "IA": 1,
+                        "Y": 1,
+                        "J": 1,
+                        "F": 1
+                    },
+                    "index_of_coincidence": 0.0
+                }
+            ],
+            "column_ic_mean": 0.022222222222222223
+        },
+        "4": {
+            "block_size": 4,
+            "row_count": 5,
+            "rows": [
+                [
+                    "H",
+                    "E",
+                    "O",
+                    "G"
+                ],
+                [
+                    "M",
+                    "IA",
+                    "F",
+                    "S"
+                ],
+                [
+                    "Y",
+                    "NG",
+                    "W",
+                    "J"
+                ],
+                [
+                    "G",
+                    "AE",
+                    "F",
+                    "J"
+                ],
+                [
+                    "OE"
+                ]
+            ],
+            "columns": [
+                {
+                    "column_number": 1,
+                    "symbols": [
+                        "H",
+                        "M",
+                        "Y",
+                        "G",
+                        "OE"
+                    ],
+                    "length": 5,
+                    "unique_symbols": 5,
+                    "symbol_counts": {
+                        "H": 1,
+                        "M": 1,
+                        "Y": 1,
+                        "G": 1,
+                        "OE": 1
+                    },
+                    "index_of_coincidence": 0.0
+                },
+                {
+                    "column_number": 2,
+                    "symbols": [
+                        "E",
+                        "IA",
+                        "NG",
+                        "AE"
+                    ],
+                    "length": 4,
+                    "unique_symbols": 4,
+                    "symbol_counts": {
+                        "E": 1,
+                        "IA": 1,
+                        "NG": 1,
+                        "AE": 1
+                    },
+                    "index_of_coincidence": 0.0
+                },
+                {
+                    "column_number": 3,
+                    "symbols": [
+                        "O",
+                        "F",
+                        "W",
+                        "F"
+                    ],
+                    "length": 4,
+                    "unique_symbols": 3,
+                    "symbol_counts": {
+                        "O": 1,
+                        "F": 2,
+                        "W": 1
+                    },
+                    "index_of_coincidence": 0.16666666666666666
+                },
+                {
+                    "column_number": 4,
+                    "symbols": [
+                        "G",
+                        "S",
+                        "J",
+                        "J"
+                    ],
+                    "length": 4,
+                    "unique_symbols": 3,
+                    "symbol_counts": {
+                        "G": 1,
+                        "S": 1,
+                        "J": 2
+                    },
+                    "index_of_coincidence": 0.16666666666666666
+                }
+            ],
+            "column_ic_mean": 0.08333333333333333
+        },
+        "5": {
+            "block_size": 5,
+            "row_count": 4,
+            "rows": [
+                [
+                    "H",
+                    "E",
+                    "O",
+                    "G",
+                    "M"
+                ],
+                [
+                    "IA",
+                    "F",
+                    "S",
+                    "Y",
+                    "NG"
+                ],
+                [
+                    "W",
+                    "J",
+                    "G",
+                    "AE",
+                    "F"
+                ],
+                [
+                    "J",
+                    "OE"
+                ]
+            ],
+            "columns": [
+                {
+                    "column_number": 1,
+                    "symbols": [
+                        "H",
+                        "IA",
+                        "W",
+                        "J"
+                    ],
+                    "length": 4,
+                    "unique_symbols": 4,
+                    "symbol_counts": {
+                        "H": 1,
+                        "IA": 1,
+                        "W": 1,
+                        "J": 1
+                    },
+                    "index_of_coincidence": 0.0
+                },
+                {
+                    "column_number": 2,
+                    "symbols": [
+                        "E",
+                        "F",
+                        "J",
+                        "OE"
+                    ],
+                    "length": 4,
+                    "unique_symbols": 4,
+                    "symbol_counts": {
+                        "E": 1,
+                        "F": 1,
+                        "J": 1,
+                        "OE": 1
+                    },
+                    "index_of_coincidence": 0.0
+                },
+                {
+                    "column_number": 3,
+                    "symbols": [
+                        "O",
+                        "S",
+                        "G"
+                    ],
+                    "length": 3,
+                    "unique_symbols": 3,
+                    "symbol_counts": {
+                        "O": 1,
+                        "S": 1,
+                        "G": 1
+                    },
+                    "index_of_coincidence": 0.0
+                },
+                {
+                    "column_number": 4,
+                    "symbols": [
+                        "G",
+                        "Y",
+                        "AE"
+                    ],
+                    "length": 3,
+                    "unique_symbols": 3,
+                    "symbol_counts": {
+                        "G": 1,
+                        "Y": 1,
+                        "AE": 1
+                    },
+                    "index_of_coincidence": 0.0
+                },
+                {
+                    "column_number": 5,
+                    "symbols": [
+                        "M",
+                        "NG",
+                        "F"
+                    ],
+                    "length": 3,
+                    "unique_symbols": 3,
+                    "symbol_counts": {
+                        "M": 1,
+                        "NG": 1,
+                        "F": 1
+                    },
+                    "index_of_coincidence": 0.0
+                }
+            ],
+            "column_ic_mean": 0.0
+        },
+        "6": {
+            "block_size": 6,
+            "row_count": 3,
+            "rows": [
+                [
+                    "H",
+                    "E",
+                    "O",
+                    "G",
+                    "M",
+                    "IA"
+                ],
+                [
+                    "F",
+                    "S",
+                    "Y",
+                    "NG",
+                    "W",
+                    "J"
+                ],
+                [
+                    "G",
+                    "AE",
+                    "F",
+                    "J",
+                    "OE"
+                ]
+            ],
+            "columns": [
+                {
+                    "column_number": 1,
+                    "symbols": [
+                        "H",
+                        "F",
+                        "G"
+                    ],
+                    "length": 3,
+                    "unique_symbols": 3,
+                    "symbol_counts": {
+                        "H": 1,
+                        "F": 1,
+                        "G": 1
+                    },
+                    "index_of_coincidence": 0.0
+                },
+                {
+                    "column_number": 2,
+                    "symbols": [
+                        "E",
+                        "S",
+                        "AE"
+                    ],
+                    "length": 3,
+                    "unique_symbols": 3,
+                    "symbol_counts": {
+                        "E": 1,
+                        "S": 1,
+                        "AE": 1
+                    },
+                    "index_of_coincidence": 0.0
+                },
+                {
+                    "column_number": 3,
+                    "symbols": [
+                        "O",
+                        "Y",
+                        "F"
+                    ],
+                    "length": 3,
+                    "unique_symbols": 3,
+                    "symbol_counts": {
+                        "O": 1,
+                        "Y": 1,
+                        "F": 1
+                    },
+                    "index_of_coincidence": 0.0
+                },
+                {
+                    "column_number": 4,
+                    "symbols": [
+                        "G",
+                        "NG",
+                        "J"
+                    ],
+                    "length": 3,
+                    "unique_symbols": 3,
+                    "symbol_counts": {
+                        "G": 1,
+                        "NG": 1,
+                        "J": 1
+                    },
+                    "index_of_coincidence": 0.0
+                },
+                {
+                    "column_number": 5,
+                    "symbols": [
+                        "M",
+                        "W",
+                        "OE"
+                    ],
+                    "length": 3,
+                    "unique_symbols": 3,
+                    "symbol_counts": {
+                        "M": 1,
+                        "W": 1,
+                        "OE": 1
+                    },
+                    "index_of_coincidence": 0.0
+                },
+                {
+                    "column_number": 6,
+                    "symbols": [
+                        "IA",
+                        "J"
+                    ],
+                    "length": 2,
+                    "unique_symbols": 2,
+                    "symbol_counts": {
+                        "IA": 1,
+                        "J": 1
+                    },
+                    "index_of_coincidence": 0.0
+                }
+            ],
+            "column_ic_mean": 0.0
+        },
+        "7": {
+            "block_size": 7,
+            "row_count": 3,
+            "rows": [
+                [
+                    "H",
+                    "E",
+                    "O",
+                    "G",
+                    "M",
+                    "IA",
+                    "F"
+                ],
+                [
+                    "S",
+                    "Y",
+                    "NG",
+                    "W",
+                    "J",
+                    "G",
+                    "AE"
+                ],
+                [
+                    "F",
+                    "J",
+                    "OE"
+                ]
+            ],
+            "columns": [
+                {
+                    "column_number": 1,
+                    "symbols": [
+                        "H",
+                        "S",
+                        "F"
+                    ],
+                    "length": 3,
+                    "unique_symbols": 3,
+                    "symbol_counts": {
+                        "H": 1,
+                        "S": 1,
+                        "F": 1
+                    },
+                    "index_of_coincidence": 0.0
+                },
+                {
+                    "column_number": 2,
+                    "symbols": [
+                        "E",
+                        "Y",
+                        "J"
+                    ],
+                    "length": 3,
+                    "unique_symbols": 3,
+                    "symbol_counts": {
+                        "E": 1,
+                        "Y": 1,
+                        "J": 1
+                    },
+                    "index_of_coincidence": 0.0
+                },
+                {
+                    "column_number": 3,
+                    "symbols": [
+                        "O",
+                        "NG",
+                        "OE"
+                    ],
+                    "length": 3,
+                    "unique_symbols": 3,
+                    "symbol_counts": {
+                        "O": 1,
+                        "NG": 1,
+                        "OE": 1
+                    },
+                    "index_of_coincidence": 0.0
+                },
+                {
+                    "column_number": 4,
+                    "symbols": [
+                        "G",
+                        "W"
+                    ],
+                    "length": 2,
+                    "unique_symbols": 2,
+                    "symbol_counts": {
+                        "G": 1,
+                        "W": 1
+                    },
+                    "index_of_coincidence": 0.0
+                },
+                {
+                    "column_number": 5,
+                    "symbols": [
+                        "M",
+                        "J"
+                    ],
+                    "length": 2,
+                    "unique_symbols": 2,
+                    "symbol_counts": {
+                        "M": 1,
+                        "J": 1
+                    },
+                    "index_of_coincidence": 0.0
+                },
+                {
+                    "column_number": 6,
+                    "symbols": [
+                        "IA",
+                        "G"
+                    ],
+                    "length": 2,
+                    "unique_symbols": 2,
+                    "symbol_counts": {
+                        "IA": 1,
+                        "G": 1
+                    },
+                    "index_of_coincidence": 0.0
+                },
+                {
+                    "column_number": 7,
+                    "symbols": [
+                        "F",
+                        "AE"
+                    ],
+                    "length": 2,
+                    "unique_symbols": 2,
+                    "symbol_counts": {
+                        "F": 1,
+                        "AE": 1
+                    },
+                    "index_of_coincidence": 0.0
+                }
+            ],
+            "column_ic_mean": 0.0
+        },
+        "8": {
+            "block_size": 8,
+            "row_count": 3,
+            "rows": [
+                [
+                    "H",
+                    "E",
+                    "O",
+                    "G",
+                    "M",
+                    "IA",
+                    "F",
+                    "S"
+                ],
+                [
+                    "Y",
+                    "NG",
+                    "W",
+                    "J",
+                    "G",
+                    "AE",
+                    "F",
+                    "J"
+                ],
+                [
+                    "OE"
+                ]
+            ],
+            "columns": [
+                {
+                    "column_number": 1,
+                    "symbols": [
+                        "H",
+                        "Y",
+                        "OE"
+                    ],
+                    "length": 3,
+                    "unique_symbols": 3,
+                    "symbol_counts": {
+                        "H": 1,
+                        "Y": 1,
+                        "OE": 1
+                    },
+                    "index_of_coincidence": 0.0
+                },
+                {
+                    "column_number": 2,
+                    "symbols": [
+                        "E",
+                        "NG"
+                    ],
+                    "length": 2,
+                    "unique_symbols": 2,
+                    "symbol_counts": {
+                        "E": 1,
+                        "NG": 1
+                    },
+                    "index_of_coincidence": 0.0
+                },
+                {
+                    "column_number": 3,
+                    "symbols": [
+                        "O",
+                        "W"
+                    ],
+                    "length": 2,
+                    "unique_symbols": 2,
+                    "symbol_counts": {
+                        "O": 1,
+                        "W": 1
+                    },
+                    "index_of_coincidence": 0.0
+                },
+                {
+                    "column_number": 4,
+                    "symbols": [
+                        "G",
+                        "J"
+                    ],
+                    "length": 2,
+                    "unique_symbols": 2,
+                    "symbol_counts": {
+                        "G": 1,
+                        "J": 1
+                    },
+                    "index_of_coincidence": 0.0
+                },
+                {
+                    "column_number": 5,
+                    "symbols": [
+                        "M",
+                        "G"
+                    ],
+                    "length": 2,
+                    "unique_symbols": 2,
+                    "symbol_counts": {
+                        "M": 1,
+                        "G": 1
+                    },
+                    "index_of_coincidence": 0.0
+                },
+                {
+                    "column_number": 6,
+                    "symbols": [
+                        "IA",
+                        "AE"
+                    ],
+                    "length": 2,
+                    "unique_symbols": 2,
+                    "symbol_counts": {
+                        "IA": 1,
+                        "AE": 1
+                    },
+                    "index_of_coincidence": 0.0
+                },
+                {
+                    "column_number": 7,
+                    "symbols": [
+                        "F",
+                        "F"
+                    ],
+                    "length": 2,
+                    "unique_symbols": 1,
+                    "symbol_counts": {
+                        "F": 2
+                    },
+                    "index_of_coincidence": 1.0
+                },
+                {
+                    "column_number": 8,
+                    "symbols": [
+                        "S",
+                        "J"
+                    ],
+                    "length": 2,
+                    "unique_symbols": 2,
+                    "symbol_counts": {
+                        "S": 1,
+                        "J": 1
+                    },
+                    "index_of_coincidence": 0.0
+                }
+            ],
+            "column_ic_mean": 0.125
+        }
+    },
+    "periodicity": {
+        "lags_tested": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+        ],
+        "results": {
+            "2": {
+                "lag": 2,
+                "comparisons": 15,
+                "matches": 0,
+                "match_fraction": 0.0
+            },
+            "3": {
+                "lag": 3,
+                "comparisons": 14,
+                "matches": 0,
+                "match_fraction": 0.0
+            },
+            "4": {
+                "lag": 4,
+                "comparisons": 13,
+                "matches": 1,
+                "match_fraction": 0.07692307692307693
+            },
+            "5": {
+                "lag": 5,
+                "comparisons": 12,
+                "matches": 0,
+                "match_fraction": 0.0
+            },
+            "6": {
+                "lag": 6,
+                "comparisons": 11,
+                "matches": 0,
+                "match_fraction": 0.0
+            },
+            "7": {
+                "lag": 7,
+                "comparisons": 10,
+                "matches": 0,
+                "match_fraction": 0.0
+            },
+            "8": {
+                "lag": 8,
+                "comparisons": 9,
+                "matches": 1,
+                "match_fraction": 0.1111111111111111
+            }
+        }
+    },
+    "randomization": {
+        "trials": 10000,
+        "random_seed": 20261130,
+        "observed_matches_by_lag": {
+            "2": 0,
+            "3": 0,
+            "4": 1,
+            "5": 0,
+            "6": 0,
+            "7": 0,
+            "8": 1
+        },
+        "observed_maximum_matches": 1,
+        "individual_lag_exceedances": {
+            "2": 10000,
+            "3": 10000,
+            "4": 2631,
+            "5": 10000,
+            "6": 10000,
+            "7": 10000,
+            "8": 1815
+        },
+        "maximum_statistic": {
+            "observed": 1,
+            "random_mean": 1.1219,
+            "random_minimum": 0,
+            "random_maximum": 3,
+            "exceedances": 9515,
+            "plus_one_fraction": 0.9515048495150485
+        }
+    },
+    "interpretation": {
+        "transcription_modified": false,
+        "unknown_position_preserved_in_source": true,
+        "symbol_frequencies_preserved_in_randomization": true,
+        "maximum_statistic_corrects_for_tested_lags": true,
+        "cipher_confirmed": false,
+        "plaintext_confirmed": false,
+        "note": "Block layouts and periodic matches are descriptive explorations. The randomization test compares the largest exact-match count across tested lags against shuffled sequences with the same symbol frequencies. This does not prove or disprove a cipher."
+    },
+    "validation": {
+        "checks": {
+            "phase60_source_exists": true,
+            "red_has_11_recorded_positions": true,
+            "black_has_7_recorded_positions": true,
+            "unknown_symbol_preserved_in_source": true,
+            "combined_known_symbols_equal_17": true,
+            "numerical_values_within_modulus": true,
+            "seven_block_sizes_analyzed": true,
+            "seven_periodic_lags_analyzed": true,
+            "randomization_completed": true,
+            "all_block_layouts_preserve_symbol_count": true,
+            "source_hash_recorded": true,
+            "randomization_trial_count_correct": true,
+            "observed_lag_keys_are_integers": true,
+            "randomized_comparisons_completed": true
+        },
+        "passed": 14,
+        "total": 14,
+        "all_passed": true
+    }
+}

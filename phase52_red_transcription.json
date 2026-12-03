@@ -1,0 +1,125 @@
+{
+    "project": "ENOCH-29",
+    "phase": 52,
+    "researcher": "Tiffany J. Mathias Bowman",
+    "created_utc": "2026-12-01T00:29:55.260521+00:00",
+    "source_files": [
+        "phase40_decision_register.json",
+        "phase51_symbol_decisions.json"
+    ],
+    "section": "RED",
+    "symbol_count": 11,
+    "symbols": [
+        {
+            "position": 1,
+            "original_observation": "I",
+            "second_visual_review": "[UNKNOWN]",
+            "provisional_label": "[UNKNOWN]",
+            "decision": "PROVISIONAL LABEL RECORDED",
+            "verification_status": "PENDING",
+            "notes": "Unknown retained as provisional label. Original I observation preserved."
+        },
+        {
+            "position": 2,
+            "original_observation": "N",
+            "second_visual_review": "H",
+            "provisional_label": "H",
+            "decision": "USER APPROVED",
+            "verification_status": "NOT INDEPENDENTLY VERIFIED",
+            "notes": "User selected H as the provisional label. Both earlier observations are retained."
+        },
+        {
+            "position": 3,
+            "original_observation": "M",
+            "second_visual_review": "E",
+            "provisional_label": "E",
+            "decision": "USER APPROVED",
+            "verification_status": "NOT INDEPENDENTLY VERIFIED",
+            "notes": "User selected E as the provisional label. Both earlier observations are retained."
+        },
+        {
+            "position": 4,
+            "original_observation": "F",
+            "second_visual_review": "O",
+            "provisional_label": "O",
+            "decision": "USER APPROVED",
+            "verification_status": "NOT INDEPENDENTLY VERIFIED",
+            "notes": "User selected O as the provisional label. Both earlier observations are retained."
+        },
+        {
+            "position": 5,
+            "original_observation": "X",
+            "second_visual_review": "G",
+            "provisional_label": "G",
+            "decision": "USER APPROVED",
+            "verification_status": "NOT INDEPENDENTLY VERIFIED",
+            "notes": "User selected G as the provisional label. Both earlier observations are retained."
+        },
+        {
+            "position": 6,
+            "original_observation": "F",
+            "second_visual_review": "M",
+            "provisional_label": "M",
+            "decision": "USER APPROVED",
+            "verification_status": "NOT INDEPENDENTLY VERIFIED",
+            "notes": "User selected M as the provisional label. Both earlier observations are retained."
+        },
+        {
+            "position": 7,
+            "original_observation": "Z",
+            "second_visual_review": "IA/IO",
+            "provisional_label": "IA/IO",
+            "decision": "USER APPROVED",
+            "verification_status": "NOT INDEPENDENTLY VERIFIED",
+            "notes": "User selected IA/IO as the provisional label. Both earlier observations are retained. IA/IO remains an unresolved transcription variant."
+        },
+        {
+            "position": 8,
+            "original_observation": "N",
+            "second_visual_review": "F",
+            "provisional_label": "F",
+            "decision": "USER APPROVED",
+            "verification_status": "NOT INDEPENDENTLY VERIFIED",
+            "notes": "User selected F as the provisional label. Both earlier observations are retained."
+        },
+        {
+            "position": 9,
+            "original_observation": "M",
+            "second_visual_review": "S/Z",
+            "provisional_label": "S/Z",
+            "decision": "USER APPROVED",
+            "verification_status": "NOT INDEPENDENTLY VERIFIED",
+            "notes": "User selected S/Z as the provisional label. Both earlier observations are retained. S/Z remains an unresolved transcription variant."
+        },
+        {
+            "position": 10,
+            "original_observation": "X",
+            "second_visual_review": "Y",
+            "provisional_label": "Y",
+            "decision": "USER APPROVED",
+            "verification_status": "NOT INDEPENDENTLY VERIFIED",
+            "notes": "User selected Y as the provisional label. Both earlier observations are retained."
+        },
+        {
+            "position": 11,
+            "original_observation": "H",
+            "second_visual_review": "NG/ING",
+            "provisional_label": "NG/ING",
+            "decision": "USER APPROVED",
+            "verification_status": "NOT INDEPENDENTLY VERIFIED",
+            "notes": "User selected NG/ING as the provisional label. Both earlier observations are retained. NG/ING remains a transcription variant pending independent verification."
+        }
+    ],
+    "provisional_transcription": "[UNKNOWN] H E O G M IA/IO F S/Z Y NG/ING",
+    "summary": {
+        "unknown_positions": [
+            1
+        ],
+        "user_approved_positions": 10,
+        "independently_verified_positions": 0,
+        "automatic_corrections": 0
+    },
+    "translation_status": "NOT ATTEMPTED",
+    "decryption_status": "NOT TESTED",
+    "historical_authenticity_status": "NOT ESTABLISHED"
+}

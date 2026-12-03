@@ -1,0 +1,928 @@
+{
+    "phase": 70,
+    "title": "Modular Autocorrelation Analysis",
+    "modulus": 29,
+    "maximum_lag": 8,
+    "randomization_trials": 10000,
+    "base_random_seed": 20261130,
+    "unknown_red_symbols_excluded": 1,
+    "sequences": {
+        "red": [
+            8,
+            18,
+            3,
+            6,
+            19,
+            27,
+            0,
+            15,
+            26,
+            21
+        ],
+        "black": [
+            7,
+            11,
+            6,
+            25,
+            0,
+            11,
+            23
+        ],
+        "combined": [
+            8,
+            18,
+            3,
+            6,
+            19,
+            27,
+            0,
+            15,
+            26,
+            21,
+            7,
+            11,
+            6,
+            25,
+            0,
+            11,
+            23
+        ]
+    },
+    "results": {
+        "red": {
+            "observed": {
+                "1": {
+                    "lag": 1,
+                    "comparison_count": 9,
+                    "modular_differences": [
+                        10,
+                        14,
+                        3,
+                        13,
+                        8,
+                        2,
+                        15,
+                        11,
+                        24
+                    ],
+                    "difference_frequencies": {
+                        "2": 1,
+                        "3": 1,
+                        "8": 1,
+                        "10": 1,
+                        "11": 1,
+                        "13": 1,
+                        "14": 1,
+                        "15": 1,
+                        "24": 1
+                    },
+                    "unique_difference_count": 9,
+                    "maximum_difference_frequency": 1,
+                    "circular_resultant": 0.4109057818646732
+                },
+                "2": {
+                    "lag": 2,
+                    "comparison_count": 8,
+                    "modular_differences": [
+                        24,
+                        17,
+                        16,
+                        21,
+                        10,
+                        17,
+                        26,
+                        6
+                    ],
+                    "difference_frequencies": {
+                        "6": 1,
+                        "10": 1,
+                        "16": 1,
+                        "17": 2,
+                        "21": 1,
+                        "24": 1,
+                        "26": 1
+                    },
+                    "unique_difference_count": 7,
+                    "maximum_difference_frequency": 2,
+                    "circular_resultant": 0.3439425669230352
+                },
+                "3": {
+                    "lag": 3,
+                    "comparison_count": 7,
+                    "modular_differences": [
+                        27,
+                        1,
+                        24,
+                        23,
+                        25,
+                        28,
+                        21
+                    ],
+                    "difference_frequencies": {
+                        "1": 1,
+                        "21": 1,
+                        "23": 1,
+                        "24": 1,
+                        "25": 1,
+                        "27": 1,
+                        "28": 1
+                    },
+                    "unique_difference_count": 7,
+                    "maximum_difference_frequency": 1,
+                    "circular_resultant": 0.8180790761456934
+                },
+                "4": {
+                    "lag": 4,
+                    "comparison_count": 6,
+                    "modular_differences": [
+                        11,
+                        9,
+                        26,
+                        9,
+                        7,
+                        23
+                    ],
+                    "difference_frequencies": {
+                        "7": 1,
+                        "9": 2,
+                        "11": 1,
+                        "23": 1,
+                        "26": 1
+                    },
+                    "unique_difference_count": 5,
+                    "maximum_difference_frequency": 2,
+                    "circular_resultant": 0.334328131619577
+                },
+                "5": {
+                    "lag": 5,
+                    "comparison_count": 5,
+                    "modular_differences": [
+                        19,
+                        11,
+                        12,
+                        20,
+                        2
+                    ],
+                    "difference_frequencies": {
+                        "2": 1,
+                        "11": 1,
+                        "12": 1,
+                        "19": 1,
+                        "20": 1
+                    },
+                    "unique_difference_count": 5,
+                    "maximum_difference_frequency": 1,
+                    "circular_resultant": 0.32242828446240634
+                },
+                "6": {
+                    "lag": 6,
+                    "comparison_count": 4,
+                    "modular_differences": [
+                        21,
+                        26,
+                        23,
+                        15
+                    ],
+                    "difference_frequencies": {
+                        "15": 1,
+                        "21": 1,
+                        "23": 1,
+                        "26": 1
+                    },
+                    "unique_difference_count": 4,
+                    "maximum_difference_frequency": 1,
+                    "circular_resultant": 0.6663170956955962
+                },
+                "7": {
+                    "lag": 7,
+                    "comparison_count": 3,
+                    "modular_differences": [
+                        7,
+                        8,
+                        18
+                    ],
+                    "difference_frequencies": {
+                        "7": 1,
+                        "8": 1,
+                        "18": 1
+                    },
+                    "unique_difference_count": 3,
+                    "maximum_difference_frequency": 1,
+                    "circular_resultant": 0.5141201758397164
+                },
+                "8": {
+                    "lag": 8,
+                    "comparison_count": 2,
+                    "modular_differences": [
+                        18,
+                        3
+                    ],
+                    "difference_frequencies": {
+                        "3": 1,
+                        "18": 1
+                    },
+                    "unique_difference_count": 2,
+                    "maximum_difference_frequency": 1,
+                    "circular_resultant": 0.0541389085854174
+                }
+            },
+            "randomization": {
+                "1": {
+                    "trials": 10000,
+                    "observed_circular_resultant": 0.4109057818646732,
+                    "mean_randomized_circular_resultant": 0.31524064501085075,
+                    "minimum_randomized_circular_resultant": 0.008040232519008724,
+                    "maximum_randomized_circular_resultant": 0.8938155274074993,
+                    "resultant_upper_tail_fraction": 0.26777322267773224,
+                    "observed_maximum_difference_frequency": 1,
+                    "mean_randomized_maximum_difference_frequency": 1.8613,
+                    "minimum_randomized_maximum_difference_frequency": 1,
+                    "maximum_randomized_maximum_difference_frequency": 5,
+                    "frequency_upper_tail_fraction": 1.0
+                },
+                "2": {
+                    "trials": 10000,
+                    "observed_circular_resultant": 0.3439425669230352,
+                    "mean_randomized_circular_resultant": 0.3319409556603784,
+                    "minimum_randomized_circular_resultant": 0.002302875007023278,
+                    "maximum_randomized_circular_resultant": 0.9148898443113521,
+                    "resultant_upper_tail_fraction": 0.43595640435956406,
+                    "observed_maximum_difference_frequency": 2,
+                    "mean_randomized_maximum_difference_frequency": 1.7363,
+                    "minimum_randomized_maximum_difference_frequency": 1,
+                    "maximum_randomized_maximum_difference_frequency": 5,
+                    "frequency_upper_tail_fraction": 0.6704329567043296
+                },
+                "3": {
+                    "trials": 10000,
+                    "observed_circular_resultant": 0.8180790761456934,
+                    "mean_randomized_circular_resultant": 0.3578693748658761,
+                    "minimum_randomized_circular_resultant": 0.0043502980385447376,
+                    "maximum_randomized_circular_resultant": 0.9772153019691885,
+                    "resultant_upper_tail_fraction": 0.007499250074992501,
+                    "observed_maximum_difference_frequency": 1,
+                    "mean_randomized_maximum_difference_frequency": 1.6149,
+                    "minimum_randomized_maximum_difference_frequency": 1,
+                    "maximum_randomized_maximum_difference_frequency": 4,
+                    "frequency_upper_tail_fraction": 1.0
+                },
+                "4": {
+                    "trials": 10000,
+                    "observed_circular_resultant": 0.334328131619577,
+                    "mean_randomized_circular_resultant": 0.3817637630714999,
+                    "minimum_randomized_circular_resultant": 0.002208400625509197,
+                    "maximum_randomized_circular_resultant": 0.9793064051879914,
+                    "resultant_upper_tail_fraction": 0.55994400559944,
+                    "observed_maximum_difference_frequency": 2,
+                    "mean_randomized_maximum_difference_frequency": 1.4792,
+                    "minimum_randomized_maximum_difference_frequency": 1,
+                    "maximum_randomized_maximum_difference_frequency": 4,
+                    "frequency_upper_tail_fraction": 0.45125487451254875
+                },
+                "5": {
+                    "trials": 10000,
+                    "observed_circular_resultant": 0.32242828446240634,
+                    "mean_randomized_circular_resultant": 0.41468819778881216,
+                    "minimum_randomized_circular_resultant": 0.005721119500718413,
+                    "maximum_randomized_circular_resultant": 0.9869092835150528,
+                    "resultant_upper_tail_fraction": 0.6299370062993701,
+                    "observed_maximum_difference_frequency": 1,
+                    "mean_randomized_maximum_difference_frequency": 1.3327,
+                    "minimum_randomized_maximum_difference_frequency": 1,
+                    "maximum_randomized_maximum_difference_frequency": 3,
+                    "frequency_upper_tail_fraction": 1.0
+                },
+                "6": {
+                    "trials": 10000,
+                    "observed_circular_resultant": 0.6663170956955962,
+                    "mean_randomized_circular_resultant": 0.45557483702895896,
+                    "minimum_randomized_circular_resultant": 0.002931021422820177,
+                    "maximum_randomized_circular_resultant": 0.9956067036693167,
+                    "resultant_upper_tail_fraction": 0.18948105189481051,
+                    "observed_maximum_difference_frequency": 1,
+                    "mean_randomized_maximum_difference_frequency": 1.209,
+                    "minimum_randomized_maximum_difference_frequency": 1,
+                    "maximum_randomized_maximum_difference_frequency": 3,
+                    "frequency_upper_tail_fraction": 1.0
+                },
+                "7": {
+                    "trials": 10000,
+                    "observed_circular_resultant": 0.5141201758397164,
+                    "mean_randomized_circular_resultant": 0.5340348029533842,
+                    "minimum_randomized_circular_resultant": 0.04079137690825471,
+                    "maximum_randomized_circular_resultant": 1.0000000000000002,
+                    "resultant_upper_tail_fraction": 0.46615338466153383,
+                    "observed_maximum_difference_frequency": 1,
+                    "mean_randomized_maximum_difference_frequency": 1.1093,
+                    "minimum_randomized_maximum_difference_frequency": 1,
+                    "maximum_randomized_maximum_difference_frequency": 3,
+                    "frequency_upper_tail_fraction": 1.0
+                },
+                "8": {
+                    "trials": 10000,
+                    "observed_circular_resultant": 0.0541389085854174,
+                    "mean_randomized_circular_resultant": 0.6432751104022628,
+                    "minimum_randomized_circular_resultant": 0.05413890858541714,
+                    "maximum_randomized_circular_resultant": 1.0,
+                    "resultant_upper_tail_fraction": 0.987001299870013,
+                    "observed_maximum_difference_frequency": 1,
+                    "mean_randomized_maximum_difference_frequency": 1.0377,
+                    "minimum_randomized_maximum_difference_frequency": 1,
+                    "maximum_randomized_maximum_difference_frequency": 2,
+                    "frequency_upper_tail_fraction": 1.0
+                }
+            }
+        },
+        "black": {
+            "observed": {
+                "1": {
+                    "lag": 1,
+                    "comparison_count": 6,
+                    "modular_differences": [
+                        4,
+                        24,
+                        19,
+                        4,
+                        11,
+                        12
+                    ],
+                    "difference_frequencies": {
+                        "4": 2,
+                        "11": 1,
+                        "12": 1,
+                        "19": 1,
+                        "24": 1
+                    },
+                    "unique_difference_count": 5,
+                    "maximum_difference_frequency": 2,
+                    "circular_resultant": 0.18089855354880469
+                },
+                "2": {
+                    "lag": 2,
+                    "comparison_count": 5,
+                    "modular_differences": [
+                        28,
+                        14,
+                        23,
+                        15,
+                        23
+                    ],
+                    "difference_frequencies": {
+                        "14": 1,
+                        "15": 1,
+                        "23": 2,
+                        "28": 1
+                    },
+                    "unique_difference_count": 4,
+                    "maximum_difference_frequency": 2,
+                    "circular_resultant": 0.4388900550240023
+                },
+                "3": {
+                    "lag": 3,
+                    "comparison_count": 4,
+                    "modular_differences": [
+                        18,
+                        18,
+                        5,
+                        27
+                    ],
+                    "difference_frequencies": {
+                        "5": 1,
+                        "18": 2,
+                        "27": 1
+                    },
+                    "unique_difference_count": 3,
+                    "maximum_difference_frequency": 2,
+                    "circular_resultant": 0.2287346321449771
+                },
+                "4": {
+                    "lag": 4,
+                    "comparison_count": 3,
+                    "modular_differences": [
+                        22,
+                        0,
+                        17
+                    ],
+                    "difference_frequencies": {
+                        "0": 1,
+                        "17": 1,
+                        "22": 1
+                    },
+                    "unique_difference_count": 3,
+                    "maximum_difference_frequency": 1,
+                    "circular_resultant": 0.508961944248098
+                },
+                "5": {
+                    "lag": 5,
+                    "comparison_count": 2,
+                    "modular_differences": [
+                        4,
+                        12
+                    ],
+                    "difference_frequencies": {
+                        "4": 1,
+                        "12": 1
+                    },
+                    "unique_difference_count": 2,
+                    "maximum_difference_frequency": 1,
+                    "circular_resultant": 0.6473862847818277
+                },
+                "6": {
+                    "lag": 6,
+                    "comparison_count": 1,
+                    "modular_differences": [
+                        16
+                    ],
+                    "difference_frequencies": {
+                        "16": 1
+                    },
+                    "unique_difference_count": 1,
+                    "maximum_difference_frequency": 1,
+                    "circular_resultant": 1.0
+                }
+            },
+            "randomization": {
+                "1": {
+                    "trials": 10000,
+                    "observed_circular_resultant": 0.18089855354880469,
+                    "mean_randomized_circular_resultant": 0.3743128632448554,
+                    "minimum_randomized_circular_resultant": 0.006599310398353818,
+                    "maximum_randomized_circular_resultant": 0.9055814576147175,
+                    "resultant_upper_tail_fraction": 0.8505149485051495,
+                    "observed_maximum_difference_frequency": 2,
+                    "mean_randomized_maximum_difference_frequency": 1.3088,
+                    "minimum_randomized_maximum_difference_frequency": 1,
+                    "maximum_randomized_maximum_difference_frequency": 2,
+                    "frequency_upper_tail_fraction": 0.30886911308869114
+                },
+                "2": {
+                    "trials": 10000,
+                    "observed_circular_resultant": 0.4388900550240023,
+                    "mean_randomized_circular_resultant": 0.40665160179348253,
+                    "minimum_randomized_circular_resultant": 0.01953791621112374,
+                    "maximum_randomized_circular_resultant": 0.9721653848432806,
+                    "resultant_upper_tail_fraction": 0.4226577342265773,
+                    "observed_maximum_difference_frequency": 2,
+                    "mean_randomized_maximum_difference_frequency": 1.2111,
+                    "minimum_randomized_maximum_difference_frequency": 1,
+                    "maximum_randomized_maximum_difference_frequency": 2,
+                    "frequency_upper_tail_fraction": 0.2111788821117888
+                },
+                "3": {
+                    "trials": 10000,
+                    "observed_circular_resultant": 0.2287346321449771,
+                    "mean_randomized_circular_resultant": 0.46782500847316116,
+                    "minimum_randomized_circular_resultant": 0.008758700722136376,
+                    "maximum_randomized_circular_resultant": 0.9941379571543597,
+                    "resultant_upper_tail_fraction": 0.8756124387561244,
+                    "observed_maximum_difference_frequency": 2,
+                    "mean_randomized_maximum_difference_frequency": 1.1178,
+                    "minimum_randomized_maximum_difference_frequency": 1,
+                    "maximum_randomized_maximum_difference_frequency": 2,
+                    "frequency_upper_tail_fraction": 0.11788821117888211
+                },
+                "4": {
+                    "trials": 10000,
+                    "observed_circular_resultant": 0.508961944248098,
+                    "mean_randomized_circular_resultant": 0.5397245531132888,
+                    "minimum_randomized_circular_resultant": 0.04079137690825506,
+                    "maximum_randomized_circular_resultant": 0.994791001100809,
+                    "resultant_upper_tail_fraction": 0.5508449155084492,
+                    "observed_maximum_difference_frequency": 1,
+                    "mean_randomized_maximum_difference_frequency": 1.0582,
+                    "minimum_randomized_maximum_difference_frequency": 1,
+                    "maximum_randomized_maximum_difference_frequency": 2,
+                    "frequency_upper_tail_fraction": 1.0
+                },
+                "5": {
+                    "trials": 10000,
+                    "observed_circular_resultant": 0.6473862847818277,
+                    "mean_randomized_circular_resultant": 0.6568597287016271,
+                    "minimum_randomized_circular_resultant": 0.05413890858541714,
+                    "maximum_randomized_circular_resultant": 1.0,
+                    "resultant_upper_tail_fraction": 0.5875412458754125,
+                    "observed_maximum_difference_frequency": 1,
+                    "mean_randomized_maximum_difference_frequency": 1.0197,
+                    "minimum_randomized_maximum_difference_frequency": 1,
+                    "maximum_randomized_maximum_difference_frequency": 2,
+                    "frequency_upper_tail_fraction": 1.0
+                },
+                "6": {
+                    "trials": 10000,
+                    "observed_circular_resultant": 1.0,
+                    "mean_randomized_circular_resultant": 1.0,
+                    "minimum_randomized_circular_resultant": 0.9999999999999999,
+                    "maximum_randomized_circular_resultant": 1.0,
+                    "resultant_upper_tail_fraction": 0.7168283171682832,
+                    "observed_maximum_difference_frequency": 1,
+                    "mean_randomized_maximum_difference_frequency": 1.0,
+                    "minimum_randomized_maximum_difference_frequency": 1,
+                    "maximum_randomized_maximum_difference_frequency": 1,
+                    "frequency_upper_tail_fraction": 1.0
+                }
+            }
+        },
+        "combined": {
+            "observed": {
+                "1": {
+                    "lag": 1,
+                    "comparison_count": 16,
+                    "modular_differences": [
+                        10,
+                        14,
+                        3,
+                        13,
+                        8,
+                        2,
+                        15,
+                        11,
+                        24,
+                        15,
+                        4,
+                        24,
+                        19,
+                        4,
+                        11,
+                        12
+                    ],
+                    "difference_frequencies": {
+                        "2": 1,
+                        "3": 1,
+                        "4": 2,
+                        "8": 1,
+                        "10": 1,
+                        "11": 2,
+                        "12": 1,
+                        "13": 1,
+                        "14": 1,
+                        "15": 2,
+                        "19": 1,
+                        "24": 2
+                    },
+                    "unique_difference_count": 12,
+                    "maximum_difference_frequency": 2,
+                    "circular_resultant": 0.32988849526584607
+                },
+                "2": {
+                    "lag": 2,
+                    "comparison_count": 15,
+                    "modular_differences": [
+                        24,
+                        17,
+                        16,
+                        21,
+                        10,
+                        17,
+                        26,
+                        6,
+                        10,
+                        19,
+                        28,
+                        14,
+                        23,
+                        15,
+                        23
+                    ],
+                    "difference_frequencies": {
+                        "6": 1,
+                        "10": 2,
+                        "14": 1,
+                        "15": 1,
+                        "16": 1,
+                        "17": 2,
+                        "19": 1,
+                        "21": 1,
+                        "23": 2,
+                        "24": 1,
+                        "26": 1,
+                        "28": 1
+                    },
+                    "unique_difference_count": 12,
+                    "maximum_difference_frequency": 2,
+                    "circular_resultant": 0.3612115417581502
+                },
+                "3": {
+                    "lag": 3,
+                    "comparison_count": 14,
+                    "modular_differences": [
+                        27,
+                        1,
+                        24,
+                        23,
+                        25,
+                        28,
+                        21,
+                        21,
+                        14,
+                        14,
+                        18,
+                        18,
+                        5,
+                        27
+                    ],
+                    "difference_frequencies": {
+                        "1": 1,
+                        "5": 1,
+                        "14": 2,
+                        "18": 2,
+                        "21": 2,
+                        "23": 1,
+                        "24": 1,
+                        "25": 1,
+                        "27": 2,
+                        "28": 1
+                    },
+                    "unique_difference_count": 10,
+                    "maximum_difference_frequency": 2,
+                    "circular_resultant": 0.4280740719701783
+                },
+                "4": {
+                    "lag": 4,
+                    "comparison_count": 13,
+                    "modular_differences": [
+                        11,
+                        9,
+                        26,
+                        9,
+                        7,
+                        23,
+                        7,
+                        25,
+                        9,
+                        4,
+                        22,
+                        0,
+                        17
+                    ],
+                    "difference_frequencies": {
+                        "0": 1,
+                        "4": 1,
+                        "7": 2,
+                        "9": 3,
+                        "11": 1,
+                        "17": 1,
+                        "22": 1,
+                        "23": 1,
+                        "25": 1,
+                        "26": 1
+                    },
+                    "unique_difference_count": 10,
+                    "maximum_difference_frequency": 3,
+                    "circular_resultant": 0.19447394890310582
+                },
+                "5": {
+                    "lag": 5,
+                    "comparison_count": 12,
+                    "modular_differences": [
+                        19,
+                        11,
+                        12,
+                        20,
+                        2,
+                        9,
+                        11,
+                        20,
+                        28,
+                        8,
+                        4,
+                        12
+                    ],
+                    "difference_frequencies": {
+                        "2": 1,
+                        "4": 1,
+                        "8": 1,
+                        "9": 1,
+                        "11": 2,
+                        "12": 2,
+                        "19": 1,
+                        "20": 2,
+                        "28": 1
+                    },
+                    "unique_difference_count": 9,
+                    "maximum_difference_frequency": 2,
+                    "circular_resultant": 0.2989343722727032
+                },
+                "6": {
+                    "lag": 6,
+                    "comparison_count": 11,
+                    "modular_differences": [
+                        21,
+                        26,
+                        23,
+                        15,
+                        17,
+                        13,
+                        6,
+                        10,
+                        3,
+                        19,
+                        16
+                    ],
+                    "difference_frequencies": {
+                        "3": 1,
+                        "6": 1,
+                        "10": 1,
+                        "13": 1,
+                        "15": 1,
+                        "16": 1,
+                        "17": 1,
+                        "19": 1,
+                        "21": 1,
+                        "23": 1,
+                        "26": 1
+                    },
+                    "unique_difference_count": 11,
+                    "maximum_difference_frequency": 1,
+                    "circular_resultant": 0.3018176951583429
+                },
+                "7": {
+                    "lag": 7,
+                    "comparison_count": 10,
+                    "modular_differences": [
+                        7,
+                        8,
+                        18,
+                        1,
+                        21,
+                        8,
+                        25,
+                        14,
+                        14,
+                        2
+                    ],
+                    "difference_frequencies": {
+                        "1": 1,
+                        "2": 1,
+                        "7": 1,
+                        "8": 2,
+                        "14": 2,
+                        "18": 1,
+                        "21": 1,
+                        "25": 1
+                    },
+                    "unique_difference_count": 8,
+                    "maximum_difference_frequency": 2,
+                    "circular_resultant": 0.15164158558171004
+                },
+                "8": {
+                    "lag": 8,
+                    "comparison_count": 9,
+                    "modular_differences": [
+                        18,
+                        3,
+                        4,
+                        5,
+                        16,
+                        27,
+                        0,
+                        25,
+                        26
+                    ],
+                    "difference_frequencies": {
+                        "0": 1,
+                        "3": 1,
+                        "4": 1,
+                        "5": 1,
+                        "16": 1,
+                        "18": 1,
+                        "25": 1,
+                        "26": 1,
+                        "27": 1
+                    },
+                    "unique_difference_count": 9,
+                    "maximum_difference_frequency": 1,
+                    "circular_resultant": 0.4033546120638664
+                }
+            },
+            "randomization": {
+                "1": {
+                    "trials": 10000,
+                    "observed_circular_resultant": 0.32988849526584607,
+                    "mean_randomized_circular_resultant": 0.23021060570578752,
+                    "minimum_randomized_circular_resultant": 0.004331531645237555,
+                    "maximum_randomized_circular_resultant": 0.7246720170227807,
+                    "resultant_upper_tail_fraction": 0.1947805219478052,
+                    "observed_maximum_difference_frequency": 2,
+                    "mean_randomized_maximum_difference_frequency": 2.4613,
+                    "minimum_randomized_maximum_difference_frequency": 1,
+                    "maximum_randomized_maximum_difference_frequency": 7,
+                    "frequency_upper_tail_fraction": 0.9923007699230078
+                },
+                "2": {
+                    "trials": 10000,
+                    "observed_circular_resultant": 0.3612115417581502,
+                    "mean_randomized_circular_resultant": 0.23819023110259177,
+                    "minimum_randomized_circular_resultant": 0.0022645769184196376,
+                    "maximum_randomized_circular_resultant": 0.729352045882295,
+                    "resultant_upper_tail_fraction": 0.16078392160783922,
+                    "observed_maximum_difference_frequency": 2,
+                    "mean_randomized_maximum_difference_frequency": 2.3893,
+                    "minimum_randomized_maximum_difference_frequency": 1,
+                    "maximum_randomized_maximum_difference_frequency": 6,
+                    "frequency_upper_tail_fraction": 0.9884011598840116
+                },
+                "3": {
+                    "trials": 10000,
+                    "observed_circular_resultant": 0.4280740719701783,
+                    "mean_randomized_circular_resultant": 0.24638627585972658,
+                    "minimum_randomized_circular_resultant": 0.003295609339130421,
+                    "maximum_randomized_circular_resultant": 0.7339283266085631,
+                    "resultant_upper_tail_fraction": 0.0866913308669133,
+                    "observed_maximum_difference_frequency": 2,
+                    "mean_randomized_maximum_difference_frequency": 2.3065,
+                    "minimum_randomized_maximum_difference_frequency": 1,
+                    "maximum_randomized_maximum_difference_frequency": 6,
+                    "frequency_upper_tail_fraction": 0.9774022597740226
+                },
+                "4": {
+                    "trials": 10000,
+                    "observed_circular_resultant": 0.19447394890310582,
+                    "mean_randomized_circular_resultant": 0.2535585651980706,
+                    "minimum_randomized_circular_resultant": 0.002891071662261215,
+                    "maximum_randomized_circular_resultant": 0.8777839779711356,
+                    "resultant_upper_tail_fraction": 0.6397360263973603,
+                    "observed_maximum_difference_frequency": 3,
+                    "mean_randomized_maximum_difference_frequency": 2.2226,
+                    "minimum_randomized_maximum_difference_frequency": 1,
+                    "maximum_randomized_maximum_difference_frequency": 5,
+                    "frequency_upper_tail_fraction": 0.24117588241175883
+                },
+                "5": {
+                    "trials": 10000,
+                    "observed_circular_resultant": 0.2989343722727032,
+                    "mean_randomized_circular_resultant": 0.26258866505789275,
+                    "minimum_randomized_circular_resultant": 0.002738029761423071,
+                    "maximum_randomized_circular_resultant": 0.8789733575369625,
+                    "resultant_upper_tail_fraction": 0.3725627437256274,
+                    "observed_maximum_difference_frequency": 2,
+                    "mean_randomized_maximum_difference_frequency": 2.1379,
+                    "minimum_randomized_maximum_difference_frequency": 1,
+                    "maximum_randomized_maximum_difference_frequency": 5,
+                    "frequency_upper_tail_fraction": 0.9234076592340766
+                },
+                "6": {
+                    "trials": 10000,
+                    "observed_circular_resultant": 0.3018176951583429,
+                    "mean_randomized_circular_resultant": 0.27268166735750776,
+                    "minimum_randomized_circular_resultant": 0.0015326390091014196,
+                    "maximum_randomized_circular_resultant": 0.7994949587829498,
+                    "resultant_upper_tail_fraction": 0.387961203879612,
+                    "observed_maximum_difference_frequency": 1,
+                    "mean_randomized_maximum_difference_frequency": 2.0418,
+                    "minimum_randomized_maximum_difference_frequency": 1,
+                    "maximum_randomized_maximum_difference_frequency": 5,
+                    "frequency_upper_tail_fraction": 1.0
+                },
+                "7": {
+                    "trials": 10000,
+                    "observed_circular_resultant": 0.15164158558171004,
+                    "mean_randomized_circular_resultant": 0.28710698020016817,
+                    "minimum_randomized_circular_resultant": 0.0011675543644533394,
+                    "maximum_randomized_circular_resultant": 0.8681868157296393,
+                    "resultant_upper_tail_fraction": 0.8061193880611939,
+                    "observed_maximum_difference_frequency": 2,
+                    "mean_randomized_maximum_difference_frequency": 1.9517,
+                    "minimum_randomized_maximum_difference_frequency": 1,
+                    "maximum_randomized_maximum_difference_frequency": 5,
+                    "frequency_upper_tail_fraction": 0.8318168183181682
+                },
+                "8": {
+                    "trials": 10000,
+                    "observed_circular_resultant": 0.4033546120638664,
+                    "mean_randomized_circular_resultant": 0.30217610300622644,
+                    "minimum_randomized_circular_resultant": 0.004921187898316898,
+                    "maximum_randomized_circular_resultant": 0.8894124860672243,
+                    "resultant_upper_tail_fraction": 0.24427557244275572,
+                    "observed_maximum_difference_frequency": 1,
+                    "mean_randomized_maximum_difference_frequency": 1.8312,
+                    "minimum_randomized_maximum_difference_frequency": 1,
+                    "maximum_randomized_maximum_difference_frequency": 5,
+                    "frequency_upper_tail_fraction": 1.0
+                }
+            }
+        }
+    },
+    "validation": {
+        "Alphabet modulus is 29": true,
+        "Red contains 10 known symbols": true,
+        "Black contains 7 symbols": true,
+        "Combined contains 17 symbols": true,
+        "Unknown red symbol excluded": true,
+        "Red has 8 lag results": true,
+        "Black has 6 lag results": true,
+        "Combined has 8 lag results": true,
+        "All modular differences are between 0 and 28": true,
+        "All randomized tests completed": true,
+        "All circular resultants are between 0 and 1": true,
+        "All empirical tail fractions are valid": true
+    },
+    "limitations": [
+        "The transcription remains provisional.",
+        "The first red symbol is excluded.",
+        "The sequences are short.",
+        "Multiple lags and statistics are examined.",
+        "Randomization preserves symbol frequencies but changes positions.",
+        "Circular resultant measures concentration of modular differences, not plaintext.",
+        "No historical cipher relationship is established."
+    ]
+}
